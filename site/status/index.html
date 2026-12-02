@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#102a39">
+  <meta name="robots" content="noindex">
+  <title>Connection status · STEEZ8</title>
+  <meta name="description" content="Test whether the STEEZ8 website and multiplayer server are reachable from this browser.">
+  <script src="/runtime-config.js?release=40921c0adcb1"></script>
+  <script src="/status-check.js?release=40921c0adcb1" defer></script>
+  <style>
+    :root { color-scheme:dark; font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif; background:#0a1d2c;color:#f6f7f4 }
+    * { box-sizing:border-box }
+    body { margin:0;min-height:100vh;background:radial-gradient(ellipse at 85% 0,#215b76 0,transparent 47%),linear-gradient(135deg,#0b1b2b,#092f3c) }
+    main { width:min(790px,calc(100% - 32px));margin:0 auto;padding:30px 0 80px }
+    a { color:#a9e5ec }
+    .brand { color:#eacb80;text-decoration:none;font-size:clamp(25px,5vw,38px);font-weight:1000;font-style:italic;letter-spacing:-.06em }
+    .nav { display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 0 30px }
+    .back { font-weight:700;text-decoration:none;border:1px solid #7297a455;border-radius:9px;padding:11px 16px;white-space:nowrap }
+    .eyebrow { font-size:12px;font-weight:800;letter-spacing:.2em;color:#82d7ca;text-transform:uppercase }
+    h1 { font-size:clamp(33px,7vw,56px);line-height:1.04;letter-spacing:-.06em;margin:12px 0 }
+    .intro { color:#c1d0d8;line-height:1.7;max-width:620px;font-size:16px }
+    .card { background:#102e40e8;border:1px solid #6890a244;box-shadow:0 14px 45px #03152255;border-radius:18px;padding:22px;margin:25px 0 }
+    .line { display:flex;justify-content:space-between;align-items:flex-start;gap:18px;border-bottom:1px solid #a9d1de20;padding:18px 0 }
+    .line:last-child { border-bottom:0 }
+    .line h2 { margin:0;font-size:17px;letter-spacing:-.02em }
+    .line p { color:#a9bfca;font-size:13px;margin:5px 0 0;line-height:1.5 }
+    .state { text-align:right;white-space:nowrap;border-radius:99px;padding:5px 10px;background:#283f51;color:#d3dce4;font-size:12px;font-weight:800 }
+    .state[data-state=online] { background:#164938;color:#9ff0bf }
+    .state[data-state=starting] { background:#51451e;color:#ffdc8b }
+    .state[data-state=offline] { background:#632c36;color:#ffc1c1 }
+    .controls { display:flex;flex-wrap:wrap;gap:12px }
+    button { appearance:none;border:0;border-radius:10px;font-size:14px;font-weight:800;cursor:pointer;padding:13px 19px;background:#f1c87f;color:#172936 }
+    button.secondary { color:#ebf8fa;background:#234858;border:1px solid #679a9a55 }
+    button:disabled { cursor:progress;opacity:.6 }
+    button:focus-visible,a:focus-visible { outline:3px solid #d2f2fd;outline-offset:3px }
+    .muted { color:#aac0ce;font-size:13px;line-height:1.65 }
+    .result { border-left:3px solid #cbb16e;margin-top:22px;padding:10px 14px;background:#0a2637;border-radius:0 10px 10px 0;color:#dde8e8 }
+    .result p { margin:0;line-height:1.6 }
+    .small { font-size:12px;color:#89acb9 }
+    @media(max-width:480px) { .card { padding:15px }.line { gap:10px }.line h2{font-size:15px}.state{font-size:11px}.nav{padding-bottom:20px} }
+  </style>
+</head>
+<body>
+<main>
+  <nav class="nav" aria-label="Main navigation">
+    <a class="brand" href="/">STEEZ8</a>
+    <a class="back" href="/">Back to Basecamp ↗</a>
+  </nav>
+  <div class="eyebrow">LIVE DIAGNOSTICS</div>
+  <h1>Mountain connection</h1>
+  <p class="intro">This checks whether <strong>your current network</strong> can load STEEZ8 and contact its multiplayer server. Your game files can load even while the free multiplayer host is starting.</p>
+  <section class="card" aria-label="Connection checks">
+    <div class="line"><div><h2>Website origin</h2><p>Fresh file from GitHub Pages · steez8.me (not just a cached page)</p></div><span class="state" id="website" data-state="checking">Checking</span></div>
+    <div class="line"><div><h2>Browser 3D graphics</h2><p>Tests whether your browser can create a WebGL rendering context</p></div><span class="state" id="graphics" data-state="checking">Checking</span></div>
+    <div class="line"><div><h2>Internet connection</h2><p>Browser-reported connectivity</p></div><span class="state" id="internet" data-state="checking">Checking</span></div>
+    <div class="line"><div><h2>Multiplayer API</h2><p>Accounts, leaderboards and ranked services</p></div><span class="state" id="backend" data-state="checking">Checking</span></div>
+    <div class="line"><div><h2>Real-time multiplayer</h2><p>WebSocket handshake without signing in</p></div><span class="state" id="socket" data-state="checking">Checking</span></div>
+    <div class="line"><div><h2>Game simulation</h2><p>Server-side mountain and matchmaking readiness</p></div><span class="state" id="game" data-state="checking">Checking</span></div>
+    <p class="small" id="checked-at" aria-live="polite">Starting checks…</p>
+  </section>
+  <div class="controls">
+    <button id="run-check" type="button">Run checks again</button>
+    <button id="copy" class="secondary" type="button">Copy connection report</button>
+  </div>
+  <div class="result" id="result" role="status" aria-live="polite"><p>Checking the connection to your mountain…</p></div>
+  <p class="muted">If the multiplayer server is starting, you can still ride solo. If this page loads but the server cannot be reached, try again later or check your local network. If the entire site times out before this page appears, the problem is happening before any STEEZ8 code can run; a school or network administrator may need to investigate DNS or access rules.</p>
+  <p class="small">The report contains connection states and the check time only. It does not include passwords, player accounts or private tokens.</p>
+</main>
+</body>
+</html>

@@ -23,8 +23,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          repository: BillyHinze/steez8
-          ref: main
+          sparse-checkout: checks
       - uses: actions/setup-node@v4
         with:
           node-version: 24
@@ -53,6 +52,6 @@ jobs:
             echo "::warning::www HTTPS is not yet responding with a valid TLS certificate and successful status"
           fi
       - name: Test IPv4, IPv6, www redirect and multiplayer across six continents
-        run: node scripts/audit-global-reachability.mjs
+        run: node checks/audit-global-reachability.mjs
         env:
           PUBLIC_SITE_ORIGIN: https://steez8.me

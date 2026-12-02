@@ -49,16 +49,19 @@ jobs:
           // Current design (STEEZ8 #25): authored body/arm overlay applied after the
           // smoothing baseline is saved, single pole owner, and NO second hand-to-ski
           // IK pass on top of the authored arms.
-          const animation=await live('/_next/static/chunks/rider-animation-1mQglCn7.js');
+          // Chunks are built from readable source (steez8 src/client), so compare
+          // code with whitespace removed.
+          const flat=text=>text.replace(/\s+/g,'');
+          const animation=flat(await live('/_next/static/chunks/rider-animation-1mQglCn7.js'));
           assert(animation.includes('sigGrab(this,this.grabStyle,this.grab,signatureAirTime)'),'Signature body pose not connected');
           assert(animation.includes('sigPoles(this,this.grabStyle'),'Signature pole stabilizer not connected');
           assert(!animation.includes('sigReach('),'Unstable second arm IK pass has returned');
           assert(!animation.includes('`TailGrab`,`TailGrab`,`JapanGrab`,`JapanGrab`'),'Old duplicate grab clips remain');
           console.log('LIVE signature grab animation wiring VERIFIED');
 
-          const locker=await live('/_next/static/chunks/rider-locker-BYJrrxbD.js');
-          assert(locker.includes('window.addEventListener(`steez8:preview-grab`,previewGrab);let P=new h('),'Locker preview fix not live');
-          assert(!locker.includes('window.addEventListener(`steez8:preview-grab`,previewGrab),P='),'Broken Locker preview module is live');
+          const locker=flat(await live('/_next/static/chunks/rider-locker-BYJrrxbD.js'));
+          assert(/window\.addEventListener\(`steez8:preview-grab`,previewGrab\);let[\w$]+=new[\w$]+\(/.test(locker),'Locker preview fix not live');
+          assert(!/window\.addEventListener\(`steez8:preview-grab`,previewGrab\),[\w$]+=/.test(locker),'Broken Locker preview module is live');
           console.log('LIVE Locker preview crash regression PASSED');
 
           const lab=await live('/grab-studio.js');

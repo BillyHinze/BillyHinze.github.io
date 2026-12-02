@@ -1,0 +1,298 @@
+[
+  {
+    "id": "2026-11-27-source",
+    "label": "27 NOV · 0.7.2",
+    "tag": "UNDER THE HOOD",
+    "title": "The whole game is now real source code.",
+    "body": "Everything the game runs on is now readable, organised source with real names: the lobby, the engine, the physics, the parks, the rider, replays and multiplayer. Nothing changes in how the game plays or scores; it just means new parks, modes and gear can be built much faster from here.",
+    "icon": "settings",
+    "highlights": [
+      "READABLE SOURCE",
+      "ONE FILE PER PARK",
+      "SCORES UNCHANGED"
+    ]
+  },
+  {
+    "id": "2026-11-27-connection",
+    "label": "27 NOV · 0.7.1",
+    "tag": "CONNECTION",
+    "title": "Multiplayer connects on more networks.",
+    "body": "Some school, work and home networks blocked the multiplayer server, so you only saw \"Multiplayer unavailable\". The game now tries a second server address automatically when the first one can't be reached, remembers the one that works on your network, and moves back once the main address answers again. Accounts, leaderboards, ranked and lobbies all follow the working route. The status page now shows which address works for you.",
+    "icon": "settings",
+    "highlights": [
+      "AUTOMATIC BACKUP ROUTE",
+      "REMEMBERS YOUR NETWORK",
+      "STATUS PAGE CHECKS EACH ROUTE"
+    ]
+  },
+  {
+    "id": "2026-11-26-team-matches",
+    "label": "26 NOV · 0.7",
+    "tag": "TEAM MATCHES",
+    "title": "Everyone drops at once.",
+    "body": "Ranked 3v3 and 4v4 are now real team matches, exactly like 2v2 but bigger. Every team mode works the same way: two rounds, and in each round every rider on both teams drops at the same time. Add up your team's runs across both rounds; the highest total wins. Queue alone or bring a party, and your party always rides on the same team. 2v2, 3v3 and 4v4 each have their own rating and leaderboard.",
+    "icon": "users",
+    "highlights": [
+      "RANKED 2V2 · 3V3 · 4V4",
+      "EVERYONE DROPS TOGETHER",
+      "TWO ROUNDS · TEAM TOTAL",
+      "PARTIES STAY TOGETHER"
+    ],
+    "link": {
+      "href": "/?ranked=1&size=3v3",
+      "label": "Find a 3v3"
+    }
+  },
+  {
+    "id": "2026-11-26-ridgeline-scores",
+    "label": "26 NOV · 0.6.6",
+    "tag": "FIXES",
+    "title": "Ridgeline runs count again.",
+    "body": "Finished Ridgeline runs now give you your score, XP and Season Pass progress, and the Ridgeline leaderboard loads properly. The lobby no longer flips back to the old layout after a run or when you open the menu, ranked searches show their progress with a Cancel button, and player counts update live.",
+    "icon": "medal",
+    "highlights": [
+      "RIDGELINE SCORES + XP",
+      "RIDGELINE LEADERBOARD",
+      "LIVE PLAYER COUNTS",
+      "SEARCH PROGRESS + CANCEL"
+    ],
+    "link": {
+      "href": "/?park=ridgeline&mode=solo",
+      "label": "Ride Ridgeline"
+    }
+  },
+  {
+    "id": "2026-11-25-christmas-lobby",
+    "label": "25 NOV · 0.6.5",
+    "tag": "BASECAMP",
+    "title": "Christmas at Basecamp.",
+    "body": "The lobby is dressed for Christmas, with a snowy new background and falling snow. Picking a mode is quicker: tap the game mode card to choose Solo, Multiplayer, Ranked 1v1, 2v2 or Squads, and see how many riders are in each one right now. When a new version of STEEZ8 is out, a notice in the bottom left tells you to refresh.",
+    "icon": "mountain",
+    "highlights": [
+      "CHRISTMAS LOBBY + SNOW",
+      "NEW GAME MODE PICKER",
+      "LIVE PLAYER COUNTS",
+      "NEW-VERSION NOTICE"
+    ]
+  },
+  {
+    "id": "2026-11-25-ridgeline-rebuilt",
+    "label": "25 NOV · 0.6.4",
+    "tag": "NEW MAP",
+    "title": "Ridgeline, rebuilt from scratch.",
+    "body": "Ridgeline is a whole new map. Rails line every downhill stretch, the jumps are all new, and halfway down you ride straight through Steez Town, with a bus stop step-up, a gas station hip and a rooftop step-up. Four big centre kickers, from Welcome Sign to Last Call, carry you to the finish. It has a fresh leaderboard season.",
+    "icon": "mountain",
+    "highlights": [
+      "RAILS ON EVERY DOWN",
+      "STEEZ TOWN",
+      "FOUR NEW KICKERS + HIP",
+      "NEW LEADERBOARD SEASON"
+    ],
+    "link": {
+      "href": "/?park=ridgeline&mode=solo",
+      "label": "Ride the new Ridgeline"
+    }
+  },
+  {
+    "id": "2026-11-24-faster-mountain",
+    "label": "24 NOV · 0.6.3",
+    "tag": "PERFORMANCE",
+    "title": "Faster results, smoother rooms.",
+    "body": "Your score, XP and pass rewards come back much faster after a run, with far less time stuck on CHECKING. Leaderboards load quicker, and live rooms send rider movement more efficiently, so busy mountains stay smooth. The Season Pass is back with every tier.",
+    "icon": "settings",
+    "highlights": [
+      "FASTER RUN CHECKS",
+      "QUICKER LEADERBOARDS",
+      "SMOOTHER LIVE ROOMS",
+      "SEASON PASS RESTORED"
+    ]
+  },
+  {
+    "id": "2026-11-21-snowboard-signature-grabs",
+    "label": "21 NOV · 0.6.1",
+    "tag": "SNOWBOARD",
+    "title": "Stalefish, Melon, Tailfish and Seatbelt are real grabs now.",
+    "body": "Snowboarders picking a signature grab used to just float in a plain air pose. Each of the four now has its own move with your hand on the board: Stalefish reaches behind the back leg, Melon behind the front leg, Tailfish all the way to the tail, and Seatbelt across your body to the tail. Switching grabs mid-air blends smoothly, and Grab Lab now describes the snowboard moves properly.",
+    "icon": "star",
+    "highlights": [
+      "FOUR NEW SNOWBOARD GRAB ANIMATIONS",
+      "HAND ON THE BOARD",
+      "SMOOTH MID-AIR SWITCHING",
+      "PREVIEW IN GRAB LAB"
+    ],
+    "link": {
+      "href": "/?open=locker",
+      "label": "Open Grab Lab"
+    }
+  },
+  {
+    "id": "2026-11-07-custom-grab-lab",
+    "label": "7 NOV · 0.6",
+    "tag": "GRAB LAB",
+    "title": "Three keys. Your signature grabs.",
+    "body": "Grab Lab is now in the STEEZ8 Locker. Build independent three-key loadouts for skis and snowboards, choose from eight styles, preview the moves on your rider, and keep your choices linked to your account. Your existing SHIFT, Q and E binds still work, and verified lines still earn grab and variety points.",
+    "icon": "star",
+    "highlights": [
+      "EIGHT SKI + SNOWBOARD GRABS",
+      "THREE ASSIGNABLE GRAB KEYS",
+      "RIDER PREVIEW",
+      "SAVED TO YOUR ACCOUNT"
+    ],
+    "link": {
+      "href": "/?open=locker",
+      "label": "Open Grab Lab"
+    }
+  },
+  {
+    "id": "2026-11-03-ridgeline",
+    "label": "3 NOV · 0.5",
+    "tag": "NEW PARK",
+    "title": "Meet Ridgeline.",
+    "body": "A new progression line on the alpine ridge. Warm up in two rail zones, link five flow kickers from First Tracks to Home Stretch, then branch off to the Side Quest hip. Wider takeoffs and a smaller opening jump make room to find your rhythm. Ride solo or join a live room; complete runs count toward your goals, journal and session records.",
+    "icon": "mountain",
+    "highlights": [
+      "FIVE FLOW KICKERS + SIDE HIP",
+      "TWO WARMUP RAIL ZONES",
+      "SOLO + LIVE ROOMS",
+      "ITS OWN VERIFIED RECORDS"
+    ],
+    "link": {
+      "href": "/?park=ridgeline&mode=solo",
+      "label": "Ride Ridgeline"
+    }
+  },
+  {
+    "id": "2026-11-03-basecamp-connection",
+    "label": "3 NOV · 0.5",
+    "tag": "ACCOUNTS",
+    "title": "Stay connected to your mountain.",
+    "body": "Sign-in now supports a separately hosted account server. Email addresses are trimmed before sign-in and registration, connection problems have clearer explanations, and Basecamp includes a server status check with a retry button. Progress stays with your account when the permanent database is connected.",
+    "icon": "users",
+    "highlights": [
+      "CLEARER SIGN-IN ERRORS",
+      "SERVER STATUS + RETRY",
+      "HTTPS + CROSS-DOMAIN SUPPORT"
+    ]
+  },
+  {
+    "id": "2026-11-03-mountain-links",
+    "label": "3 NOV · 0.5",
+    "tag": "BASECAMP POLISH",
+    "title": "Find your next session faster.",
+    "body": "Jump into Ridgeline from the park selector or the new Basecamp shortcut. The journal now has a sixth scored park stamp. Direct links to goals, sessions, updates, recovery and the journal work in the static build, so you can bookmark them and come back later.",
+    "icon": "medal",
+    "highlights": [
+      "RIDGELINE SHORTCUT",
+      "SIX SCORED PARK STAMPS",
+      "BOOKMARKABLE GAME PAGES"
+    ],
+    "link": {
+      "href": "/journal",
+      "label": "Open your passport"
+    }
+  },
+  {
+    "id": "2026-11-03-mountain-sessions",
+    "label": "3 NOV · 0.4",
+    "tag": "MOUNTAIN SESSIONS",
+    "title": "Eight new reasons to drop in",
+    "body": "Ranked 3v3 and 4v4 join 1v1 and 2v2 in the red ranked selector above Find Match. Riding solo? Chase Time Attack, Score Rush, Clean Line, Park Tour, Air Time and Rail Jam from Ride’s Solo Sessions button. Six solo challenges, two bigger ranked formats, one familiar Basecamp.",
+    "image": "/updates/mountain-sessions.svg",
+    "alt": "Mountain Sessions: six solo modes and ranked squads, illustrated with alpine peaks and trail lines.",
+    "highlights": [
+      "RANKED 1V1 · 2V2 · 3V3 · 4V4",
+      "SIX SOLO SESSION MODES",
+      "VERIFIED RESULTS",
+      "BUILT INTO RIDE"
+    ],
+    "link": {
+      "href": "/sessions",
+      "label": "Pick your session"
+    }
+  },
+  {
+    "id": "2026-11-03-ranked-squads",
+    "label": "3 NOV · 0.4",
+    "tag": "RANKED SQUADS",
+    "title": "Bring the whole crew",
+    "body": "Queue for 3v3 or 4v4 alone or with a party. Parties stay together and every rider confirms readiness before the match starts. Everyone rides one solo Apex run in the same six-minute window; verified scores combine into the team total. Each format has its own rating and leaderboard, with rating protection for a losing teammate who stayed when another rider left.",
+    "icon": "users",
+    "highlights": [
+      "SIX OR EIGHT REAL RIDERS",
+      "PARTIES STAY TOGETHER",
+      "SEPARATE RATINGS",
+      "READY CHECK + TEAM SCOREBOARD"
+    ],
+    "link": {
+      "href": "/squads",
+      "label": "Find your crew"
+    }
+  },
+  {
+    "id": "2026-11-03-mountain-journal",
+    "label": "3 NOV · 0.4",
+    "tag": "PROGRESSION",
+    "title": "Every lap leaves a mark",
+    "body": "Your Mountain journal remembers your verified finishes, personal bests, favourite park and days on snow. Finish a run in each of the five scored parks to stamp your passport. Six lifetime milestones award a total of 675 POW, from your first tracks to the Century Club. Previous verified runs count too.",
+    "icon": "medal",
+    "highlights": [
+      "FIVE-PARK PASSPORT",
+      "SIX LIFETIME MILESTONES",
+      "675 POW TO EARN",
+      "FILTERABLE RUN HISTORY"
+    ],
+    "link": {
+      "href": "/journal",
+      "label": "Open your journal"
+    }
+  },
+  {
+    "id": "2026-11-03-gear-and-goals",
+    "label": "3 NOV · 0.4",
+    "tag": "LOCKER + WEEKLY GOALS",
+    "title": "Your kit. Your week. Your mountain.",
+    "body": "Save three named outfits in the Locker and swap complete setups. Restored 180 missing equipment textures, refreshed cached rider pictures and fixed saved-outfit broadcasts to mountain riders and parties. Three weekly goals award up to 300 POW for 20 finishes, all five parks and riding on three different UTC days. Weekly goals reset Monday at 00:00 UTC.",
+    "icon": "medal",
+    "highlights": [
+      "THREE SAVED LOOKS",
+      "180 EQUIPMENT TEXTURES RESTORED",
+      "300 POW IN WEEKLY GOALS",
+      "FASTER REPEAT ASSET LOADS"
+    ],
+    "link": {
+      "href": "/?open=locker",
+      "label": "Open the Locker"
+    }
+  },
+  {
+    "id": "2026-11-03-session-records",
+    "label": "3 NOV · 0.4",
+    "tag": "PERSONAL BESTS",
+    "title": "Your next line has something to beat",
+    "body": "Every session saves its result. Check your best for each mode and park, browse your latest twenty attempts, or see the top twenty-five riders on the session boards. The in-game session display tracks your progress, and the Park Tour keeps your next stop ready across visits. A daily park pick gives you somewhere new to start.",
+    "icon": "mountain",
+    "highlights": [
+      "MODE AND PARK LEADERBOARDS",
+      "PERSONAL BESTS",
+      "SESSION HISTORY",
+      "DAILY PARK PICK"
+    ]
+  },
+  {
+    "id": "2026-11-03-daily-goals",
+    "label": "3 NOV · 0.3",
+    "tag": "DAILY GOALS",
+    "title": "Small goals. More reasons to ride.",
+    "body": "Finish three runs, score 5,000 points and explore two parks to earn up to 100 POW a day. Claim your rewards in Menu → Daily + weekly goals. Goals reset at midnight UTC and only completed verified runs count. Cash purchases remain closed.",
+    "icon": "medal",
+    "highlights": [
+      "THREE DAILY GOALS",
+      "100 POW EACH DAY",
+      "EARNED BY RIDING"
+    ],
+    "link": {
+      "href": "/challenges",
+      "label": "See today’s goals"
+    }
+  }
+]

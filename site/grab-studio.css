@@ -1,0 +1,64 @@
+/* Standalone Locker portal: no changes inside React-owned Locker controls. */
+.gl-root[hidden]{display:none!important}
+.gl-root{
+  position:fixed;bottom:18px;left:24px;z-index:900;
+  width:min(420px,calc(100vw - 48px));max-height:min(78vh,720px);
+  display:flex;flex-direction:column;gap:0;
+  padding:12px;border:1px solid #80aeb5b0;border-radius:17px;
+  background:linear-gradient(160deg,#0d1e2cf7,#0d2938f9);
+  box-shadow:0 18px 55px #000b;color:#f5fafb;
+  isolation:isolate;
+}
+.gl-root:not(.gl-grab-open){width:min(196px,calc(100vw - 48px));padding:6px;border-radius:13px;}
+.gl-root .gl-panel{overflow:hidden;min-height:0}
+.gl-root .gl-bar{width:100%}
+@media(max-width:620px){
+  .gl-root{left:10px;bottom:10px;width:calc(100vw - 20px);max-height:76vh;padding:8px}
+  .gl-root:not(.gl-grab-open){width:min(185px,calc(100vw - 20px))}
+}
+
+/* STEEZ8 Grab Lab — independent of the recovered React bundle's styling. */
+.gl-root .gl-bar{display:flex;align-items:center;gap:10px;flex:none;padding:4px 4px 8px;margin:0 0 7px;border-bottom:1px solid #7899a83d}
+.gl-root .gl-open{font:800 12px/1.2 system-ui,sans-serif;letter-spacing:.095em;text-transform:uppercase;cursor:pointer;border:1px solid #a6d8e280;color:#f3f8f5;background:linear-gradient(115deg,#1a4f5f,#142533);border-radius:11px;min-height:40px;padding:9px 13px;flex:1;display:flex;justify-content:space-between;align-items:center}
+.gl-root .gl-open::after{content:'›';font-size:22px;line-height:10px}
+.gl-root .gl-open[aria-expanded="true"]{background:#e9f0e9;color:#122a32}
+.gl-root.gl-grab-open > :not(.gl-bar):not(.gl-panel){display:none!important}
+.gl-root.gl-grab-open{overflow:hidden!important}
+.gl-root .gl-panel{display:flex;flex-direction:column;flex:1;min-height:0;color:#e9f2f3;font:500 12px/1.45 system-ui,sans-serif}
+.gl-root .gl-panel *{box-sizing:border-box}
+.gl-root .gl-panel h2,.gl-root .gl-panel h3{font-family:inherit;text-transform:none}
+.gl-root .gl-intro{padding:5px 4px 8px}
+.gl-root .gl-kicker{color:#8fe3e6;font-size:10px;font-weight:800;letter-spacing:.16em}
+.gl-root .gl-intro h2{margin:4px 0 1px!important;font-size:29px!important;line-height:1.08;font-weight:900;letter-spacing:-.04em;color:#f5faf6}
+.gl-root .gl-intro p{color:#bed2d6;margin:5px 0 0;font-size:11px;line-height:1.5}
+.gl-root .gl-ride-tabs{display:grid;grid-template-columns:1fr 1fr;gap:4px;padding:4px;border:1px solid #91b7bd45;border-radius:12px;margin:8px 4px;background:#0d2332}
+.gl-root .gl-ride-tabs button{cursor:pointer;border:0;border-radius:9px;background:transparent;color:#b9d0d4;padding:11px 5px;font:800 12px system-ui,sans-serif}
+.gl-root .gl-ride-tabs button[aria-pressed="true"]{background:#f3f1e8;color:#0e252e}
+.gl-root .gl-label{display:flex;align-items:center;justify-content:space-between;gap:8px;color:#b4d3d7;font:800 10px/1.4 system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;margin:14px 4px 8px}
+.gl-root .gl-slots{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;padding:0 4px}
+.gl-root .gl-slot{min-width:0;cursor:pointer;background:#132a3b;border:1px solid #82a7b36b;border-radius:12px;display:flex;flex-direction:column;text-align:left;padding:10px 8px;min-height:86px;color:#edf7f7}
+.gl-root .gl-slot[aria-pressed="true"]{background:#e5f4ed;color:#10252e;border-color:#fdfefc;box-shadow:0 0 0 1px #fdfefc}
+.gl-root .gl-key{font:800 10px system-ui,sans-serif;letter-spacing:.06em;display:inline-flex;align-items:center;justify-content:center;align-self:flex-start;border:1px solid #aac4c7a0;border-radius:5px;padding:2px 7px;min-height:22px}
+.gl-root .gl-slot strong{font-size:11px;line-height:1.25;overflow-wrap:anywhere;margin-top:auto;padding-top:9px}
+.gl-root .gl-scroll{padding:0 3px 6px;min-height:0;overflow:auto;scrollbar-width:thin;scrollbar-color:#769da5 transparent;flex:1}
+.gl-root .gl-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.gl-root .gl-card{min-width:0;cursor:pointer;text-align:left;display:flex;flex-direction:column;justify-content:space-between;gap:7px;background:#102231d9;color:#e3eff1;border:1px solid #7395a65e;border-radius:12px;min-height:103px;padding:11px}
+.gl-root .gl-card[aria-pressed="true"]{background:#f5f3e9;color:#122936;border-color:#fff;box-shadow:0 0 0 1px #fff}
+.gl-root .gl-card small{font:700 9px/1.2 system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;opacity:.76}
+.gl-root .gl-card strong{font:900 15px/1.1 system-ui,sans-serif;letter-spacing:-.025em}
+.gl-root .gl-card .gl-detail{font:500 10px/1.35 system-ui,sans-serif;opacity:.85}
+.gl-root .gl-card .gl-equipped{font:900 9px system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#3df0cb}
+.gl-root .gl-card[aria-pressed="true"] .gl-equipped{color:#126a5b}
+.gl-root .gl-card:hover,.gl-root .gl-slot:hover{border-color:#e5f5e9}
+.gl-root .gl-bottom{padding:9px 4px 6px;border-top:1px solid #8eb8bf46;flex:none}
+.gl-root .gl-preview{display:flex;align-items:center;justify-content:space-between;gap:5px}
+.gl-root .gl-preview button{background:#17374a;color:#ecf7f5;border:1px solid #88bfc980;border-radius:8px;min-height:32px;padding:5px 10px;cursor:pointer;font:700 10px system-ui,sans-serif}
+.gl-root .gl-status{margin:6px 0 0;font:600 10px/1.35 system-ui,sans-serif;color:#a8c8c8;min-height:13px}
+.gl-root .gl-status.is-error{color:#ffd0aa}
+.gl-root .gl-open:focus-visible,.gl-root .gl-panel button:focus-visible{outline:2px solid #f4fc85;outline-offset:2px}
+@media (max-width:620px){
+  .gl-root .gl-card{min-height:100px}
+  .gl-root .gl-intro h2{font-size:26px!important}
+  .gl-root.gl-grab-open{min-height:450px!important}
+}
+@media (prefers-reduced-motion:reduce){.gl-root .gl-card,.gl-root .gl-slot{scroll-behavior:auto}}
