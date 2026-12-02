@@ -1,5 +1,5 @@
-import { n as __export } from "./rolldown-runtime-C60lm6uB.js?release=40921c0adcb1";
-import { PARKS as PARKS, readParkRoute as readParkRoute } from "./parks-1qsmaijL.js?release=40921c0adcb1";
+import { n as __export } from "./rolldown-runtime-C60lm6uB.js?release=c4631eab9d6d";
+import { PARKS as PARKS, readParkRoute as readParkRoute } from "./parks-1qsmaijL.js?release=c4631eab9d6d";
 import {
   Bt as quaternionSlerp,
   Et as PressBounce,
@@ -11,8 +11,8 @@ import {
   kt as bounceCompression,
   wt as SettleSpring,
   zt as quaternionAngle,
-} from "./rider-outfit-BI9AmbRj.js?release=40921c0adcb1";
-import { An as powderLanding, Ht as Object3D, Tn as Vector3, Xt as Quaternion, jt as Matrix4 } from "./replay-Bo7bmJ9f.js?release=40921c0adcb1";
+} from "./rider-outfit-BI9AmbRj.js?release=c4631eab9d6d";
+import { An as powderLanding, Ht as Object3D, Tn as Vector3, Xt as Quaternion, jt as Matrix4 } from "./replay-Bo7bmJ9f.js?release=c4631eab9d6d";
 const isRidgeline = new URLSearchParams(window.location?.search ?? ``).get("park") === "ridgeline";
 var launch = readParkRoute(window.location?.search ?? ``),
   PARK = PARKS[launch.id],
@@ -406,8 +406,8 @@ var FACEPLANT_PITCH = 0.7,
           : !1
       );
     }
-    catchLanding(e, t, n) {
-      (this.normal.copy(n).applyQuaternion(this.rotation.copy(t).invert()),
+    catchLanding(e, airOrientation, landingNormal) {
+      (this.normal.copy(landingNormal).applyQuaternion(this.rotation.copy(airOrientation).invert()),
         e.switchStance && ((this.normal.x *= -1), (this.normal.z *= -1)));
       let { x: r, y: i, z: o } = this.normal,
         s = DeterministicMath.min(0.9 * o, -0.84 * o) + 0.04 * i - 0.073 * DeterministicMath.abs(r),
@@ -439,11 +439,11 @@ var FACEPLANT_PITCH = 0.7,
           : null
       );
     }
-    pressLanding(e, t) {
+    pressLanding(e, landingImpact) {
       let pitch = this.landed.pitch,
         r = pitch > CAUGHT_PITCH_MIN;
       this.landed.pitch = 0;
-      let i = this.contact(e, clampButter(t, 2, BOUNCE_STIFFNESS), r ? this.landed.end : this.requestedEnd);
+      let i = this.contact(e, clampButter(landingImpact, 2, BOUNCE_STIFFNESS), r ? this.landed.end : this.requestedEnd);
       return (i ? ((this.pressure.lean = BUTTER_PRESS_LEAN), (this.caughtPitch = r ? DeterministicMath.min(pitch, CAUGHT_PITCH_MAX) : 0)) : (this.spent = !0), i);
     }
     pose(e) {
@@ -679,7 +679,7 @@ var FACEPLANT_PITCH = 0.7,
     step: 180,
     from: 90,
   },
-  flipDirectionForStance = (direction, t) => (!t || direction === `side` ? direction : direction === `back` ? `front` : `back`),
+  flipDirectionForStance = (direction, switchStance) => (!switchStance || direction === `side` ? direction : direction === `back` ? `front` : `back`),
   RotationJudge = class {
     constructor() {
       ((this.flips = []),
@@ -806,7 +806,7 @@ var FACEPLANT_PITCH = 0.7,
           (this.settled = !1));
       }
     }
-    result(e = !1, t = !1, n = SPIN_STEPS, r = !1) {
+    result(switchStance = !1, t = !1, n = SPIN_STEPS, board = !1) {
       let i = t || this.nameAsLanded,
         o = ((i ? 35 : 15) * DeterministicMath.PI) / 180,
         s = DeterministicMath.min(DeterministicMath.abs(this.twist), this.turned),
@@ -824,11 +824,11 @@ var FACEPLANT_PITCH = 0.7,
         offAxis = (rotations >= 360 || (f && inversions === 1 && rotations >= 180)) && (m || h),
         _ = ``,
         type = ``,
-        y = this.twist > 0 !== e,
-        b = !r || !rotations ? `` : e ? (y ? `CAB ` : `SWITCH BS `) : y ? `FS ` : `BS `,
+        y = this.twist > 0 !== switchStance,
+        b = !board || !rotations ? `` : switchStance ? (y ? `CAB ` : `SWITCH BS `) : y ? `FS ` : `BS `,
         x = ``;
       if (offAxis) {
-        let t = flipDirectionForStance(direction, e),
+        let t = flipDirectionForStance(direction, switchStance),
           count = DeterministicMath.max(1, inversions),
           r = count > 1 ? this.turned : s > 2 * FULL_TURN ? this.turned + DeterministicMath.PI : 1 / 0;
         rotations = l(f ? DeterministicMath.min(s + count * FULL_TURN, r) : DeterministicMath.min(DeterministicMath.abs(this.twist), this.turned * TURN_TWIST_LIMIT));
@@ -837,7 +837,7 @@ var FACEPLANT_PITCH = 0.7,
       } else if (inversions) {
         let t = [];
         for (let flip of this.flips) {
-          let direction = flipDirectionForStance(flip.direction, e),
+          let direction = flipDirectionForStance(flip.direction, switchStance),
             i = t.at(-1);
           i?.direction === direction
             ? i.count++
@@ -849,11 +849,11 @@ var FACEPLANT_PITCH = 0.7,
         if (
           ((_ = t.map((item) => `${countWord(item.count)}${FLIP_NAMES[item.direction]}`).join(` + `) + (rotations ? ` ${rotations}` : ``)),
           (type = t.map((item) => FLIP_NAMES[item.direction]).join(` + `)),
-          r)
+          board)
         ) {
           let t = [];
           for (let flip of this.flips) {
-            let r = flipDirectionForStance(flip.direction, e),
+            let r = flipDirectionForStance(flip.direction, switchStance),
               i = t.at(-1),
               a = OFF_AXIS_NAMES[r === `side` ? (flip.sense.x > 0 ? `heels` : `toes`) : r];
             i?.flip === a
@@ -867,8 +867,8 @@ var FACEPLANT_PITCH = 0.7,
         }
       } else rotations && ((x = b), (_ = `${b}${rotations}`), (type = rotations > 180 ? `SPIN` : `180`));
       return (
-        _ && e && !x && (_ = `SWITCH ${_}`),
-        type && e && (type = `SWITCH ${type}`),
+        _ && switchStance && !x && (_ = `SWITCH ${_}`),
+        type && switchStance && (type = `SWITCH ${type}`),
         type && rotations && DeterministicMath.abs(this.twist) >= DeterministicMath.PI / 2 && (type += this.twist > 0 ? ` LEFT` : ` RIGHT`),
         {
           name: _,
@@ -959,9 +959,9 @@ var SPINE_EASE = 3,
         (this.wasInverted = this.upright < INVERTED_UP),
         this.judge.reset(this.orientation, t));
     }
-    controlPitch(e, t, n, r) {
+    controlPitch(e, t, flipVelocity, rollVelocity) {
       let i = e !== 0;
-      if (i && !this.pitchHeld && DeterministicMath.abs(n) < 0.1 && DeterministicMath.abs(r) < 0.1) {
+      if (i && !this.pitchHeld && DeterministicMath.abs(flipVelocity) < 0.1 && DeterministicMath.abs(rollVelocity) < 0.1) {
         let e = t ? -1 : 1;
         (this.takeoffLateral.set(e, 0, 0).applyQuaternion(this.orientation),
           this.takeoffForward.set(0, 0, e).applyQuaternion(this.orientation),

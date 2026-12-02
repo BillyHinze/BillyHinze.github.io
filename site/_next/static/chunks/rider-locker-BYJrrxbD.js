@@ -1,7 +1,7 @@
-import { r as __toESM } from "./rolldown-runtime-C60lm6uB.js?release=40921c0adcb1";
-import { i as requireReact, r as requireJsxRuntime } from "./framework-D_rUT4EX.js?release=40921c0adcb1";
-import { P as ridesBoard, v as boardColor } from "./rider-appearance-Cs5aq3V7.js?release=40921c0adcb1";
-import { Nt as GraphicsGuard, bt as GLTFLoader, dt as setRiderPicture, r as applyLight, ut as markRiderSurfaces } from "./rider-outfit-BI9AmbRj.js?release=40921c0adcb1";
+import { r as __toESM } from "./rolldown-runtime-C60lm6uB.js?release=c4631eab9d6d";
+import { i as requireReact, r as requireJsxRuntime } from "./framework-D_rUT4EX.js?release=c4631eab9d6d";
+import { P as ridesBoard, v as boardColor } from "./rider-appearance-Cs5aq3V7.js?release=c4631eab9d6d";
+import { Nt as GraphicsGuard, bt as GLTFLoader, dt as setRiderPicture, r as applyLight, ut as markRiderSurfaces } from "./rider-outfit-BI9AmbRj.js?release=c4631eab9d6d";
 import {
   Gt as PlaneGeometry,
   I as CanvasTexture,
@@ -16,9 +16,9 @@ import {
   l as blankPose,
   on as Scene,
   q as DirectionalLight,
-} from "./replay-Bo7bmJ9f.js?release=40921c0adcb1";
-import { a as BoardSoles, c as buildBoard, d as placeBoard, n as boardLogoTexture, o as BoardGear, t as skyTexture, u as paintBoard } from "./rider-environment-CWsYLVtD.js?release=40921c0adcb1";
-import { t as RiderAnimator } from "./rider-animation-1mQglCn7.js?release=40921c0adcb1";
+} from "./replay-Bo7bmJ9f.js?release=c4631eab9d6d";
+import { a as BoardSoles, c as buildBoard, d as placeBoard, n as boardLogoTexture, o as BoardGear, t as skyTexture, u as paintBoard } from "./rider-environment-CWsYLVtD.js?release=c4631eab9d6d";
+import { t as RiderAnimator } from "./rider-animation-1mQglCn7.js?release=c4631eab9d6d";
 var React = __toESM(requireReact(), 1),
   jsxRuntime = requireJsxRuntime(),
   _defaultData = {

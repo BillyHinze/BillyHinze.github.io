@@ -233,7 +233,7 @@ export function openOwnerPanel(getToken) {
     () => api("/api/owner/summary").then((s) => loadReports(s.reports)).catch((e) => say(cupStatus, e.message, true)));
 
   const openDash = el("button", { type: "button", textContent: "Open full dashboard" });
-  openDash.onclick = () => { root.hidden = true; import("./owner-dashboard.js?release=40921c0adcb1").then((m) => m.openOwnerDashboard(getToken)); };
+  openDash.onclick = () => { root.hidden = true; import("./owner-dashboard.js?release=c4631eab9d6d").then((m) => m.openOwnerDashboard(getToken)); };
   addTab("dashboard", "Dashboard", el("section", {},
     el("h3", { textContent: "Dashboard" }),
     el("small", { textContent: "Live player counts, accounts, visits, runs and server health." }),

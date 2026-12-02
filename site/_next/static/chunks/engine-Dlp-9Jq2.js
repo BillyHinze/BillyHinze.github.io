@@ -1,5 +1,5 @@
-import { t as preloadModules } from "./index-CXkhr5iE.js?release=40921c0adcb1";
-import { a as parseRoom, i as roomName, o as splitPoseBatch, r as isActivity, s as isPosePacket } from "./live-protocol-j28FoPiw.js?release=40921c0adcb1";
+import { t as preloadModules } from "./index-CXkhr5iE.js?release=c4631eab9d6d";
+import { a as parseRoom, i as roomName, o as splitPoseBatch, r as isActivity, s as isPosePacket } from "./live-protocol-j28FoPiw.js?release=c4631eab9d6d";
 import {
   C as dropNumber,
   D as cleanScore,
@@ -37,7 +37,7 @@ import {
   w as duelTimes,
   x as duelWinner,
   y as scoreLabel,
-} from "./parks-1qsmaijL.js?release=40921c0adcb1";
+} from "./parks-1qsmaijL.js?release=c4631eab9d6d";
 import {
   $ as teamWinner,
   Bn as currentCupMap,
@@ -119,8 +119,8 @@ import {
   yn as CUP_LIVE_MS,
   yt as parseDuelRecord,
   zn as cupDropOrder,
-} from "./input-log-BvMdAwyG.js?release=40921c0adcb1";
-import { i as quickChat, l as foldName, t as QUICK_CHATS } from "./chat-DlnF30mF.js?release=40921c0adcb1";
+} from "./input-log-BvMdAwyG.js?release=c4631eab9d6d";
+import { i as quickChat, l as foldName, t as QUICK_CHATS } from "./chat-DlnF30mF.js?release=c4631eab9d6d";
 import {
   $ as BIG_AIR_LIP_SHARE,
   $n as watchLink,
@@ -267,7 +267,7 @@ import {
   z as activeRailBend,
   zn as countsForLeaderboard,
   zt as forestLineCourse,
-} from "./active-course-BUb4R-L7.js?release=40921c0adcb1";
+} from "./active-course-BUb4R-L7.js?release=c4631eab9d6d";
 import {
   A as outfitOrDefault,
   B as hasPoles,
@@ -278,7 +278,7 @@ import {
   v as boardColor,
   x as withBoardBoots,
   z as wearsHelmet,
-} from "./rider-appearance-Cs5aq3V7.js?release=40921c0adcb1";
+} from "./rider-appearance-Cs5aq3V7.js?release=c4631eab9d6d";
 import {
   $ as removeBalaclava,
   At as GRAPHICS_INTERRUPTED,
@@ -341,7 +341,7 @@ import {
   y as pieceVisible,
   yt as skinnedMeshes,
   z as poleParts,
-} from "./rider-outfit-BI9AmbRj.js?release=40921c0adcb1";
+} from "./rider-outfit-BI9AmbRj.js?release=c4631eab9d6d";
 import {
   $ as FloatType,
   $t as RGBADepthPacking,
@@ -446,8 +446,8 @@ import {
   y as packPose,
   yn as TubeGeometry,
   z as Color,
-} from "./replay-Bo7bmJ9f.js?release=40921c0adcb1";
-import { ReplayStore as ReplayStore, replayId as replayId } from "./replay-store-DlNSG3Tr.js?release=40921c0adcb1";
+} from "./replay-Bo7bmJ9f.js?release=c4631eab9d6d";
+import { ReplayStore as ReplayStore, replayId as replayId } from "./replay-store-DlNSG3Tr.js?release=c4631eab9d6d";
 import {
   a as highlightRanges,
   c as bitsPerSecond,
@@ -460,7 +460,7 @@ import {
   p as clipSize,
   s as videoBitrate,
   u as clipFileName,
-} from "./clip-export-Cda1zaM8.js?release=40921c0adcb1";
+} from "./clip-export-Cda1zaM8.js?release=c4631eab9d6d";
 import {
   _ as interviewMeshes,
   a as liftStations_rider_interview,
@@ -479,7 +479,7 @@ import {
   s as startArch,
   t as InterviewProps,
   u as safetyNet,
-} from "./rider-interview-1Ksa_0po.js?release=40921c0adcb1";
+} from "./rider-interview-1Ksa_0po.js?release=c4631eab9d6d";
 import {
   a as BoardSoles,
   c as buildBoard,
@@ -491,11 +491,11 @@ import {
   o as BoardGear,
   t as skyTexture,
   u as paintBoard,
-} from "./rider-environment-CWsYLVtD.js?release=40921c0adcb1";
-import { i as scaleLook, n as CarveCommitment, r as carveLookAmount, t as RiderAnimator } from "./rider-animation-1mQglCn7.js?release=40921c0adcb1";
-import { t as ParkCollisions } from "./park-collisions-BVQXeNDo.js?release=40921c0adcb1";
-import { t as forestLineCollisions } from "./forest-line-solids-D71Lgqaf.js?release=40921c0adcb1";
-import { t as halfpipeCollisions } from "./halfpipe-solids-BQjbOIHB.js?release=40921c0adcb1";
+} from "./rider-environment-CWsYLVtD.js?release=c4631eab9d6d";
+import { i as scaleLook, n as CarveCommitment, r as carveLookAmount, t as RiderAnimator } from "./rider-animation-1mQglCn7.js?release=c4631eab9d6d";
+import { t as ParkCollisions } from "./park-collisions-BVQXeNDo.js?release=c4631eab9d6d";
+import { t as forestLineCollisions } from "./forest-line-solids-D71Lgqaf.js?release=c4631eab9d6d";
+import { t as halfpipeCollisions } from "./halfpipe-solids-BQjbOIHB.js?release=c4631eab9d6d";
 function snowPoseTilt(slope, t, edge, groundRotation, i, a, isHalfpipe = !1) {
   return isHalfpipe ? leanPose(slope, t, edge, groundRotation, i, 32) : leanPoseB(slope, t, edge, groundRotation, i * (1 - a * 0.8));
 }
@@ -562,11 +562,11 @@ var POLE_HOLD_ANGLE = (45 * Math.PI) / 180,
     constructor(e) {
       ((this.point = new Vector3()), (this.hip = e.getObjectByName(`Hips`)));
     }
-    limit(e, t, n = 0) {
+    limit(group, ground, plunge = 0) {
       if (!this.hip) return 0;
       this.hip.getWorldPosition(this.point);
-      let r = Math.max(0, t(this.point.x, this.point.z) + 0.045 - n - this.point.y);
-      return ((e.position.y += r), r);
+      let r = Math.max(0, ground(this.point.x, this.point.z) + 0.045 - plunge - this.point.y);
+      return ((group.position.y += r), r);
     }
   };
 function drawRiderTracks(world, item, visible, trackTime, i, a, o) {
@@ -1357,49 +1357,49 @@ var trackReach = (carving, i) => 2.05 * trackWidthFactor(carving, i),
         binding && nose && i && this.skis.push({ binding: binding, nose: nose, tail: i });
       }
     }
-    pressClearance(e, t, n) {
-      e.updateWorldMatrix(!0, !0);
+    pressClearance(group, skiGround, pressCurve) {
+      group.updateWorldMatrix(!0, !0);
       let r = 1 / 0;
       for (let ski of this.skis)
         for (let i = 0; i <= 32; i++) {
           let a = -0.91 + (1.88 * i) / 32;
           for (let i of [-0.073, 0.073]) {
-            if ((this.point.set(i, skiCamber(a), a), n && n.compression > 1e-5))
-              bendSkiTip(this.point, n.compression, n.end).applyMatrix4(ski.binding.matrixWorld);
+            if ((this.point.set(i, skiCamber(a), a), pressCurve && pressCurve.compression > 1e-5))
+              bendSkiTip(this.point, pressCurve.compression, pressCurve.end).applyMatrix4(ski.binding.matrixWorld);
             else {
               let t = a > 0 ? ski.nose : ski.tail;
               (this.a.set(i, skiCamber(a), a - Math.sign(a) * SKI_BOOT_OFFSET).applyMatrix4(t.matrixWorld),
                 this.point.applyMatrix4(ski.binding.matrixWorld).lerp(this.a, smoothstepRange(0, 0.42, Math.abs(a) - SKI_BOOT_OFFSET)));
             }
-            r = Math.min(r, this.point.y - t(this.point.x, this.point.z));
+            r = Math.min(r, this.point.y - skiGround(this.point.x, this.point.z));
           }
         }
       return r;
     }
-    approachPress(e, t, n, r) {
+    approachPress(group, body, skiGround, r) {
       if (this.pressSupport || this.skis.length !== 2 || r >= 0.5) return;
-      let i = this.pressClearance(e, n),
+      let i = this.pressClearance(group, skiGround),
         a = clampValue(r + 0.008 - i, -0.35, 0) * (1 - smoothstepRange(0, 0.5, r));
-      a && ((t.position.y += a), t.updateWorldMatrix(!1, !0));
+      a && ((body.position.y += a), body.updateWorldMatrix(!1, !0));
     }
-    pressContact(e, t, n, r) {
+    pressContact(group, body, skiGround, pressCurve) {
       this.skis.length === 2 &&
         ((this.pressSupport = !0),
-        (this.pressLift = Math.max(-0.15, 0.008 - this.pressClearance(e, n, r))),
-        (t.position.y += this.pressLift),
-        t.updateWorldMatrix(!1, !0));
+        (this.pressLift = Math.max(-0.15, 0.008 - this.pressClearance(group, skiGround, pressCurve))),
+        (body.position.y += this.pressLift),
+        body.updateWorldMatrix(!1, !0));
     }
-    leavePress(e, t, n, r, i, a, o = !0, s = !1) {
+    leavePress(group, body, skiGround, airborne, i, a, o = !0, s = !1) {
       if (!o) {
         ((this.pressLift = 0), (this.pressSupport = !1));
         return;
       }
       if (!this.pressSupport) return;
-      let c = r && i < 0.28;
-      (c && (t.position.y += this.pressLift * (1 - smoothstepRange(0, 0.28, i))), t.updateWorldMatrix(!1, !0));
-      let pressClearance = this.pressClearance(e, n, a),
+      let c = airborne && i < 0.28;
+      (c && (body.position.y += this.pressLift * (1 - smoothstepRange(0, 0.28, i))), body.updateWorldMatrix(!1, !0));
+      let pressClearance = this.pressClearance(group, skiGround, a),
         pressLift = c || s || pressClearance < 0 ? Math.max(0, 0.008 - pressClearance) : 0;
-      (pressLift > 0 && ((t.position.y += pressLift), t.updateWorldMatrix(!1, !0)),
+      (pressLift > 0 && ((body.position.y += pressLift), body.updateWorldMatrix(!1, !0)),
         c || (this.pressLift = pressLift),
         !c && !s && pressLift === 0 && (this.pressSupport = !1));
     }
@@ -1805,14 +1805,14 @@ var WIND_MIX = 0.5,
     get now() {
       return this.clock ?? this.ctx?.currentTime ?? 0;
     }
-    static offline(t, n, r = 48e3) {
+    static offline(audio, n, r = 48e3) {
       let i = new e(),
         a = new OfflineAudioContext(2, Math.max(1, Math.ceil(n * r)), r);
       return (
         (i.ctx = a),
         (i.clock = 0),
-        (i.mix = { ...t.mix }),
-        (i.sfx = t.sfx),
+        (i.mix = { ...audio.mix }),
+        (i.sfx = audio.sfx),
         (i.offlineRender = !0),
         (i.master = a.createGain()),
         i.master.connect(a.destination),
@@ -1990,10 +1990,10 @@ var WIND_MIX = 0.5,
     play(e, t, { rate = 1, lowpass = 0, bus = `effects`, delay = 0 } = {}) {
       return this.playInto(e, t, bus === `wind` ? this.wind : this.effects, { rate, lowpass, delay });
     }
-    playInto(e, t, n, { rate = 1, lowpass = 0, delay = 0, offset = 0 } = {}) {
+    playInto(e, t, input, { rate = 1, lowpass = 0, delay = 0, offset = 0 } = {}) {
       let ctx = this.ctx,
         buffer = this.sfx.get(e);
-      if (!ctx || !n || !buffer || this.muted) return !1;
+      if (!ctx || !input || !buffer || this.muted) return !1;
       let bufferSource = ctx.createBufferSource(),
         gain = ctx.createGain();
       ((bufferSource.buffer = buffer),
@@ -2006,7 +2006,7 @@ var WIND_MIX = 0.5,
       }
       return (
         bufferSource.connect(d),
-        gain.connect(n),
+        gain.connect(input),
         bufferSource.start(this.now + delay, offset),
         (bufferSource.onended = () => {
           (bufferSource.disconnect(), gain.disconnect(), d !== gain && d.disconnect());
@@ -2311,8 +2311,8 @@ var WIND_MIX = 0.5,
   VOICE_MAX_DISTANCE = 80,
   VOICE_REF_DISTANCE = 6,
   VOICE_ROLLOFF = 1.5;
-function nearbyVoices(e, vector, n) {
-  return e
+function nearbyVoices(cameraPosition, vector, n) {
+  return cameraPosition
     .filter((item) => item.pose.phase === `skiing`)
     .map((item) => ({ r: item, d: Math.hypot(item.pose.x - vector.x, item.pose.y - vector.y, item.pose.z - vector.z) / (n.has(item.key) ? VOICE_KNOWN_RANGE : 1) }))
     .filter((item) => item.d < 35)
@@ -2496,10 +2496,10 @@ var RiderSounds = class {
     constructor(audio) {
       ((this.voices = new Map()), (this.out = null), (this.audio = audio));
     }
-    frame(e, vector) {
+    frame(cameraPosition, vector) {
       let context = this.audio.context;
       if (!context || !this.audio.ready || !this.audio.effects) return;
-      let r = nearbyVoices(e, vector, new Set(this.voices.keys())),
+      let r = nearbyVoices(cameraPosition, vector, new Set(this.voices.keys())),
         i = new Set(r.map((item) => item.key));
       for (let [voice, t] of this.voices) i.has(voice) || (t.stop(), this.voices.delete(voice));
       if (r.length) {
@@ -2557,14 +2557,14 @@ async function renderReplayAudio(audio, player, start, end, i, a) {
       p = heardEvents.sample(sample, i, j > 0 && !d && i <= u && i < end);
     for (let item of player.eventsBetween(u, i)) heardEvents.event(item, offline);
     (offline.update(p), (u = i));
-    let m = [];
+    let cameraPosition = [];
     for (let item of l) {
       let time = riderTime(item.track, i);
       if (time === null) {
         item.last = -1;
         continue;
       }
-      (m.push({
+      (cameraPosition.push({
         key: item.track,
         pose: item.player.sample(time),
         time: time,
@@ -2574,7 +2574,7 @@ async function renderReplayAudio(audio, player, start, end, i, a) {
     }
     let h = Math.sin(sample.travelHeading),
       g = Math.cos(sample.travelHeading);
-    replayVoices.frame(m, { x: sample.x - h * 5, y: sample.y + 2, z: sample.z - g * 5, fx: h, fz: g });
+    replayVoices.frame(cameraPosition, { x: sample.x - h * 5, y: sample.y + 2, z: sample.z - g * 5, fx: h, fz: g });
   }
   let render = await offline.render();
   return render ? measureLoudness(render) : null;
@@ -5376,11 +5376,11 @@ var FULLSCREEN_VERTEX = `varying vec2 vUv; void main(){ vUv=uv; gl_Position=vec4
           (this.material.needsUpdate = !0));
       }
     }
-    setAir(e, t, n, r, i) {
+    setAir(sun, color, intensity, fog, i) {
       let uniforms = this.material.uniforms;
-      (uniforms.sunDirection.value.copy(e),
-        uniforms.sunColor.value.copy(t).multiplyScalar(n * 0.12),
-        uniforms.airColor.value.copy(r),
+      (uniforms.sunDirection.value.copy(sun),
+        uniforms.sunColor.value.copy(color).multiplyScalar(intensity * 0.12),
+        uniforms.airColor.value.copy(fog),
         (uniforms.airReach.value = i));
     }
     setSmooth(smooth) {
@@ -5449,8 +5449,8 @@ var FULLSCREEN_VERTEX = `varying vec2 vUv; void main(){ vUv=uv; gl_Position=vec4
     reset(e) {
       (Object.assign(this.previous, e), Object.assign(this.pose, e), this.previousAir.copy(e.airOrientation));
     }
-    beforeStep(e) {
-      (Object.assign(this.previous, e), this.previousAir.copy(e.airOrientation));
+    beforeStep(simulation) {
+      (Object.assign(this.previous, simulation), this.previousAir.copy(simulation.airOrientation));
     }
     sample(vector, t) {
       let previous = this.previous,
@@ -5507,13 +5507,13 @@ var FULLSCREEN_VERTEX = `varying vec2 vUv; void main(){ vUv=uv; gl_Position=vec4
     reset() {
       ((this.pressed = !1), (this.easing = !1), (this.age = 1 / 0), (this.rate = 14));
     }
-    groundRate(e, t) {
-      return ((this.rate = t.landingPrepare < 0 ? 8 : Math.min(14, this.rate + (6 * e) / GROUND_EASE_SECONDS)), this.rate);
+    groundRate(e, vector) {
+      return ((this.rate = vector.landingPrepare < 0 ? 8 : Math.min(14, this.rate + (6 * e) / GROUND_EASE_SECONDS)), this.rate);
     }
-    groundEase(e, t, n) {
+    groundEase(e, vector, lip) {
       let r = 1 - Math.exp(-this.rate * e);
-      if (t.grind || t.landingPrepare < 0) return r;
-      let i = Math.min(1, Math.max(0, (n - GROUND_EASE_START) / (1 - GROUND_EASE_START))),
+      if (vector.grind || vector.landingPrepare < 0) return r;
+      let i = Math.min(1, Math.max(0, (lip - GROUND_EASE_START) / (1 - GROUND_EASE_START))),
         a = (this.rate - 8) / 6;
       return Math.max(r, i * i * (3 - 2 * i) * a);
     }
@@ -8528,7 +8528,7 @@ var TerrainChunks = class {
       (this.reset(), (this.chunks = []));
     }
   },
-  CORDUROY_WORKER_PATH = `/_next/static/groomed-corduroy-worker-BMqafaAk.js?release=40921c0adcb1`;
+  CORDUROY_WORKER_PATH = `/_next/static/groomed-corduroy-worker-BMqafaAk.js?release=c4631eab9d6d`;
 function geometryToMessage(geometry) {
   return {
     attributes: Object.entries(geometry.attributes).map(([e, t]) => ({ name: e, size: t.itemSize, values: t.array })),
@@ -9175,11 +9175,11 @@ var AlpineSky = class extends Mesh {
         (c.dispose(), this.materials.push(shaderMaterial));
       }
     }
-    cull(e) {
-      e.getWorldDirection(this.look);
+    cull(viewCamera) {
+      viewCamera.getWorldDirection(this.look);
       let t = Math.hypot(this.look.x, this.look.z) < 0.64,
         n = Math.atan2(this.look.x, this.look.z),
-        r = (2 * Math.atan(Math.tan((e.fov * Math.PI) / 360) * e.aspect)) / 2 + Math.PI / HORIZON_SEGMENTS + 0.7;
+        r = (2 * Math.atan(Math.tan((viewCamera.fov * Math.PI) / 360) * viewCamera.aspect)) / 2 + Math.PI / HORIZON_SEGMENTS + 0.7;
       for (let { mesh, angle } of this.sectors) {
         let a = Math.abs(((((angle - n) % TAU) + TAU * 1.5) % TAU) - Math.PI);
         mesh.visible = t || a < r;
@@ -9818,8 +9818,8 @@ var ForestCards = class {
   setQuality(quality) {
     quality !== this.quality && ((this.quality = quality), (this.last.x = 1 / 0));
   }
-  addCells(e, t, n, r) {
-    let i = n.clone();
+  addCells(e, geometry, material, r) {
+    let i = material.clone();
     ((i.vertexColors = !0),
       (i.onBeforeCompile = (e) => {
         ((e.uniforms.cardFocus = this.cardFocus),
@@ -9843,10 +9843,10 @@ uniform vec2 cardRange;
         n = a.get(e) ?? [];
       (n.push(item), a.set(e, n));
     }
-    let attribute = t.getAttribute(`position`),
-      s = t.getAttribute(`normal`),
-      c = t.getAttribute(`uv`),
-      index = t.getIndex(),
+    let attribute = geometry.getAttribute(`position`),
+      s = geometry.getAttribute(`normal`),
+      c = geometry.getAttribute(`uv`),
+      index = geometry.getIndex(),
       count = attribute.count,
       vector3 = new Vector3(),
       matrix3 = new Matrix3(),
@@ -10560,8 +10560,8 @@ var _powderCollisionsData = { radius: 0.06, height: 2.2, reach: 0.3 },
     constructor(...e) {
       (super(...e), (this.firs = new ParkCollisions()));
     }
-    addFir(e, t, n, r) {
-      this.firs.addPost(e, t, n, r, _powderCollisionsData.radius, _powderCollisionsData.height);
+    addFir(e, t, i, r) {
+      this.firs.addPost(e, t, i, r, _powderCollisionsData.radius, _powderCollisionsData.height);
     }
     sweep(e, t, n, r = ``) {
       let i = super.sweep(e, t, n, r),
@@ -11293,12 +11293,12 @@ transformed.y+=groomFormHeight(position,normal);`,
         }
       }
     }
-    setUltraLight(e) {
+    setUltraLight(snowUltra) {
       let shadow = this.shadows.shadow,
-        n = e ? 4096 : 2048,
-        r = e ? 120 : 85;
+        n = snowUltra ? 4096 : 2048,
+        r = snowUltra ? 120 : 85;
       if (shadow.mapSize.x === n) return;
-      (shadow.mapSize.set(n, n), (shadow.radius = e ? 1.6 : 1));
+      (shadow.mapSize.set(n, n), (shadow.radius = snowUltra ? 1.6 : 1));
       let camera = shadow.camera;
       ((camera.left = camera.bottom = -r),
         (camera.right = camera.top = r),
@@ -11882,7 +11882,7 @@ totalEmissiveRadiance+=dyeColor*dyeMask*.25;`,
     set trackTime(time) {
       (this.powderTracks && (this.powderTracks.time = time), this.groomedTracks && (this.groomedTracks.time = time));
     }
-    stampTracks(e, t, n, r, i = 0, a = 0, o = 0, s, c = !1, l = 1) {
+    stampTracks(e, t, n, r, i = 0, a = 0, speed = 0, s, c = !1, l = 1) {
       if (this.powderTracks) {
         let powderTracks = this.powderTracks;
         s ??= powderTracks.pen;
@@ -11901,15 +11901,15 @@ totalEmissiveRadiance+=dyeColor*dyeMask*.25;`,
         let trackDepth = findTrackDepth(e, t, n, (e, t) => this.drawnPowder(e, t));
         if (!powderTracks.drawing(s)) {
           if (
-            (powderTracks.stamp(trackDepth.tail.x - Math.sin(n) * 0.6, trackDepth.tail.z - Math.cos(n) * 0.6, n, r, a, s, o),
-            powderTracks.stamp(trackDepth.tail.x, trackDepth.tail.z, n, r, a, s, o))
+            (powderTracks.stamp(trackDepth.tail.x - Math.sin(n) * 0.6, trackDepth.tail.z - Math.cos(n) * 0.6, n, r, a, s, speed),
+            powderTracks.stamp(trackDepth.tail.x, trackDepth.tail.z, n, r, a, s, speed))
           ) {
             let segment = powderTracks.segmentOf(s);
             segment && this.paintPowderSegment(segment);
           }
         } else if ((trackDepth.nose.x - s.previous.x) * Math.sin(n) + (trackDepth.nose.z - s.previous.z) * Math.cos(n) < 0) return;
         else {
-          if (!powderTracks.follow(e, t, trackDepth.nose.x, trackDepth.nose.z, n, r, a, s, o)) {
+          if (!powderTracks.follow(e, t, trackDepth.nose.x, trackDepth.nose.z, n, r, a, s, speed)) {
             this.clearTrackCursor(s);
             return;
           }
@@ -11917,13 +11917,13 @@ totalEmissiveRadiance+=dyeColor*dyeMask*.25;`,
           cutAhead && this.paintPowderSegment(cutAhead);
           return;
         }
-        if (!powderTracks.stamp(trackDepth.nose.x, trackDepth.nose.z, n, r, a, s, o)) return;
+        if (!powderTracks.stamp(trackDepth.nose.x, trackDepth.nose.z, n, r, a, s, speed)) return;
         let segment = powderTracks.segmentOf(s);
         (segment && this.paintPowderSegment(segment), (s.painted = { x: trackDepth.nose.x, z: trackDepth.nose.z }));
         return;
       }
       if (this.snowUltra) {
-        this.groomedTracks?.stamp(e, t, n, r, i, a, o, s, c, l);
+        this.groomedTracks?.stamp(e, t, n, r, i, a, speed, s, c, l);
         return;
       }
       if (s) return;
@@ -12105,15 +12105,15 @@ roughnessFactor=mix(roughnessFactor,1.,snowMatte);`,
       let { index, weights } = terrainCell(section, e, t);
       return r.getY(index[0]) * weights[0] + r.getY(index[1]) * weights[1] + r.getY(index[2]) * weights[2];
     }
-    static segmentReach(e) {
-      return Math.max(trackReach(e.carving, e.landing), 1.35 * trackWidthFactor(e.carving, e.landing)) / 2;
+    static segmentReach(segment) {
+      return Math.max(trackReach(segment.carving, segment.landing), 1.35 * trackWidthFactor(segment.carving, segment.landing)) / 2;
     }
     chunkHolds(snowChunk, segment) {
       let segmentReach = e.segmentReach(segment);
       return Math.max(segment.az, segment.bz) + segmentReach >= snowChunk.start && Math.min(segment.az, segment.bz) - segmentReach <= snowChunk.end;
     }
-    static chunkPoint(e, t, n) {
-      return [t - center(n) + COURSE_WIDTH / 2, n - e.start];
+    static chunkPoint(snowChunk, t, n) {
+      return [t - center(n) + COURSE_WIDTH / 2, n - snowChunk.start];
     }
     paintPowderSegment(segment) {
       for (let snowChunk of this.snowChunks) {
@@ -12197,13 +12197,13 @@ roughnessFactor=mix(roughnessFactor,1.,snowMatte);`,
           shadow && (shadow.map?.dispose(), (shadow.map = null), shadow.mapPass?.dispose(), (shadow.mapPass = null), (shadow.needsUpdate = !0));
         }));
     }
-    prepareSnowFrame(e) {
+    prepareSnowFrame(renderer) {
       (this.groomedTracks?.flush(),
-        e &&
+        renderer &&
           this.snowUltra &&
           this.groomedMask &&
           this.groomedTracks &&
-          this.groomedMask.prepare(e, this.groomedFocus.x, this.groomedFocus.y, this.groomedTracks.revision),
+          this.groomedMask.prepare(renderer, this.groomedFocus.x, this.groomedFocus.y, this.groomedTracks.revision),
         MAP_VISUALS.powder && this.uploadTracks());
     }
     uploadTracks() {
@@ -17146,17 +17146,17 @@ var ApexInputLog = class extends InputLog {
     constructor() {
       ((this.full = FULL_DETAIL_RIDERS.performance), (this.previous = new Map()));
     }
-    select(e) {
+    select(a) {
       let t = (a) => a.distance * (this.previous.get(a.id) === `full` ? DETAIL_HYSTERESIS : 1),
         set = new Set(
-          e
+          a
             .filter((item) => item.distance < 70 + (this.previous.get(item.id) === `full` ? 10 : 0))
             .sort((a, b) => t(a) - t(b))
             .slice(0, this.full)
             .map((item) => item.id),
         ),
         previous = new Map();
-      for (let item of e)
+      for (let item of a)
         previous.set(
           item.id,
           set.has(item.id)
@@ -17221,7 +17221,7 @@ var meshoptDecoder = null,
   meshoptSimplifierLoad = null;
 function loadMeshoptDecoder() {
   return (meshoptDecoderLoad ??= preloadModules(async () => {
-    let { MeshoptDecoder } = await import(`./meshopt_decoder.module-BZIm-ZeI.js?release=40921c0adcb1`);
+    let { MeshoptDecoder } = await import(`./meshopt_decoder.module-BZIm-ZeI.js?release=c4631eab9d6d`);
     return { MeshoptDecoder };
   }, [])
     .then(async ({ MeshoptDecoder }) => (await MeshoptDecoder.ready, (meshoptDecoder = MeshoptDecoder), !0))
@@ -17230,7 +17230,7 @@ function loadMeshoptDecoder() {
 var hasMeshoptDecoder = () => meshoptDecoder !== null;
 function loadMeshoptSimplifier() {
   return (meshoptSimplifierLoad ??= preloadModules(async () => {
-    let { MeshoptSimplifier } = await import(`./meshopt_simplifier-CBAELZFd.js?release=40921c0adcb1`);
+    let { MeshoptSimplifier } = await import(`./meshopt_simplifier-CBAELZFd.js?release=c4631eab9d6d`);
     return { MeshoptSimplifier };
   }, [])
     .then(async ({ MeshoptSimplifier }) => (await MeshoptSimplifier.ready, (meshoptSimplifier = MeshoptSimplifier), !0))
@@ -17818,7 +17818,7 @@ var _riderRigVector3 = new Vector3(0, 1, 0),
         e instanceof Mesh && (e.castShadow = !this.ghost && this.detail === `full`);
       });
     }
-    seek(e, t) {
+    seek(player, time) {
       (this.skin.restore(),
         this.animator.dispose(),
         (this.animator = new RiderAnimator(this.model, this.clips)),
@@ -17826,18 +17826,18 @@ var _riderRigVector3 = new Vector3(0, 1, 0),
         (this.airPivot = 0),
         this.flipHips.reset(),
         this.equipment.reset());
-      let n = Math.max(0, Math.floor((t - 2.5) * 30)),
+      let n = Math.max(0, Math.floor((time - 2.5) * 30)),
         r = n / 30;
       this.animator.mixer.setTime(r);
       for (let j = 0; j < r; j += 1 / 30) {
-        let sample = e.sample(j);
+        let sample = player.sample(j);
         this.animator.followLook(1 / 30, sample, sample.input);
       }
-      let i = e.sample(r);
-      this.apply(0, i, i.input, e.bodyAt(r), !0);
-      for (let a = n + 1; a <= Math.ceil(t * 30); a++) {
-        let n = Math.min(t, a / 30);
-        (this.events(e.eventsBetween(r, n)), (i = e.sample(n)), this.apply(n - r, i, i.input, e.bodyAt(n)), (r = n));
+      let i = player.sample(r);
+      this.apply(0, i, i.input, player.bodyAt(r), !0);
+      for (let a = n + 1; a <= Math.ceil(time * 30); a++) {
+        let n = Math.min(time, a / 30);
+        (this.events(player.eventsBetween(r, n)), (i = player.sample(n)), this.apply(n - r, i, i.input, player.bodyAt(n)), (r = n));
       }
     }
     floatPowder(e, vector, n) {
@@ -19220,15 +19220,15 @@ var DuelSession = class {
     cancel() {
       this.outgoing &&= (this.send({ op: `cancel`, code: this.outgoing.code }), null);
     }
-    accept(e, t) {
-      let n = t === void 0 ? this.shown(e) : (this.standing(e).find((item) => item.code === t) ?? null);
+    accept(now, t) {
+      let n = t === void 0 ? this.shown(now) : (this.standing(now).find((item) => item.code === t) ?? null);
       !n ||
         n.accepted ||
         this.going ||
-        ((n.accepted = !0), (n.at = e), this.send({ op: `accept`, code: n.code, to: n.id }));
+        ((n.accepted = !0), (n.at = now), this.send({ op: `accept`, code: n.code, to: n.id }));
     }
-    decline(e, t) {
-      let n = t === void 0 ? this.shown(e) : (this.standing(e).find((item) => item.code === t) ?? null);
+    decline(now, t) {
+      let n = t === void 0 ? this.shown(now) : (this.standing(now).find((item) => item.code === t) ?? null);
       n &&
         (this.send({ op: `decline`, code: n.code, to: n.id }), (this.incoming = this.incoming.filter((item) => item !== n)));
     }
@@ -19282,11 +19282,11 @@ var DuelSession = class {
       (t.some((item) => item.accepted) && this.say(`IT EXPIRED`, e),
         t.length && (this.incoming = this.incoming.filter((item) => !t.includes(item))));
     }
-    standing(e) {
-      return this.incoming.filter((item) => e - item.at <= (item.accepted ? ACCEPTED_INVITE_TIMEOUT_MS : INVITE_TIMEOUT_MS));
+    standing(now) {
+      return this.incoming.filter((item) => now - item.at <= (item.accepted ? ACCEPTED_INVITE_TIMEOUT_MS : INVITE_TIMEOUT_MS));
     }
-    shown(e) {
-      return this.incoming.filter((item) => e - item.at <= 3e4).at(-1) ?? null;
+    shown(now) {
+      return this.incoming.filter((item) => now - item.at <= 3e4).at(-1) ?? null;
     }
     say(text, t) {
       this.note = { text: text, until: t + INVITE_NOTE_MS };
@@ -21021,10 +21021,10 @@ var _goProCameraData = {
       (this.lying.setFromEuler(this.angles.set(HELMET_DOWN_LOOK, Math.atan2(-this.look.x, -this.look.z), 0)),
         this.orientation.slerp(this.lying, this.lifted * n));
     }
-    face(e, t) {
+    face(face, looks) {
       (this.head.matrixWorld.decompose(this.at, this.turn, this.scale),
-        e.copy(_helmetCameraVector3).applyMatrix4(this.head.matrixWorld),
-        t.set(0, 0, 1).applyQuaternion(this.turn));
+        face.copy(_helmetCameraVector3).applyMatrix4(this.head.matrixWorld),
+        looks.set(0, 0, 1).applyQuaternion(this.turn));
     }
   },
   clampEdit = (apex, t, n) => Math.max(t, Math.min(n, apex)),
@@ -21942,8 +21942,8 @@ var clampFilm = (e, t, n) => Math.max(t, Math.min(n, e)),
     setRig(e) {
       this.follow.rig = cleanCameraRig(e);
     }
-    wear(e) {
-      this.helmet = new HelmetCamera(e, this.ground);
+    wear(head) {
+      this.helmet = new HelmetCamera(head, this.ground);
     }
     advance(e, t, n) {
       return n === `cinematic` && this.director ? this.director.edit.advance(e, t) : e + t;
@@ -21954,8 +21954,8 @@ var clampFilm = (e, t, n) => Math.max(t, Math.min(n, e)),
     film(i, lastShot) {
       return lastShot === `cinematic` && this.director ? this.director.edit.filmTime(i) : i;
     }
-    source(e, t) {
-      return t === `cinematic` && this.director ? this.director.edit.sourceTime(e) : e;
+    source(film, shot) {
+      return shot === `cinematic` && this.director ? this.director.edit.sourceTime(film) : film;
     }
     features() {
       return this.director?.actions ?? [];
@@ -22885,8 +22885,8 @@ var IdleWatch = class {
     touch(since) {
       this.since = since;
     }
-    countdown(e) {
-      return this.kind && e !== null && e <= _idleWatchDataB[this.kind] ? Math.max(0, Math.ceil(e)) : null;
+    countdown(update) {
+      return this.kind && update !== null && update <= _idleWatchDataB[this.kind] ? Math.max(0, Math.ceil(update)) : null;
     }
   },
   RENDER_SCALE_MIN = 0.5,
@@ -23536,13 +23536,13 @@ var CROWD_NEAR = 20,
     constructor(spray, powder = !1) {
       ((this.riders = new Map()), (this.throws = []), (this.frame = 0), (this.spray = spray), (this.powder = powder));
     }
-    rider(e, simulation, n, r, i = !1) {
-      let a = this.riders.get(e),
+    rider(item, simulation, seen, r, i = !1) {
+      let a = this.riders.get(item),
         o = !a || this.frame - a.seen > 30;
       if (
         (a ||
           ((a = { air: !1, bar: !1, crashed: !1, carry: 0, seen: 0, vy: 0, x: simulation.x, z: simulation.z, covered: 0 }),
-          this.riders.set(e, a)),
+          this.riders.set(item, a)),
         o)
       )
         a.covered = 0;
@@ -23551,7 +23551,7 @@ var CROWD_NEAR = 20,
         e < 80 && (a.covered += (e - a.covered) * Math.min(1, r / 0.1));
       }
       ((a.x = simulation.x), (a.z = simulation.z));
-      let s = Math.min(1, Math.max(0, (CROWD_FAR - n) / (CROWD_FAR - CROWD_NEAR)));
+      let s = Math.min(1, Math.max(0, (CROWD_FAR - seen) / (CROWD_FAR - CROWD_NEAR)));
       if (!o && s > 0) {
         let e = a.air && !simulation.airborne && !simulation.grind && simulation.crashTime <= 0,
           n = !a.air && simulation.airborne && !a.bar,
@@ -24669,19 +24669,19 @@ var GameRuntime = class e {
   setQuality(quality) {
     let t = cleanQuality(quality),
       enabled = isHighQuality(t),
-      r = t === `ultra`;
+      snowUltra = t === `ultra`;
     ((this.quality = t),
       (this.liveDetails.full = FULL_DETAIL_RIDERS[t]),
-      this.particles.setDensity(r ? 1 : enabled ? 0.8 : 0.45),
-      this.particles.setUltra(r ? this.world.air : null),
+      this.particles.setDensity(snowUltra ? 1 : enabled ? 0.8 : 0.45),
+      this.particles.setUltra(snowUltra ? this.world.air : null),
       (this.renderer.shadowMap.enabled = enabled),
-      this.world.setSnowDetail(enabled, r),
-      this.world.setUltraLight(r),
+      this.world.setSnowDetail(enabled, snowUltra),
+      this.world.setUltraLight(snowUltra),
       this.world.setPlainLight(!enabled),
       this.world.setLightBackground(!enabled),
       this.world.scenery.set(!enabled),
       this.effects.setSmooth(enabled),
-      this.effects.setUltra(r),
+      this.effects.setUltra(snowUltra),
       (this.scene.environment = enabled ? this.environment.texture : null),
       setRiderPicture(this.scene, enabled ? this.riderPicture.texture : null, RIDER_PICTURE_SCALE, 1 / RIDER_PICTURE_SCALE),
       this.renderScale.reset(),
@@ -25638,7 +25638,7 @@ var GameRuntime = class e {
     let i = new ReplayPlayer(replay),
       a = new SpectatorCamera(shoulderHeight, replay, this.world.cameraObstacles, gateLine(i.sample(0).z), {
         tv: this.parkTv(),
-        atGate: (e) => e.z < PARK_ENTRY_Z + ENTRY_CAMERA_AHEAD,
+        atGate: (vector) => vector.z < PARK_ENTRY_Z + ENTRY_CAMERA_AHEAD,
       });
     (a.reset(i.sample(0)), puppet.head && a.wear(puppet.head));
     let riders = new RemoteRiders(
@@ -25761,7 +25761,7 @@ var GameRuntime = class e {
     return new ClipTimeline(
       this.clipCuts(item),
       (e) => review.camera.film(e, review.shot),
-      (e) => review.camera.source(e, review.shot),
+      (film) => review.camera.source(film, review.shot),
     );
   }
   watchEdit() {
@@ -25811,8 +25811,8 @@ var GameRuntime = class e {
     if (seen && (!r || hud.drop !== seen.drop)) {
       this.seen = null;
       let t = dropNumber(seen.drop),
-        r = duel.state.runs[otherSide(hud.me)][t - 1];
-      typeof r == `number` && seen.run.frames > 0 && this.seenRuns.set(t, seen.run.finish(r));
+        score = duel.state.runs[otherSide(hud.me)][t - 1];
+      typeof score == `number` && seen.run.frames > 0 && this.seenRuns.set(t, seen.run.finish(score));
     }
     if (!r) return;
     let a = this.live.get(this.watchedId());
@@ -26004,20 +26004,20 @@ var GameRuntime = class e {
       (this.camera.near = review.camera.oriented ? HELMET_CAMERA_NEAR : CAMERA_NEAR),
       (review.riders.bootReach = _gameRuntimeData[this.quality]),
       (review.riders.fullRiders = FULL_DETAIL_RIDERS[this.quality]));
-    let l = [],
+    let cameraPosition = [],
       u = review.playing && !this.exporting;
     (review.riders.update(
       review.time,
       a,
       this.camera.position,
-      (e, n, r) => review.crowd.rider(e, n, r, a),
+      (item, simulation, seen) => review.crowd.rider(item, simulation, seen, a),
       u
         ? (key, pose, time, events) => {
-            l.push({ key: key, pose: pose, time: time, events: events });
+            cameraPosition.push({ key: key, pose: pose, time: time, events: events });
           }
         : void 0,
     ),
-      u ? (this.replayVoices ??= new ReplayVoices(this.audio)).frame(l, this.hearFrom()) : this.replayVoices?.clear(),
+      u ? (this.replayVoices ??= new ReplayVoices(this.audio)).frame(cameraPosition, this.hearFrom()) : this.replayVoices?.clear(),
       review.crowd.flush(a),
       this.particles.update(a),
       (this.camera.fov = review.camera.fov),
@@ -26397,8 +26397,8 @@ var GameRuntime = class e {
           }
         }
       },
-      score: (e, score) => {
-        let get = this.live.get(e);
+      score: (id, score) => {
+        let get = this.live.get(id);
         get &&
           (this.duel && (this.duelLive.score = score),
           score < (get.peak ?? 0) && (get.recordSaid = !1),
@@ -26433,19 +26433,19 @@ var GameRuntime = class e {
             ((this.cupRefused = null), this.emit());
           }, 9e3)));
       },
-      cupGo: (e, t) => {
-        (cupLink?.code === e && !cupLink.watch) ||
-          !CUP_CODE.test(e) ||
-          !CUP_MAPS.includes(t) ||
-          ((this.cupJoining = !0), this.emit(), window.location.assign(cupUrl(t, e)));
+      cupGo: (code, map) => {
+        (cupLink?.code === code && !cupLink.watch) ||
+          !CUP_CODE.test(code) ||
+          !CUP_MAPS.includes(map) ||
+          ((this.cupJoining = !0), this.emit(), window.location.assign(cupUrl(map, code)));
       },
-      cupView: (e) => {
+      cupView: (view) => {
         if (cupLink) {
-          if (cupLink.watch && e.you && e.event.phase !== `over` && !this.cupJoining) {
-            ((this.cupJoining = !0), this.emit(), window.location.assign(cupUrl(currentCupMap(e.event), cupLink.code)));
+          if (cupLink.watch && view.you && view.event.phase !== `over` && !this.cupJoining) {
+            ((this.cupJoining = !0), this.emit(), window.location.assign(cupUrl(currentCupMap(view.event), cupLink.code)));
             return;
           }
-          (this.train?.receive({ ...e, you: e.you ?? ``, scheduled: !1 }, Date.now()), this.emit());
+          (this.train?.receive({ ...view, you: view.you ?? ``, scheduled: !1 }, Date.now()), this.emit());
         }
       },
       duelRecord: (duelRecord) => {
@@ -26494,16 +26494,16 @@ var GameRuntime = class e {
           this.duel.afk(e.drop, performance.now(), e.slot) &&
           this.emit();
       },
-      duel: (e) => {
-        if (e.op === `camera`) {
+      duel: (duelSnapshot) => {
+        if (duelSnapshot.op === `camera`) {
           this.duel &&
-            e.camera &&
-            (this.rigs.set(e.id, e.camera), e.id === this.watchedId() && this.spectator?.setRig(e.camera));
+            duelSnapshot.camera &&
+            (this.rigs.set(duelSnapshot.id, duelSnapshot.camera), duelSnapshot.id === this.watchedId() && this.spectator?.setRig(duelSnapshot.camera));
           return;
         }
-        if (this.mountain?.riders.get(e.id)?.watch) return;
+        if (this.mountain?.riders.get(duelSnapshot.id)?.watch) return;
         let now = performance.now();
-        (this.duel ? this.duel.receive(e, now) : this.invites?.receive(e, now), this.emit());
+        (this.duel ? this.duel.receive(duelSnapshot, now) : this.invites?.receive(duelSnapshot, now), this.emit());
       },
     };
     ((this.mountain = isTrainLive
@@ -27235,7 +27235,7 @@ var GameRuntime = class e {
       i = r ? this.besideYou() : null,
       a = [],
       o = this.duel ? this.watchedId() : (this.cupSubject() ?? this.trainWatched ?? 0),
-      s = [];
+      cameraPosition = [];
     for (let [key, item] of this.live) {
       if ((item.bubble && time > (item.bubbleUntil ?? 0) && (disposePlate(item.bubble), (item.bubble = null)), !item.puppet)) {
         (item.events.due(item.renderPose, !1, time), (item.shown = !1));
@@ -27257,7 +27257,7 @@ var GameRuntime = class e {
           this.duel && (!(this.duel instanceof TeamMatch) || key === o) && this.duelTrick(n),
           this.seen && key === this.watchedId() && this.seen.run.event(n.kind, n.text, n.score, n.impact, n.landing));
       if (
-        (events && s.push({ key: key, pose: renderPose, time: time, events: events }),
+        (events && cameraPosition.push({ key: key, pose: renderPose, time: time, events: events }),
         drawRiderTracks(this.world, item, visible, time, this.camera.position, isShirakumo, this.quality !== `ultra`),
         !visible)
       )
@@ -27281,7 +27281,7 @@ var GameRuntime = class e {
           a === `full` && this.crowd.rider(item, renderPose, seen, e, item === this.heardId)));
     }
     (this.crowd.flush(e),
-      this.review ? this.voices?.clear() : (this.voices ??= new ReplayVoices(this.audio)).frame(s, this.hearFrom()));
+      this.review ? this.voices?.clear() : (this.voices ??= new ReplayVoices(this.audio)).frame(cameraPosition, this.hearFrom()));
   }
   hearFrom() {
     let worldDirection = this.camera.getWorldDirection(this.hearDir),

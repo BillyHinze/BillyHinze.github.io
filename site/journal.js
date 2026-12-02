@@ -1,4 +1,4 @@
-import { el, button, css, api, message, dialog, tabs, heading, number, time } from "./mountain-ui.js?release=40921c0adcb1";
+import { el, button, css, api, message, dialog, tabs, heading, number, time } from "./mountain-ui.js?release=c4631eab9d6d";
 export function openJournal() { dialog("Mountain journal", mountJournal); }
 export function mountJournal(root) {
   css(); root.classList.add("mt-root");

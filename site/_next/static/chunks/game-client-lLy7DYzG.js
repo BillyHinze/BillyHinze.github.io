@@ -3,39 +3,39 @@ const __vite__mapDeps = (
   m = __vite__mapDeps,
   d = m.f ||
     (m.f = [
-      "_next/static/chunks/rider-portrait-bK0PEnIG.js?release=40921c0adcb1",
-      "_next/static/chunks/rider-sticker-6ddbGv7j.js?release=40921c0adcb1",
-      "_next/static/chunks/rider-appearance-Cs5aq3V7.js?release=40921c0adcb1",
-      "_next/static/chunks/rider-environment-CWsYLVtD.js?release=40921c0adcb1",
-      "_next/static/chunks/shop-day-DKdIHqyF.js?release=40921c0adcb1",
-      "_next/static/chunks/season-BrQumfIM.js?release=40921c0adcb1",
-      "_next/static/chunks/rider-outfit-BI9AmbRj.js?release=40921c0adcb1",
-      "_next/static/chunks/index-CXkhr5iE.js?release=40921c0adcb1",
-      "_next/static/chunks/rolldown-runtime-C60lm6uB.js?release=40921c0adcb1",
-      "_next/static/chunks/framework-D_rUT4EX.js?release=40921c0adcb1",
-      "_next/static/chunks/replay-Bo7bmJ9f.js?release=40921c0adcb1",
-      "_next/static/chunks/live-protocol-j28FoPiw.js?release=40921c0adcb1",
-      "_next/static/chunks/rider-interview-1Ksa_0po.js?release=40921c0adcb1",
-      "_next/static/chunks/active-course-BUb4R-L7.js?release=40921c0adcb1",
-      "_next/static/chunks/parks-1qsmaijL.js?release=40921c0adcb1",
-      "_next/static/chunks/forest-line-solids-D71Lgqaf.js?release=40921c0adcb1",
-      "_next/static/chunks/park-collisions-BVQXeNDo.js?release=40921c0adcb1",
-      "_next/static/chunks/halfpipe-solids-BQjbOIHB.js?release=40921c0adcb1",
-      "_next/static/chunks/rider-locker-BYJrrxbD.js?release=40921c0adcb1",
-      "_next/static/chunks/rider-animation-1mQglCn7.js?release=40921c0adcb1",
-      "_next/static/chunks/lobby-picture-Qth4wHFI.js?release=40921c0adcb1",
-      "_next/static/chunks/lobby-pose-Crez8-8N.js?release=40921c0adcb1",
-      "_next/static/chunks/engine-Dlp-9Jq2.js?release=40921c0adcb1",
-      "_next/static/chunks/input-log-BvMdAwyG.js?release=40921c0adcb1",
-      "_next/static/chunks/chat-DlnF30mF.js?release=40921c0adcb1",
-      "_next/static/chunks/clip-export-Cda1zaM8.js?release=40921c0adcb1",
-      "_next/static/chunks/replay-store-DlNSG3Tr.js?release=40921c0adcb1",
+      "_next/static/chunks/rider-portrait-bK0PEnIG.js?release=c4631eab9d6d",
+      "_next/static/chunks/rider-sticker-6ddbGv7j.js?release=c4631eab9d6d",
+      "_next/static/chunks/rider-appearance-Cs5aq3V7.js?release=c4631eab9d6d",
+      "_next/static/chunks/rider-environment-CWsYLVtD.js?release=c4631eab9d6d",
+      "_next/static/chunks/shop-day-DKdIHqyF.js?release=c4631eab9d6d",
+      "_next/static/chunks/season-BrQumfIM.js?release=c4631eab9d6d",
+      "_next/static/chunks/rider-outfit-BI9AmbRj.js?release=c4631eab9d6d",
+      "_next/static/chunks/index-CXkhr5iE.js?release=c4631eab9d6d",
+      "_next/static/chunks/rolldown-runtime-C60lm6uB.js?release=c4631eab9d6d",
+      "_next/static/chunks/framework-D_rUT4EX.js?release=c4631eab9d6d",
+      "_next/static/chunks/replay-Bo7bmJ9f.js?release=c4631eab9d6d",
+      "_next/static/chunks/live-protocol-j28FoPiw.js?release=c4631eab9d6d",
+      "_next/static/chunks/rider-interview-1Ksa_0po.js?release=c4631eab9d6d",
+      "_next/static/chunks/active-course-BUb4R-L7.js?release=c4631eab9d6d",
+      "_next/static/chunks/parks-1qsmaijL.js?release=c4631eab9d6d",
+      "_next/static/chunks/forest-line-solids-D71Lgqaf.js?release=c4631eab9d6d",
+      "_next/static/chunks/park-collisions-BVQXeNDo.js?release=c4631eab9d6d",
+      "_next/static/chunks/halfpipe-solids-BQjbOIHB.js?release=c4631eab9d6d",
+      "_next/static/chunks/rider-locker-BYJrrxbD.js?release=c4631eab9d6d",
+      "_next/static/chunks/rider-animation-1mQglCn7.js?release=c4631eab9d6d",
+      "_next/static/chunks/lobby-picture-Qth4wHFI.js?release=c4631eab9d6d",
+      "_next/static/chunks/lobby-pose-Crez8-8N.js?release=c4631eab9d6d",
+      "_next/static/chunks/engine-Dlp-9Jq2.js?release=c4631eab9d6d",
+      "_next/static/chunks/input-log-BvMdAwyG.js?release=c4631eab9d6d",
+      "_next/static/chunks/chat-DlnF30mF.js?release=c4631eab9d6d",
+      "_next/static/chunks/clip-export-Cda1zaM8.js?release=c4631eab9d6d",
+      "_next/static/chunks/replay-store-DlNSG3Tr.js?release=c4631eab9d6d",
     ]),
 ) => i.map((i) => d[i]);
-import { r as toESM } from "./rolldown-runtime-C60lm6uB.js?release=40921c0adcb1";
-import { i as requireReact, n as requireReactDOM, r as requireJsxRuntime } from "./framework-D_rUT4EX.js?release=40921c0adcb1";
-import { t as preloadModules } from "./index-CXkhr5iE.js?release=40921c0adcb1";
-import { t as APP_VERSION } from "./desktop-downloads-DSNPNuob.js?release=40921c0adcb1";
+import { r as toESM } from "./rolldown-runtime-C60lm6uB.js?release=c4631eab9d6d";
+import { i as requireReact, n as requireReactDOM, r as requireJsxRuntime } from "./framework-D_rUT4EX.js?release=c4631eab9d6d";
+import { t as preloadModules } from "./index-CXkhr5iE.js?release=c4631eab9d6d";
+import { t as APP_VERSION } from "./desktop-downloads-DSNPNuob.js?release=c4631eab9d6d";
 import {
   a as IconUsers,
   c as IconMessageCircle,
@@ -48,9 +48,9 @@ import {
   s as IconMountain,
   t as PatchNotes,
   u as IconFilm,
-} from "./patch-notes-CRCSZuih.js?release=40921c0adcb1";
-import { a as parseRoom, t as ROOM_CAPACITY } from "./live-protocol-j28FoPiw.js?release=40921c0adcb1";
-import { a as PARK_SEASON, c as PARK_SEASON_LABEL, i as PARK_LAST_SEASON_LABEL, n as PARK_FIRST_SEASON, r as PARK_LAST_SEASON } from "./season-BrQumfIM.js?release=40921c0adcb1";
+} from "./patch-notes-CRCSZuih.js?release=c4631eab9d6d";
+import { a as parseRoom, t as ROOM_CAPACITY } from "./live-protocol-j28FoPiw.js?release=c4631eab9d6d";
+import { a as PARK_SEASON, c as PARK_SEASON_LABEL, i as PARK_LAST_SEASON_LABEL, n as PARK_FIRST_SEASON, r as PARK_LAST_SEASON } from "./season-BrQumfIM.js?release=c4631eab9d6d";
 import {
   APEX_BETA_SEASON as APEX_BETA_SEASON,
   APEX_LAST_SEASON as APEX_LAST_SEASON,
@@ -83,7 +83,7 @@ import {
   teamUrl as teamUrl,
   watchUrl as watchUrl,
   z as saveCameraRig,
-} from "./parks-1qsmaijL.js?release=40921c0adcb1";
+} from "./parks-1qsmaijL.js?release=c4631eab9d6d";
 import {
   $n as canInviteHere,
   $t as isDefaultBinds,
@@ -209,7 +209,7 @@ import {
   xt as QUEUE_PARKS,
   z as trainTest,
   zt as rankStep,
-} from "./input-log-BvMdAwyG.js?release=40921c0adcb1";
+} from "./input-log-BvMdAwyG.js?release=c4631eab9d6d";
 import {
   a as DEFAULT_NAME,
   d as timeText,
@@ -223,7 +223,7 @@ import {
   s as nameOrDefault,
   t as QUICK_CHATS,
   u as validateName,
-} from "./chat-DlnF30mF.js?release=40921c0adcb1";
+} from "./chat-DlnF30mF.js?release=c4631eab9d6d";
 import {
   $n as watchLink,
   An as lineMultiplier,
@@ -265,7 +265,7 @@ import {
   v as RAILS,
   wn as INVERT_BONUS,
   zn as countsForLeaderboard,
-} from "./active-course-BUb4R-L7.js?release=40921c0adcb1";
+} from "./active-course-BUb4R-L7.js?release=c4631eab9d6d";
 import {
   E as isUnlocked,
   P as ridesBoard,
@@ -289,8 +289,8 @@ import {
   t as BINDING_ITEMS,
   x as withBoardBoots,
   y as hasBoard,
-} from "./rider-appearance-Cs5aq3V7.js?release=40921c0adcb1";
-import { Ct as hairStyleOf, Mt as GRAPHICS_START_FAILED, Pt as isGraphicsStartFailure, c as pickOutfit, d as sameOutfit, f as saveOutfit, l as loadOutfit, r as applyLight } from "./rider-outfit-BI9AmbRj.js?release=40921c0adcb1";
+} from "./rider-appearance-Cs5aq3V7.js?release=c4631eab9d6d";
+import { Ct as hairStyleOf, Mt as GRAPHICS_START_FAILED, Pt as isGraphicsStartFailure, c as pickOutfit, d as sameOutfit, f as saveOutfit, l as loadOutfit, r as applyLight } from "./rider-outfit-BI9AmbRj.js?release=c4631eab9d6d";
 import {
   $ as prizePlaces,
   A as shortNumber,
@@ -350,11 +350,11 @@ import {
   x as unlockedJackets,
   y as unlockedBoots,
   z as currencyFor,
-} from "./shop-day-DKdIHqyF.js?release=40921c0adcb1";
-import { ReplayStore as ReplayStore } from "./replay-store-DlNSG3Tr.js?release=40921c0adcb1";
-import { d as estimatedMiB, t as CLIP_HEIGHTS } from "./clip-export-Cda1zaM8.js?release=40921c0adcb1";
-import { t as getSupabase } from "./supabase-BEhtaJUq.js?release=40921c0adcb1";
-import { i as LOBBY_SCALE, r as SPOT_POSES, t as SPOT_OFFSETS } from "./lobby-pose-Crez8-8N.js?release=40921c0adcb1";
+} from "./shop-day-DKdIHqyF.js?release=c4631eab9d6d";
+import { ReplayStore as ReplayStore } from "./replay-store-DlNSG3Tr.js?release=c4631eab9d6d";
+import { d as estimatedMiB, t as CLIP_HEIGHTS } from "./clip-export-Cda1zaM8.js?release=c4631eab9d6d";
+import { t as getSupabase } from "./supabase-BEhtaJUq.js?release=c4631eab9d6d";
+import { i as LOBBY_SCALE, r as SPOT_POSES, t as SPOT_OFFSETS } from "./lobby-pose-Crez8-8N.js?release=c4631eab9d6d";
 var IconArrowDown = createIcon(`arrow-down`, [
     [
       `path`,
@@ -3199,7 +3199,7 @@ function PrivateSetupFace({ outfit, name }) {
       let e = !0;
       return (
         preloadModules(
-          () => import(`./rider-portrait-bK0PEnIG.js?release=40921c0adcb1`).then((result) => result.riderPortrait(JSON.parse(key))),
+          () => import(`./rider-portrait-bK0PEnIG.js?release=c4631eab9d6d`).then((result) => result.riderPortrait(JSON.parse(key))),
           __vite__mapDeps([0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]),
         ).then(
           (result) => {
@@ -3826,7 +3826,7 @@ var CAMERA_LABELS = {
   },
   loadRiderPortrait = (e) =>
     preloadModules(
-      () => import(`./rider-portrait-bK0PEnIG.js?release=40921c0adcb1`).then((result) => result.riderPortrait(e)),
+      () => import(`./rider-portrait-bK0PEnIG.js?release=c4631eab9d6d`).then((result) => result.riderPortrait(e)),
       __vite__mapDeps([0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]),
     );
 function useRiderPortrait(e) {
@@ -3873,7 +3873,7 @@ function DuelPortrait({ duel, role, className = `` }) {
 }
 var loadRiderSticker = (e, t) =>
   preloadModules(
-    () => import(`./rider-sticker-6ddbGv7j.js?release=40921c0adcb1`).then((result) => (t ? result.riderSticker(e) : result.otherRiderSticker(e))),
+    () => import(`./rider-sticker-6ddbGv7j.js?release=c4631eab9d6d`).then((result) => (t ? result.riderSticker(e) : result.otherRiderSticker(e))),
     __vite__mapDeps([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]),
   );
 function DuelVsSticker({ duel, role }) {
@@ -5337,8 +5337,8 @@ function useTeamRiderPicture(e, t, n) {
       return (
         preloadModules(
           t === `portrait`
-            ? () => import(`./rider-portrait-bK0PEnIG.js?release=40921c0adcb1`).then((result) => result.riderPortrait(a))
-            : () => import(`./rider-sticker-6ddbGv7j.js?release=40921c0adcb1`).then((result) => (n ? result.riderSticker(a) : result.otherRiderSticker(a))),
+            ? () => import(`./rider-portrait-bK0PEnIG.js?release=c4631eab9d6d`).then((result) => result.riderPortrait(a))
+            : () => import(`./rider-sticker-6ddbGv7j.js?release=c4631eab9d6d`).then((result) => (n ? result.riderSticker(a) : result.otherRiderSticker(a))),
           __vite__mapDeps([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]),
         ).then(
           (result) => {
@@ -7292,7 +7292,7 @@ function useCupRiderPicture(outfit) {
       let e = !0;
       return (
         preloadModules(
-          () => import(`./rider-portrait-bK0PEnIG.js?release=40921c0adcb1`).then((result) => result.riderPortrait(JSON.parse(key))),
+          () => import(`./rider-portrait-bK0PEnIG.js?release=c4631eab9d6d`).then((result) => result.riderPortrait(JSON.parse(key))),
           __vite__mapDeps([0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]),
         ).then(
           (result) => {
@@ -9042,7 +9042,7 @@ function useCupCardPicture(e) {
       let e = !0;
       return (
         preloadModules(
-          () => import(`./rider-portrait-bK0PEnIG.js?release=40921c0adcb1`).then((result) => result.riderPortrait(JSON.parse(key))),
+          () => import(`./rider-portrait-bK0PEnIG.js?release=c4631eab9d6d`).then((result) => result.riderPortrait(JSON.parse(key))),
           __vite__mapDeps([0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]),
         ).then(
           (result) => {
@@ -11263,7 +11263,7 @@ var loadForestLineCollisions = async () =>
       ? (
           await preloadModules(
             async () => {
-              let { forestLineCollisions } = await import(`./forest-line-solids-D71Lgqaf.js?release=40921c0adcb1`).then((result) => result.n);
+              let { forestLineCollisions } = await import(`./forest-line-solids-D71Lgqaf.js?release=c4631eab9d6d`).then((result) => result.n);
               return {
                 forestLineCollisions,
               };
@@ -11275,7 +11275,7 @@ var loadForestLineCollisions = async () =>
         ? (
             await preloadModules(
               async () => {
-                let { halfpipeCollisions } = await import(`./halfpipe-solids-BQjbOIHB.js?release=40921c0adcb1`).then((result) => result.n);
+                let { halfpipeCollisions } = await import(`./halfpipe-solids-BQjbOIHB.js?release=c4631eab9d6d`).then((result) => result.n);
                 return {
                   halfpipeCollisions,
                 };
@@ -13698,7 +13698,7 @@ function FullscreenIcon({ size = 18 }) {
   });
 }
 var RiderLocker = (0, React.lazy)(() =>
-    preloadModules(() => import(`./rider-locker-BYJrrxbD.js?release=40921c0adcb1`), __vite__mapDeps([18, 8, 2, 3, 4, 5, 6, 7, 9, 10, 11, 19])),
+    preloadModules(() => import(`./rider-locker-BYJrrxbD.js?release=c4631eab9d6d`), __vite__mapDeps([18, 8, 2, 3, 4, 5, 6, 7, 9, 10, 11, 19])),
   ),
   LOCKER_SECTIONS = [
     {
@@ -16000,7 +16000,7 @@ function GiftModal({ till, offer, onClose, onShort, onGone }) {
   );
 }
 var ShopRiderLocker = (0, React.lazy)(() =>
-    preloadModules(() => import(`./rider-locker-BYJrrxbD.js?release=40921c0adcb1`), __vite__mapDeps([18, 8, 2, 3, 4, 5, 6, 7, 9, 10, 11, 19])),
+    preloadModules(() => import(`./rider-locker-BYJrrxbD.js?release=c4631eab9d6d`), __vite__mapDeps([18, 8, 2, 3, 4, 5, 6, 7, 9, 10, 11, 19])),
   ),
   scrollParent = (e) => {
     for (let t = e; t; t = t.parentElement)
@@ -18403,7 +18403,7 @@ function LobbyRiders({ outfit, name, lead = !1, mates = [], onInvite }) {
         n = (window.requestIdleCallback ?? ((e) => window.setTimeout(e, 250)))(
           () => {
             preloadModules(
-              () => import(`./lobby-picture-Qth4wHFI.js?release=40921c0adcb1`).then((result) => result.lobbyPicture(outfit, lobbyPoseIndex(`you`), p, !0)),
+              () => import(`./lobby-picture-Qth4wHFI.js?release=c4631eab9d6d`).then((result) => result.lobbyPicture(outfit, lobbyPoseIndex(`you`), p, !0)),
               __vite__mapDeps([20, 21, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]),
             )
               .then((result) => {
@@ -18427,7 +18427,7 @@ function LobbyRiders({ outfit, name, lead = !1, mates = [], onInvite }) {
       (async () => {
         let { lobbyPicture } = await preloadModules(
           async () => {
-            let { lobbyPicture } = await import(`./lobby-picture-Qth4wHFI.js?release=40921c0adcb1`);
+            let { lobbyPicture } = await import(`./lobby-picture-Qth4wHFI.js?release=c4631eab9d6d`);
             return {
               lobbyPicture,
             };
@@ -20012,7 +20012,7 @@ function Basecamp({
                           H === `solo` &&
                             (0, jsxRuntime.jsx)(`button`, {
                               className: `rd-session-link`,
-                              onClick: () => import(`/sessions.js?release=40921c0adcb1`).then((result) => result.openSessions()),
+                              onClick: () => import(`/sessions.js?release=c4631eab9d6d`).then((result) => result.openSessions()),
                               children: `SOLO SESSIONS · 6 WAYS TO RIDE ↗`,
                             }),
                           H === `ranked` &&
@@ -20679,8 +20679,8 @@ var MusicPlayer = class {
       this.state.duration > 0 &&
         ((this.audio.currentTime = Math.max(0, Math.min(this.state.duration, e))), this.time());
     }
-    setVolume(e) {
-      let volume = Math.max(0, Math.min(1, e));
+    setVolume(number) {
+      let volume = Math.max(0, Math.min(1, number));
       if (volume === this.state.volume) return;
       let silent = this.silent();
       (this.publish({
@@ -23134,23 +23134,23 @@ var PendingRunQueue = class {
         ].slice(-8)),
         this.persist());
     }
-    claim(e, owner) {
-      let n = this.pending.find((item) => item.run.id === e);
+    claim(latestId, owner) {
+      let n = this.pending.find((item) => item.run.id === latestId);
       return !n || (n.owner !== null && n.owner !== owner) ? !1 : ((n.owner = owner), this.persist(), !0);
     }
-    flush(e, t) {
-      let get = this.jobs.get(e);
+    flush(player_id, t) {
+      let get = this.jobs.get(player_id);
       if (get) return get;
       let r = Promise.resolve()
         .then(async () => {
           for (let item of this.pending)
-            item.owner === e &&
-              (await t(item.run, e, item.inputs),
+            item.owner === player_id &&
+              (await t(item.run, player_id, item.inputs),
               (this.pending = this.pending.filter((e) => e.run.id !== item.run.id)),
               this.persist());
         })
-        .finally(() => this.jobs.delete(e));
-      return (this.jobs.set(e, r), r);
+        .finally(() => this.jobs.delete(player_id));
+      return (this.jobs.set(player_id, r), r);
     }
   },
   PENDING_RUNS_MAX = 10,
@@ -23173,7 +23173,7 @@ async function uploadReplay(i, player_id, season_id, course_id, a) {
   if (!c) return !1;
   let { compressReplay, encodeReplay } = await preloadModules(
       async () => {
-        let { compressReplay, encodeReplay } = await import(`./replay-Bo7bmJ9f.js?release=40921c0adcb1`).then((result) => result.b);
+        let { compressReplay, encodeReplay } = await import(`./replay-Bo7bmJ9f.js?release=c4631eab9d6d`).then((result) => result.b);
         return {
           compressReplay,
           encodeReplay,
@@ -23977,18 +23977,18 @@ function useOnlineAccount(game, current = () => null, n = () => null, r = async 
         );
       },
       returns: returns,
-      returnItem: async (e) => {
+      returnItem: async (id) => {
         if (!i)
           return {
             error: `Sign in first`,
             http: 0,
           };
         let t = await invokeFunction(i, {
-          return: e,
+          return: id,
         });
         return (typeof t.balance == `number` && setPow(t.balance), t.returned && Fe((e) => e + 1), t);
       },
-      giftWithPow: async (gift, t) => {
+      giftWithPow: async (gift, account) => {
         if (!i)
           return {
             error: `Sign in first`,
@@ -23996,7 +23996,7 @@ function useOnlineAccount(game, current = () => null, n = () => null, r = async 
           };
         let n = await invokeFunction(i, {
           gift: gift,
-          to: t,
+          to: account,
         });
         return (typeof n.balance == `number` && setPow(n.balance), n);
       },
@@ -24069,8 +24069,8 @@ function useOnlineAccount(game, current = () => null, n = () => null, r = async 
     loadBoard: loadBoard,
     king: king,
     boardSeason: b,
-    showSeason: (e) => {
-      e !== b && (setBoard([]), _(null), y(null), x(e));
+    showSeason: (now) => {
+      now !== b && (setBoard([]), _(null), y(null), x(now));
     },
     latestId: latestId,
     proof: proof,
@@ -29663,8 +29663,8 @@ var HUB_RETRY_MS = 3e4,
         this.online
       );
     }
-    changed(e) {
-      (e && isUuid(e) && this.changedAfterAuth.add(e),
+    changed(other) {
+      (other && isUuid(other) && this.changedAfterAuth.add(other),
         (this.rereadAfterAuth = !0),
         this.authenticate(!0),
         this.retryAuth && clearTimeout(this.retryAuth),
@@ -30652,17 +30652,17 @@ function useLobbyHub(client, user, accessToken, current) {
     (0, React.useEffect)(() => {
       if (!signedIn) return;
       let hiddenTabTimer = new HiddenTabTimer(Date.now(), document.visibilityState === `hidden`),
-        t = !1,
+        away = !1,
         n = ``,
         r = () => {
           let r = ``;
           try {
             r = Array.from(navigator.getGamepads?.() ?? [], (e) => e?.timestamp ?? 0).join();
           } catch {}
-          (r !== n && (n && hiddenTabTimer.touched(Date.now()), (n = r)), (t = hiddenTabTimer.away(Date.now())), B.current?.setAway(t));
+          (r !== n && (n && hiddenTabTimer.touched(Date.now()), (n = r)), (away = hiddenTabTimer.away(Date.now())), B.current?.setAway(away));
         },
         i = () => {
-          (hiddenTabTimer.touched(Date.now()), t && r());
+          (hiddenTabTimer.touched(Date.now()), away && r());
         },
         a = () => {
           (hiddenTabTimer.seen(document.visibilityState === `hidden`, Date.now()), r());
@@ -30792,12 +30792,12 @@ function useLobbyHub(client, user, accessToken, current) {
       (current?.code && B.current?.cancel(current.code), Ie(null));
     }, [Ie]),
     answerChallenge = (0, React.useCallback)(
-      (e) => {
+      (yes) => {
         let current = ye.current;
         current &&
-          (B.current?.answer(current.code, e),
+          (B.current?.answer(current.code, yes),
           Re(null),
-          e &&
+          yes &&
             ze({
               code: current.code,
               from: current.from,
@@ -30884,8 +30884,8 @@ function useLobbyHub(client, user, accessToken, current) {
           at: Date.now(),
         });
     }, []),
-    report = (0, React.useCallback)((e, t) => {
-      B.current?.partyReport(e, t) ||
+    report = (0, React.useCallback)((who, reason) => {
+      B.current?.partyReport(who, reason) ||
         se({
           text: NOT_CONNECTED_TEXT,
           at: Date.now(),
@@ -30946,7 +30946,7 @@ function useLobbyHub(client, user, accessToken, current) {
       [Ge, Ve],
     ),
     startPrivate = (0, React.useCallback)(
-      (e, t) => (j?.state === `starting` ? !1 : (setJ(null), B.current?.privateTeam(e, t) ?? !1)),
+      (park, lineup) => (j?.state === `starting` ? !1 : (setJ(null), B.current?.privateTeam(park, lineup) ?? !1)),
       [j],
     );
   (0, React.useEffect)(() => {
@@ -30972,7 +30972,7 @@ function useLobbyHub(client, user, accessToken, current) {
     me: user,
     online: friends.filter((item) => item.where).length,
     requests: friends.filter((item) => item.state === `asked-you`).length,
-    stateOf: (e) => (signedIn ? (it.get(foldName(e)) ?? `none`) : null),
+    stateOf: (handle) => (signedIn ? (it.get(foldName(handle)) ?? `none`) : null),
     reload: reload,
     freshen: freshen,
     search: search,
@@ -32545,8 +32545,8 @@ function FriendsModal({
               },
               canChallenge,
               usualPark: usualPark,
-              onChallenge: (t, n, r) => {
-                (friends.challenge(t, n, r), onClose());
+              onChallenge: (t, park, r) => {
+                (friends.challenge(t, park, r), onClose());
               },
               onAnswer: onAnswer,
               onWatch: (e, t) => {
@@ -34134,7 +34134,7 @@ function RestartRing({ held, keyName }) {
 function GameApp() {
   (0, React.useEffect)(() => {
     window.INDEPENDENT_APP_READY = true;
-    import(`/independent.js?release=40921c0adcb1`).catch(console.error);
+    import(`/independent.js?release=c4631eab9d6d`).catch(console.error);
     window.dispatchEvent(new Event(`independent-app-ready`));
   }, []);
   let ref = (0, React.useRef)(null),
@@ -34304,7 +34304,7 @@ function GameApp() {
     }, [friends.teamLeft, game.ready]));
   let Ve = !!(friends.incoming || friends.outgoing || friends.starting || friends.note || friends.invite);
   (0, React.useEffect)(() => {
-    (engine.current?.setFriendCheck((e) => friends.stateOf(e) === `friends`), engine.current?.setToastHeld(Ve));
+    (engine.current?.setFriendCheck((handle) => friends.stateOf(handle) === `friends`), engine.current?.setToastHeld(Ve));
   });
   let [Ue, We] = (0, React.useState)(!1),
     onClose = (0, React.useCallback)(() => We(!1), []);
@@ -34361,7 +34361,7 @@ function GameApp() {
           if (!response.ok) throw Error(`Replay ${response.status}`);
           let { decodeReplay, decompressReplay } = await preloadModules(
               async () => {
-                let { decodeReplay, decompressReplay } = await import(`./replay-Bo7bmJ9f.js?release=40921c0adcb1`).then((result) => result.b);
+                let { decodeReplay, decompressReplay } = await import(`./replay-Bo7bmJ9f.js?release=c4631eab9d6d`).then((result) => result.b);
                 return {
                   decodeReplay,
                   decompressReplay,
@@ -34461,7 +34461,7 @@ function GameApp() {
       launch.start &&
         Promise.all([
           preloadModules(
-            () => import(`./engine-Dlp-9Jq2.js?release=40921c0adcb1`),
+            () => import(`./engine-Dlp-9Jq2.js?release=c4631eab9d6d`),
             __vite__mapDeps([22, 7, 8, 9, 13, 6, 4, 2, 5, 10, 11, 14, 3, 19, 23, 24, 25, 15, 16, 17, 12, 26]),
           ),
           loadForestLineCollisions(),

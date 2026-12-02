@@ -1,4 +1,4 @@
-import { t as preloadModules } from "./index-CXkhr5iE.js?release=40921c0adcb1";
+import { t as preloadModules } from "./index-CXkhr5iE.js?release=c4631eab9d6d";
 import {
   A as outfitOrDefault,
   C as goggleItemOf,
@@ -39,8 +39,8 @@ import {
   w as headItemOf,
   x as withBoardBoots,
   z as wearsHelmet,
-} from "./rider-appearance-Cs5aq3V7.js?release=40921c0adcb1";
-import { ut as itemIconUrl } from "./shop-day-DKdIHqyF.js?release=40921c0adcb1";
+} from "./rider-appearance-Cs5aq3V7.js?release=c4631eab9d6d";
+import { ut as itemIconUrl } from "./shop-day-DKdIHqyF.js?release=c4631eab9d6d";
 import {
   A as Bone,
   At as Matrix3,
@@ -110,7 +110,7 @@ import {
   yt as LineLoop,
   z as Color,
   zt as NearestMipmapLinearFilter,
-} from "./replay-Bo7bmJ9f.js?release=40921c0adcb1";
+} from "./replay-Bo7bmJ9f.js?release=c4631eab9d6d";
 var _f64 = new Float64Array(1),
   _u32 = new Uint32Array(_f64.buffer),
   HI_WORD = +(new Uint8Array(new Uint32Array([1]).buffer)[0] === 1),
@@ -2190,7 +2190,7 @@ var GLTFLoader = class extends Loader {
   parse(e, t, n, r) {
     let i,
       a = {},
-      o = {},
+      plugins = {},
       textDecoder = new TextDecoder();
     if (typeof e == `string`) i = JSON.parse(e);
     else if (e instanceof ArrayBuffer)
@@ -2220,7 +2220,7 @@ var GLTFLoader = class extends Loader {
     for (let j = 0; j < this.pluginCallbacks.length; j++) {
       let t = this.pluginCallbacks[j](gltfParser);
       (t.name || console.error(`THREE.GLTFLoader: Invalid plugin found: missing name`),
-        (o[t.name] = t),
+        (plugins[t.name] = t),
         (a[t.name] = !0));
     }
     if (i.extensionsUsed)
@@ -2241,10 +2241,10 @@ var GLTFLoader = class extends Loader {
             a[t] = new GLTFMeshQuantizationExtension();
             break;
           default:
-            n.indexOf(t) >= 0 && o[t] === void 0 && console.warn(`THREE.GLTFLoader: Unknown extension "` + t + `".`);
+            n.indexOf(t) >= 0 && plugins[t] === void 0 && console.warn(`THREE.GLTFLoader: Unknown extension "` + t + `".`);
         }
       }
-    (gltfParser.setExtensions(a), gltfParser.setPlugins(o), gltfParser.parse(n, r));
+    (gltfParser.setExtensions(a), gltfParser.setPlugins(plugins), gltfParser.parse(n, r));
   }
   parseAsync(e, t) {
     let n = this;
@@ -2364,10 +2364,10 @@ var EXTENSIONS = {
     getDependency(e, light) {
       if (e === `light`) return this._loadLight(light);
     }
-    createNodeAttachment(e) {
+    createNodeAttachment(nodes) {
       let t = this,
         parser = this.parser,
-        r = parser.json.nodes[e],
+        r = parser.json.nodes[nodes],
         light = ((r.extensions && r.extensions[this.name]) || {}).light;
       return light === void 0
         ? null
@@ -2383,10 +2383,10 @@ var EXTENSIONS = {
     getMaterialType() {
       return MeshBasicMaterial;
     }
-    extendParams(e, t, n) {
+    extendParams(e, i, n) {
       let r = [];
       ((e.color = new Color(1, 1, 1)), (e.opacity = 1));
-      let pbrMetallicRoughness = t.pbrMetallicRoughness;
+      let pbrMetallicRoughness = i.pbrMetallicRoughness;
       if (pbrMetallicRoughness) {
         if (Array.isArray(pbrMetallicRoughness.baseColorFactor)) {
           let baseColorFactor = pbrMetallicRoughness.baseColorFactor;
@@ -2612,10 +2612,10 @@ var EXTENSIONS = {
     constructor(parser) {
       ((this.parser = parser), (this.name = EXTENSIONS.KHR_TEXTURE_BASISU));
     }
-    loadTexture(e) {
+    loadTexture(textures) {
       let parser = this.parser,
         json = parser.json,
-        r = json.textures[e];
+        r = json.textures[textures];
       if (!r.extensions || !r.extensions[this.name]) return null;
       let i = r.extensions[this.name],
         ktx2Loader = parser.options.ktx2Loader;
@@ -2624,18 +2624,18 @@ var EXTENSIONS = {
           throw Error(`THREE.GLTFLoader: setKTX2Loader must be called before loading KTX2 textures`);
         return null;
       }
-      return parser.loadTextureImage(e, i.source, ktx2Loader);
+      return parser.loadTextureImage(textures, i.source, ktx2Loader);
     }
   },
   GLTFTextureWebPExtension = class {
     constructor(parser) {
       ((this.parser = parser), (this.name = EXTENSIONS.EXT_TEXTURE_WEBP));
     }
-    loadTexture(e) {
+    loadTexture(textures) {
       let name = this.name,
         parser = this.parser,
         json = parser.json,
-        i = json.textures[e];
+        i = json.textures[textures];
       if (!i.extensions || !i.extensions[name]) return null;
       let a = i.extensions[name],
         o = json.images[a.source],
@@ -2644,18 +2644,18 @@ var EXTENSIONS = {
         let handler = parser.options.manager.getHandler(o.uri);
         handler !== null && (textureLoader = handler);
       }
-      return parser.loadTextureImage(e, a.source, textureLoader);
+      return parser.loadTextureImage(textures, a.source, textureLoader);
     }
   },
   GLTFTextureAVIFExtension = class {
     constructor(parser) {
       ((this.parser = parser), (this.name = EXTENSIONS.EXT_TEXTURE_AVIF));
     }
-    loadTexture(e) {
+    loadTexture(textures) {
       let name = this.name,
         parser = this.parser,
         json = parser.json,
-        i = json.textures[e];
+        i = json.textures[textures];
       if (!i.extensions || !i.extensions[name]) return null;
       let a = i.extensions[name],
         o = json.images[a.source],
@@ -2664,7 +2664,7 @@ var EXTENSIONS = {
         let handler = parser.options.manager.getHandler(o.uri);
         handler !== null && (textureLoader = handler);
       }
-      return parser.loadTextureImage(e, a.source, textureLoader);
+      return parser.loadTextureImage(textures, a.source, textureLoader);
     }
   },
   GLTFMeshoptCompression = class {
@@ -2792,11 +2792,11 @@ var EXTENSIONS = {
       if (!dracoLoader) throw Error(`THREE.GLTFLoader: No DRACOLoader instance provided.`);
       ((this.name = EXTENSIONS.KHR_DRACO_MESH_COMPRESSION), (this.json = json), (this.dracoLoader = dracoLoader), this.dracoLoader.preload());
     }
-    decodePrimitive(e, t) {
+    decodePrimitive(primitive, t) {
       let json = this.json,
         dracoLoader = this.dracoLoader,
-        bufferView = e.extensions[this.name].bufferView,
-        attributes = e.extensions[this.name].attributes,
+        bufferView = primitive.extensions[this.name].bufferView,
+        attributes = primitive.extensions[this.name].attributes,
         o = {},
         s = {},
         c = {};
@@ -2804,10 +2804,10 @@ var EXTENSIONS = {
         let t = ATTRIBUTES[key] || key.toLowerCase();
         o[t] = attributes[key];
       }
-      for (let key in e.attributes) {
+      for (let key in primitive.attributes) {
         let r = ATTRIBUTES[key] || key.toLowerCase();
         if (attributes[key] !== void 0) {
-          let i = json.accessors[e.attributes[key]];
+          let i = json.accessors[primitive.attributes[key]];
           ((c[r] = WEBGL_COMPONENT_TYPES[i.componentType].name), (s[r] = i.normalized === !0));
         }
       }
@@ -2836,19 +2836,19 @@ var EXTENSIONS = {
     constructor() {
       this.name = EXTENSIONS.KHR_TEXTURE_TRANSFORM;
     }
-    extendTexture(e, t) {
-      return (t.texCoord === void 0 || t.texCoord === e.channel) &&
+    extendTexture(a, t) {
+      return (t.texCoord === void 0 || t.texCoord === a.channel) &&
         t.offset === void 0 &&
         t.rotation === void 0 &&
         t.scale === void 0
-        ? e
-        : ((e = e.clone()),
-          t.texCoord !== void 0 && (e.channel = t.texCoord),
-          t.offset !== void 0 && e.offset.fromArray(t.offset),
-          t.rotation !== void 0 && (e.rotation = t.rotation),
-          t.scale !== void 0 && e.repeat.fromArray(t.scale),
-          (e.needsUpdate = !0),
-          e);
+        ? a
+        : ((a = a.clone()),
+          t.texCoord !== void 0 && (a.channel = t.texCoord),
+          t.offset !== void 0 && a.offset.fromArray(t.offset),
+          t.rotation !== void 0 && (a.rotation = t.rotation),
+          t.scale !== void 0 && a.repeat.fromArray(t.scale),
+          (a.needsUpdate = !0),
+          a);
     }
   },
   GLTFMeshQuantizationExtension = class {
@@ -3051,14 +3051,14 @@ function addMorphTargets(e, targets, n) {
     );
   });
 }
-function updateMorphTargets(e, i) {
-  if ((e.updateMorphTargets(), i.weights !== void 0))
-    for (let j = 0, r = i.weights.length; j < r; j++) e.morphTargetInfluences[j] = i.weights[j];
+function updateMorphTargets(mesh, i) {
+  if ((mesh.updateMorphTargets(), i.weights !== void 0))
+    for (let j = 0, r = i.weights.length; j < r; j++) mesh.morphTargetInfluences[j] = i.weights[j];
   if (i.extras && Array.isArray(i.extras.targetNames)) {
     let targetNames = i.extras.targetNames;
-    if (e.morphTargetInfluences.length === targetNames.length) {
-      e.morphTargetDictionary = {};
-      for (let j = 0, r = targetNames.length; j < r; j++) e.morphTargetDictionary[targetNames[j]] = j;
+    if (mesh.morphTargetInfluences.length === targetNames.length) {
+      mesh.morphTargetDictionary = {};
+      for (let j = 0, r = targetNames.length; j < r; j++) mesh.morphTargetDictionary[targetNames[j]] = j;
     } else console.warn(`THREE.GLTFLoader: Invalid extras.targetNames length. Ignoring names.`);
   }
 }
@@ -3220,15 +3220,15 @@ var _identityMatrix = new Matrix4(),
     _addNodeRef(meshCache, mesh) {
       mesh !== void 0 && (meshCache.refs[mesh] === void 0 && (meshCache.refs[mesh] = meshCache.uses[mesh] = 0), meshCache.refs[mesh]++);
     }
-    _getNodeRef(e, t, n) {
-      if (e.refs[t] <= 1) return n;
-      let r = n.clone(),
-        i = (e, t) => {
-          let get = this.associations.get(e);
-          get != null && this.associations.set(t, get);
-          for (let [item, r] of e.children.entries()) i(r, t.children[item]);
+    _getNodeRef(e, t, result) {
+      if (e.refs[t] <= 1) return result;
+      let resultCopy = result.clone(),
+        i = (result, resultCopy) => {
+          let get = this.associations.get(result);
+          get != null && this.associations.set(resultCopy, get);
+          for (let [item, r] of result.children.entries()) i(r, resultCopy.children[item]);
         };
-      return (i(n, r), (r.name += `_instance_` + e.uses[t]++), r);
+      return (i(result, resultCopy), (resultCopy.name += `_instance_` + e.uses[t]++), resultCopy);
     }
     _invokeOne(e) {
       let list = Object.values(this.plugins);
@@ -3249,60 +3249,60 @@ var _identityMatrix = new Matrix4(),
       }
       return n;
     }
-    getDependency(e, t) {
-      let n = e + `:` + t,
+    getDependency(e, meshes) {
+      let n = e + `:` + meshes,
         get = this.cache.get(n);
       if (!get) {
         switch (e) {
           case `scene`:
-            get = this.loadScene(t);
+            get = this.loadScene(meshes);
             break;
           case `node`:
             get = this._invokeOne(function (e) {
-              return e.loadNode && e.loadNode(t);
+              return e.loadNode && e.loadNode(meshes);
             });
             break;
           case `mesh`:
             get = this._invokeOne(function (e) {
-              return e.loadMesh && e.loadMesh(t);
+              return e.loadMesh && e.loadMesh(meshes);
             });
             break;
           case `accessor`:
-            get = this.loadAccessor(t);
+            get = this.loadAccessor(meshes);
             break;
           case `bufferView`:
             get = this._invokeOne(function (e) {
-              return e.loadBufferView && e.loadBufferView(t);
+              return e.loadBufferView && e.loadBufferView(meshes);
             });
             break;
           case `buffer`:
-            get = this.loadBuffer(t);
+            get = this.loadBuffer(meshes);
             break;
           case `material`:
             get = this._invokeOne(function (e) {
-              return e.loadMaterial && e.loadMaterial(t);
+              return e.loadMaterial && e.loadMaterial(meshes);
             });
             break;
           case `texture`:
             get = this._invokeOne(function (e) {
-              return e.loadTexture && e.loadTexture(t);
+              return e.loadTexture && e.loadTexture(meshes);
             });
             break;
           case `skin`:
-            get = this.loadSkin(t);
+            get = this.loadSkin(meshes);
             break;
           case `animation`:
             get = this._invokeOne(function (e) {
-              return e.loadAnimation && e.loadAnimation(t);
+              return e.loadAnimation && e.loadAnimation(meshes);
             });
             break;
           case `camera`:
-            get = this.loadCamera(t);
+            get = this.loadCamera(meshes);
             break;
           default:
             if (
               ((get = this._invokeOne(function (n) {
-                return n != this && n.getDependency && n.getDependency(e, t);
+                return n != this && n.getDependency && n.getDependency(e, meshes);
               })),
               !get)
             )
@@ -3327,12 +3327,12 @@ var _identityMatrix = new Matrix4(),
       }
       return get;
     }
-    loadBuffer(e) {
-      let t = this.json.buffers[e],
+    loadBuffer(meshes) {
+      let t = this.json.buffers[meshes],
         fileLoader = this.fileLoader;
       if (t.type && t.type !== `arraybuffer`)
         throw Error(`THREE.GLTFLoader: ` + t.type + ` buffer type is not supported.`);
-      if (t.uri === void 0 && e === 0) return Promise.resolve(this.extensions[EXTENSIONS.KHR_BINARY_GLTF].body);
+      if (t.uri === void 0 && meshes === 0) return Promise.resolve(this.extensions[EXTENSIONS.KHR_BINARY_GLTF].body);
       let options = this.options;
       return new Promise(function (resolve, i) {
         fileLoader.load(LoaderUtils.resolveURL(t.uri, options.path), resolve, void 0, function () {
@@ -3348,10 +3348,10 @@ var _identityMatrix = new Matrix4(),
         return result.slice(r, r + n);
       });
     }
-    loadAccessor(e) {
+    loadAccessor(meshes) {
       let t = this,
         json = this.json,
-        r = this.json.accessors[e];
+        r = this.json.accessors[meshes];
       if (r.bufferView === void 0 && r.sparse === void 0) {
         let e = WEBGL_TYPE_SIZES[r.type],
           t = WEBGL_COMPONENT_TYPES[r.componentType],
@@ -3420,14 +3420,14 @@ var _identityMatrix = new Matrix4(),
       }
       return this.loadTextureImage(textures, source, a);
     }
-    loadTextureImage(textures, source, n) {
+    loadTextureImage(textures, source, textureLoader) {
       let r = this,
         json = this.json,
         a = json.textures[textures],
         o = json.images[source],
         s = (o.uri || o.bufferView) + `:` + a.sampler;
       if (this.textureCache[s]) return this.textureCache[s];
-      let c = this.loadImageSource(source, n)
+      let c = this.loadImageSource(source, textureLoader)
         .then(function (result) {
           ((result.flipY = !1),
             (result.name = a.name || o.name || ``),
@@ -3450,7 +3450,7 @@ var _identityMatrix = new Matrix4(),
         });
       return ((this.textureCache[s] = c), c);
     }
-    loadImageSource(source, t) {
+    loadImageSource(source, textureLoader) {
       let n = this,
         json = this.json,
         options = this.options;
@@ -3472,12 +3472,12 @@ var _identityMatrix = new Matrix4(),
         .then(function (result) {
           return new Promise(function (resolve, reject) {
             let a = resolve;
-            (t.isImageBitmapLoader === !0 &&
+            (textureLoader.isImageBitmapLoader === !0 &&
               (a = function (e) {
                 let texture = new Texture(e);
                 ((texture.needsUpdate = !0), resolve(texture));
               }),
-              t.load(LoaderUtils.resolveURL(result, options.path), a, void 0, reject));
+              textureLoader.load(LoaderUtils.resolveURL(result, options.path), a, void 0, reject));
           });
         })
         .then(function (result) {
@@ -3679,25 +3679,25 @@ var _identityMatrix = new Matrix4(),
           for (let j = 0, l = list.length; j < l; j++) {
             let l = list[j],
               u = primitives[j],
-              d,
+              mesh,
               f = o[j];
             if (u.mode === WEBGL_CONSTANTS.TRIANGLES || u.mode === WEBGL_CONSTANTS.TRIANGLE_STRIP || u.mode === WEBGL_CONSTANTS.TRIANGLE_FAN || u.mode === void 0)
-              ((d = i.isSkinnedMesh === !0 ? new SkinnedMesh(l, f) : new Mesh(l, f)),
-                d.isSkinnedMesh === !0 && d.normalizeSkinWeights(),
+              ((mesh = i.isSkinnedMesh === !0 ? new SkinnedMesh(l, f) : new Mesh(l, f)),
+                mesh.isSkinnedMesh === !0 && mesh.normalizeSkinWeights(),
                 u.mode === WEBGL_CONSTANTS.TRIANGLE_STRIP
-                  ? (d.geometry = toTrianglesDrawMode(d.geometry, 1))
-                  : u.mode === WEBGL_CONSTANTS.TRIANGLE_FAN && (d.geometry = toTrianglesDrawMode(d.geometry, 2)));
-            else if (u.mode === WEBGL_CONSTANTS.LINES) d = new LineSegments(l, f);
-            else if (u.mode === WEBGL_CONSTANTS.LINE_STRIP) d = new Line(l, f);
-            else if (u.mode === WEBGL_CONSTANTS.LINE_LOOP) d = new LineLoop(l, f);
-            else if (u.mode === WEBGL_CONSTANTS.POINTS) d = new Points(l, f);
+                  ? (mesh.geometry = toTrianglesDrawMode(mesh.geometry, 1))
+                  : u.mode === WEBGL_CONSTANTS.TRIANGLE_FAN && (mesh.geometry = toTrianglesDrawMode(mesh.geometry, 2)));
+            else if (u.mode === WEBGL_CONSTANTS.LINES) mesh = new LineSegments(l, f);
+            else if (u.mode === WEBGL_CONSTANTS.LINE_STRIP) mesh = new Line(l, f);
+            else if (u.mode === WEBGL_CONSTANTS.LINE_LOOP) mesh = new LineLoop(l, f);
+            else if (u.mode === WEBGL_CONSTANTS.POINTS) mesh = new Points(l, f);
             else throw Error(`THREE.GLTFLoader: Primitive mode unsupported: ` + u.mode);
-            (Object.keys(d.geometry.morphAttributes).length > 0 && updateMorphTargets(d, i),
-              (d.name = t.createUniqueName(i.name || `mesh_` + meshes)),
-              assignExtrasToUserData(d, i),
-              u.extensions && addUnknownExtensionsToUserData(extensions, d, u),
-              t.assignFinalMaterial(d),
-              c.push(d));
+            (Object.keys(mesh.geometry.morphAttributes).length > 0 && updateMorphTargets(mesh, i),
+              (mesh.name = t.createUniqueName(i.name || `mesh_` + meshes)),
+              assignExtrasToUserData(mesh, i),
+              u.extensions && addUnknownExtensionsToUserData(extensions, mesh, u),
+              t.assignFinalMaterial(mesh),
+              c.push(mesh));
           }
           for (let primitives = 0, r = c.length; primitives < r; primitives++)
             t.associations.set(c[primitives], {
@@ -3715,9 +3715,9 @@ var _identityMatrix = new Matrix4(),
         })
       );
     }
-    loadCamera(e) {
+    loadCamera(meshes) {
       let t,
-        i = this.json.cameras[e],
+        i = this.json.cameras[meshes],
         r = i[i.type];
       if (!r) {
         console.warn(`THREE.GLTFLoader: Missing camera parameters.`);
@@ -3732,8 +3732,8 @@ var _identityMatrix = new Matrix4(),
         Promise.resolve(t)
       );
     }
-    loadSkin(e) {
-      let t = this.json.skins[e],
+    loadSkin(meshes) {
+      let t = this.json.skins[meshes],
         n = [];
       for (let j = 0, r = t.joints.length; j < r; j++) n.push(this._loadNodeShallow(t.joints[j]));
       return (
@@ -3755,11 +3755,11 @@ var _identityMatrix = new Matrix4(),
         })
       );
     }
-    loadAnimation(e) {
+    loadAnimation(meshes) {
       let json = this.json,
         n = this,
-        r = json.animations[e],
-        i = r.name ? r.name : `animation_` + e,
+        r = json.animations[meshes],
+        i = r.name ? r.name : `animation_` + meshes,
         a = [],
         o = [],
         s = [],
@@ -3770,11 +3770,11 @@ var _identityMatrix = new Matrix4(),
           n = r.samplers[t.sampler],
           i = t.target,
           node = i.node,
-          d = r.parameters === void 0 ? n.input : r.parameters[n.input],
+          meshes = r.parameters === void 0 ? n.input : r.parameters[n.input],
           f = r.parameters === void 0 ? n.output : r.parameters[n.output];
         i.node !== void 0 &&
           (a.push(this.getDependency(`node`, node)),
-          o.push(this.getDependency(`accessor`, d)),
+          o.push(this.getDependency(`accessor`, meshes)),
           s.push(this.getDependency(`accessor`, f)),
           c.push(n),
           l.push(i));
@@ -3821,11 +3821,11 @@ var _identityMatrix = new Matrix4(),
             );
           });
     }
-    loadNode(e) {
+    loadNode(nodes) {
       let json = this.json,
         n = this,
-        r = json.nodes[e],
-        i = n._loadNodeShallow(e),
+        r = json.nodes[nodes],
+        i = n._loadNodeShallow(nodes),
         a = [],
         list = r.children || [];
       for (let j = 0, t = list.length; j < t; j++) a.push(n.getDependency(`node`, list[j]));
@@ -3908,9 +3908,9 @@ var _identityMatrix = new Matrix4(),
         this.nodeCache[nodes]
       );
     }
-    loadScene(e) {
+    loadScene(meshes) {
       let extensions = this.extensions,
-        n = this.json.scenes[e],
+        n = this.json.scenes[meshes],
         r = this,
         i = new Group();
       (n.name && (i.name = r.createUniqueName(n.name)), assignExtrasToUserData(i, n), n.extensions && addUnknownExtensionsToUserData(extensions, i, n));
@@ -4377,7 +4377,7 @@ function wearOutfit(whiteout_slot, n, r, i, a, o, s) {
     return (
       get ||
         ((get = preloadModules(async () => {
-          let { MeshoptDecoder } = await import(`./meshopt_decoder.module-BZIm-ZeI.js?release=40921c0adcb1`);
+          let { MeshoptDecoder } = await import(`./meshopt_decoder.module-BZIm-ZeI.js?release=c4631eab9d6d`);
           return {
             MeshoptDecoder,
           };
@@ -5519,7 +5519,7 @@ function loadGoggles(cut) {
   return (
     get ||
       ((get = preloadModules(async () => {
-        let { MeshoptDecoder } = await import(`./meshopt_decoder.module-BZIm-ZeI.js?release=40921c0adcb1`);
+        let { MeshoptDecoder } = await import(`./meshopt_decoder.module-BZIm-ZeI.js?release=c4631eab9d6d`);
         return {
           MeshoptDecoder,
         };
@@ -5775,7 +5775,7 @@ function loadBalaclava(t = `park-balaclava`) {
   return (
     get ||
       ((get = preloadModules(async () => {
-        let { MeshoptDecoder } = await import(`./meshopt_decoder.module-BZIm-ZeI.js?release=40921c0adcb1`);
+        let { MeshoptDecoder } = await import(`./meshopt_decoder.module-BZIm-ZeI.js?release=c4631eab9d6d`);
         return {
           MeshoptDecoder,
         };
@@ -6056,7 +6056,7 @@ function loadJacket(jacketItem) {
   if (!get) {
     if (typeof document > `u`) return Promise.resolve(null);
     ((get = preloadModules(async () => {
-      let { MeshoptDecoder } = await import(`./meshopt_decoder.module-BZIm-ZeI.js?release=40921c0adcb1`);
+      let { MeshoptDecoder } = await import(`./meshopt_decoder.module-BZIm-ZeI.js?release=c4631eab9d6d`);
       return {
         MeshoptDecoder,
       };
@@ -7066,7 +7066,7 @@ function loadHelmet(helmetItem) {
   return (
     get ||
       ((get = preloadModules(async () => {
-        let { MeshoptDecoder } = await import(`./meshopt_decoder.module-BZIm-ZeI.js?release=40921c0adcb1`);
+        let { MeshoptDecoder } = await import(`./meshopt_decoder.module-BZIm-ZeI.js?release=c4631eab9d6d`);
         return {
           MeshoptDecoder,
         };
@@ -7146,7 +7146,7 @@ function loadPants(pantsItem) {
   return (
     get ||
       ((get = preloadModules(async () => {
-        let { MeshoptDecoder } = await import(`./meshopt_decoder.module-BZIm-ZeI.js?release=40921c0adcb1`);
+        let { MeshoptDecoder } = await import(`./meshopt_decoder.module-BZIm-ZeI.js?release=c4631eab9d6d`);
         return {
           MeshoptDecoder,
         };
@@ -7217,7 +7217,7 @@ function loadBootModel(item) {
   return (
     get ||
       ((get = preloadModules(async () => {
-        let { MeshoptDecoder } = await import(`./meshopt_decoder.module-BZIm-ZeI.js?release=40921c0adcb1`);
+        let { MeshoptDecoder } = await import(`./meshopt_decoder.module-BZIm-ZeI.js?release=c4631eab9d6d`);
         return {
           MeshoptDecoder,
         };

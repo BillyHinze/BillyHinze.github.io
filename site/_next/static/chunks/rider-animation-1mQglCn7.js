@@ -2,8 +2,8 @@ import {
   applySignatureGrabPose as sigGrab,
   stabilizeSignaturePoles as sigPoles,
   boardGrabBase,
-} from "../../../signature-grab-poses.js?release=40921c0adcb1";
-import { Dt as bounceShift, Ot as bounceLean, it as TrouserFit, mt as RiderPresence, q as fitClothing, wt as SettleSpring } from "./rider-outfit-BI9AmbRj.js?release=40921c0adcb1";
+} from "../../../signature-grab-poses.js?release=c4631eab9d6d";
+import { Dt as bounceShift, Ot as bounceLean, it as TrouserFit, mt as RiderPresence, q as fitClothing, wt as SettleSpring } from "./rider-outfit-BI9AmbRj.js?release=c4631eab9d6d";
 import {
   A as Bone,
   D as AnimationMixer,
@@ -15,8 +15,8 @@ import {
   Y as Euler,
   jt as Matrix4,
   kt as MathUtils,
-} from "./replay-Bo7bmJ9f.js?release=40921c0adcb1";
-import { r as BINDING_BACK, s as kickHeight } from "./rider-environment-CWsYLVtD.js?release=40921c0adcb1";
+} from "./replay-Bo7bmJ9f.js?release=c4631eab9d6d";
+import { r as BINDING_BACK, s as kickHeight } from "./rider-environment-CWsYLVtD.js?release=c4631eab9d6d";
 var clampFoot = (e, t, n) => Math.max(t, Math.min(n, e)),
   LEG_LENGTH = 0.72,
   BOOT_HEIGHT = 0.24;
@@ -1105,12 +1105,12 @@ var clampRail = (e, t, n) => Math.max(t, Math.min(n, e)),
         this.age >= 1.65 ? 0 : this.swingStrength * o ** 2 * Math.exp(2 - 2 * o) * (1 - rangeStep(1.15, 1.65, this.age))),
         (this.clock = Math.min(this.age, 0.14) + Math.max(0, this.age - 0.14) * (1 - 0.34 * this.hardness)));
     }
-    pose(e, t) {
-      let n = t ? `Switch` : ``,
-        r = this.tracks.get(`Land${n}`)?.get(e),
-        i = this.tracks.get(`LandHard${n}`)?.get(e);
+    pose(item, switchStance) {
+      let n = switchStance ? `Switch` : ``,
+        r = this.tracks.get(`Land${n}`)?.get(item),
+        i = this.tracks.get(`LandHard${n}`)?.get(item);
       if (!r || !i) return null;
-      let a = (e === `Spine` ? 0.055 + 0.045 * this.hardness : 0.025 + 0.025 * this.hardness) * this.lag,
+      let a = (item === `Spine` ? 0.055 + 0.045 * this.hardness : 0.025 + 0.025 * this.hardness) * this.lag,
         o = Math.max(0, this.clock - a);
       return (
         this.soft.fromArray(r.evaluate(o)).normalize(),
