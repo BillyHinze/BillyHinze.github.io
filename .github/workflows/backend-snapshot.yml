@@ -1,0 +1,25 @@
+name: Backend health snapshot
+
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/backend-snapshot.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  snapshot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Read /api/health from both routes (read-only)
+        run: |
+          for i in 1 2 3; do
+            for u in https://api.steez8.me https://steez8-api.onrender.com; do
+              echo "### $u $(date -u +%T)"
+              curl -s -m 30 -w '\nHTTP %{http_code} in %{time_total}s\n' "$u/api/health" || echo "curl failed"
+            done
+            sleep 10
+          done
