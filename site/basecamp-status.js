@@ -1,4 +1,4 @@
-import { el, button } from './mountain-ui.js?release=955bb4277905';
+import { el, button } from './mountain-ui.js?release=7fcf7b400900';
 export function startBasecampStatus() {
   let status = 'checking', busy = false, attempts = 0, retryTimer, lastCheckedAt = 0;
   const bar = el('aside', undefined, 'mt-connection');

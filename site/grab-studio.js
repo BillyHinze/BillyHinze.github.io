@@ -1,9 +1,9 @@
 import {
   GRAB_CATALOG, GRAB_SLOT_ACTIONS, GRAB_STORAGE_KEY,
   normalizeGrabLoadout, assignGrab, grabName,
-} from "./grab-presets.js?release=955bb4277905";
-import { api } from "./mountain-ui.js?release=955bb4277905";
-import { t as clientFactory } from "./_next/static/chunks/supabase-BEhtaJUq.js?release=955bb4277905";
+} from "./grab-presets.js?release=7fcf7b400900";
+import { api } from "./mountain-ui.js?release=7fcf7b400900";
+import { t as clientFactory } from "./_next/static/chunks/supabase-BEhtaJUq.js?release=7fcf7b400900";
 
 const KEYS = ["SHIFT", "Q", "E"];
 const FALLBACK_RIDE = "skis";
@@ -36,7 +36,7 @@ export function startGrabStudio() {
   window.__steez8GrabStudioStarted = true;
   const styles = document.createElement("link");
   styles.rel = "stylesheet";
-  styles.href = "/grab-studio.css?release=955bb4277905";
+  styles.href = "/grab-studio.css?release=7fcf7b400900";
   styles.id = "steez8-grab-styles";
   if (!document.getElementById(styles.id)) document.head.append(styles);
 
@@ -143,9 +143,9 @@ export function startGrabStudio() {
     if (!root || !panelOpen) return;
     root.replaceChildren();
     const intro = node("div", undefined, "gl-intro");
-    intro.append(node("span", "STEEZ8 / RIDER LAB", "gl-kicker"),
-      node("h2", "Your grabs."),
-      node("p", "Build a signature three-button setup. Hold the key in the air to grab; release before landing."));
+    intro.append(node("span", "LOCKER · CUSTOM GRABS", "gl-kicker"),
+      node("h2", "Your grabs"),
+      node("p", "Put any grab on your three grab keys. Hold the key in the air, let go before you land. Every grab scores the same; mix them for variety points."));
     root.append(intro);
     const tabs = node("div", undefined, "gl-ride-tabs");
     tabs.setAttribute("role", "group");
@@ -168,7 +168,7 @@ export function startGrabStudio() {
     });
     root.append(slots);
     const scroll = node("div", undefined, "gl-scroll");
-    const legend = node("div", undefined, "GRAB LIBRARY · SELECT TO EQUIP", "gl-label");
+    const legend = node("div", "GRAB LIBRARY · TAP TO PUT ON THE SELECTED KEY", "gl-label");
     scroll.append(legend);
     const grid = node("div", undefined, "gl-grid");
     for (const grab of GRAB_CATALOG) {
@@ -183,10 +183,13 @@ export function startGrabStudio() {
       card.setAttribute("aria-pressed", String(selected));
       const note = ride === "board" ? grab.boardNote ?? grab.note : grab.note;
       card.setAttribute("aria-label", grab[ride] + ". " + note + (equipped >= 0 ? ". Equipped." : ""));
-      card.append(node("small", grab.id < 3 ? "ORIGINAL" : "SIGNATURE"),
+      card.classList.add(grab.id < 3 ? "is-original" : "is-signature");
+      if (selected && previewPlaying) card.classList.add("is-previewing");
+      card.append(node("small", grab.id < 3 ? "Original" : "Signature"),
         node("strong", grab[ride]),
         node("span", note, "gl-detail"));
-      if (equipped >= 0) card.append(node("span", "EQUIPPED · " + keys[equipped], "gl-equipped"));
+      if (selected && previewPlaying) card.append(node("span", "Previewing", "gl-playing"));
+      if (equipped >= 0) card.append(node("span", "Equipped · " + keys[equipped], "gl-equipped"));
       grid.append(card);
     }
     scroll.append(grid);

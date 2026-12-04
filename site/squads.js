@@ -1,4 +1,4 @@
-import { el, button, css, api, message, dialog, tabs, heading, number } from "./mountain-ui.js?release=955bb4277905";
+import { el, button, css, api, message, dialog, tabs, heading, number } from "./mountain-ui.js?release=7fcf7b400900";
 export function openSquads() { dialog("Ranked Squads", mountSquads); }
 export function mountSquads(root) {
   css(); root.classList.add("mt-root");

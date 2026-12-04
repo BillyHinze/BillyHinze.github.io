@@ -1,4 +1,4 @@
-import { C as goggleItemOf, i as DEFAULT_OUTFIT, x as withBoardBoots } from "./rider-appearance-Cs5aq3V7.js?release=955bb4277905";
+import { C as goggleItemOf, i as DEFAULT_OUTFIT, x as withBoardBoots } from "./rider-appearance-Cs5aq3V7.js?release=7fcf7b400900";
 import {
   A as loadBindings,
   N as loadSkis,
@@ -16,7 +16,7 @@ import {
   s as loadPants,
   ut as markRiderSurfaces,
   x as loadGloves,
-} from "./rider-outfit-BI9AmbRj.js?release=955bb4277905";
+} from "./rider-outfit-BI9AmbRj.js?release=7fcf7b400900";
 import {
   Mt as Mesh,
   T as WebGLRenderer,
@@ -28,9 +28,9 @@ import {
   gn as Texture,
   on as Scene,
   q as DirectionalLight,
-} from "./replay-Bo7bmJ9f.js?release=955bb4277905";
-import { t as InterviewProps } from "./rider-interview-1Ksa_0po.js?release=955bb4277905";
-import { n as boardLogoTexture, t as skyTexture } from "./rider-environment-CWsYLVtD.js?release=955bb4277905";
+} from "./replay-Bo7bmJ9f.js?release=7fcf7b400900";
+import { t as InterviewProps } from "./rider-interview-1Ksa_0po.js?release=7fcf7b400900";
+import { n as boardLogoTexture, t as skyTexture } from "./rider-environment-CWsYLVtD.js?release=7fcf7b400900";
 var STICKER_WIDTH = 900,
   STICKER_HEIGHT = 1350,
   OUTLINE = 20,

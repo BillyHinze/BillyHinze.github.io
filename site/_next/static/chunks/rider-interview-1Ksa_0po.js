@@ -15,8 +15,8 @@ import {
   n as COURSE_LENGTH,
   ot as SHIRA_TOWERS,
   p as LIFT_TOWER_SPACING,
-} from "./active-course-BUb4R-L7.js?release=955bb4277905";
-import { P as ridesBoard, v as boardColor, x as withBoardBoots } from "./rider-appearance-Cs5aq3V7.js?release=955bb4277905";
+} from "./active-course-BUb4R-L7.js?release=7fcf7b400900";
+import { P as ridesBoard, v as boardColor, x as withBoardBoots } from "./rider-appearance-Cs5aq3V7.js?release=7fcf7b400900";
 import {
   $ as removeBalaclava,
   C as wearGloves,
@@ -41,7 +41,7 @@ import {
   t as ShellSkins,
   v as applyPants,
   xt as cloneSkinned,
-} from "./rider-outfit-BI9AmbRj.js?release=955bb4277905";
+} from "./rider-outfit-BI9AmbRj.js?release=7fcf7b400900";
 import {
   A as Bone,
   D as AnimationMixer,
@@ -64,8 +64,8 @@ import {
   rt as Group,
   un as SkinnedMesh,
   vt as LineBasicMaterial,
-} from "./replay-Bo7bmJ9f.js?release=955bb4277905";
-import { c as buildBoard, f as restoreShown, l as disposeBoard, o as BoardGear, u as paintBoard } from "./rider-environment-CWsYLVtD.js?release=955bb4277905";
+} from "./replay-Bo7bmJ9f.js?release=7fcf7b400900";
+import { c as buildBoard, f as restoreShown, l as disposeBoard, o as BoardGear, u as paintBoard } from "./rider-environment-CWsYLVtD.js?release=7fcf7b400900";
 function interviewMeshes(model) {
   let t = [];
   return (

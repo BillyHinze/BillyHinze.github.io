@@ -88,7 +88,7 @@ function countLine(key, m) {
 
 export function startLobbyPanel() {
   if (document.querySelector(".lp-root")) return;
-  const link = h("link"); link.rel = "stylesheet"; link.href = "/lobby-panel.css?release=955bb4277905"; document.head.append(link);
+  const link = h("link"); link.rel = "stylesheet"; link.href = "/lobby-panel.css?release=7fcf7b400900"; document.head.append(link);
 
   const root = h("div", "lp-root"); root.hidden = true;
   const top = h("div", "lp-top"), bottom = h("div", "lp-bottom"), parks = h("aside", "lp-parks");
