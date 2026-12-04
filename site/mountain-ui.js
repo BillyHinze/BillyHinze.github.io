@@ -1,4 +1,4 @@
-import { t as clientFactory } from "./_next/static/chunks/supabase-BEhtaJUq.js?release=7af6f120864e";
+import { t as clientFactory } from "./_next/static/chunks/supabase-BEhtaJUq.js?release=955bb4277905";
 const client = clientFactory();
 export function el(tag, text, className) {
   const node = document.createElement(tag);
@@ -14,7 +14,7 @@ export function button(label, action, className = "mt-button") {
 }
 export function css() {
   if (document.querySelector("#mountain-styles")) return;
-  const link = el("link"); link.id = "mountain-styles"; link.rel = "stylesheet"; link.href = "/mountain.css?release=7af6f120864e"; document.head.append(link);
+  const link = el("link"); link.id = "mountain-styles"; link.rel = "stylesheet"; link.href = "/mountain.css?release=955bb4277905"; document.head.append(link);
 }
 export async function api(path, body) {
   const { data: { session } } = await client.auth.getSession();

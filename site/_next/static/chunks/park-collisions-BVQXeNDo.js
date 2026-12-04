@@ -1,5 +1,5 @@
-import { Ft as DeterministicMath } from "./rider-outfit-BI9AmbRj.js?release=7af6f120864e";
-import { Tn as Vector3, Xt as Quaternion } from "./replay-Bo7bmJ9f.js?release=7af6f120864e";
+import { Ft as DeterministicMath } from "./rider-outfit-BI9AmbRj.js?release=955bb4277905";
+import { Tn as Vector3, Xt as Quaternion } from "./replay-Bo7bmJ9f.js?release=955bb4277905";
 var CELL_SIZE = 16;
 function boxContact(applyQuaternion, r, i, a) {
   let o = (e) => {

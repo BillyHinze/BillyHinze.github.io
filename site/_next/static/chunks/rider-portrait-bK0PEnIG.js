@@ -1,4 +1,4 @@
-import { C as goggleItemOf, x as withBoardBoots } from "./rider-appearance-Cs5aq3V7.js?release=7af6f120864e";
+import { C as goggleItemOf, x as withBoardBoots } from "./rider-appearance-Cs5aq3V7.js?release=955bb4277905";
 import {
   A as loadBindings,
   N as loadSkis,
@@ -16,11 +16,11 @@ import {
   s as loadPants,
   ut as markRiderSurfaces,
   x as loadGloves,
-} from "./rider-outfit-BI9AmbRj.js?release=7af6f120864e";
-import { Mt as Mesh, T as WebGLRenderer, Tn as Vector3, Wt as PerspectiveCamera, at as HemisphereLight, gn as Texture, on as Scene, q as DirectionalLight } from "./replay-Bo7bmJ9f.js?release=7af6f120864e";
-import { t as InterviewProps } from "./rider-interview-1Ksa_0po.js?release=7af6f120864e";
-import { n as boardLogoTexture, t as skyTexture } from "./rider-environment-CWsYLVtD.js?release=7af6f120864e";
-import { texturesLoaded as texturesLoaded } from "./rider-sticker-6ddbGv7j.js?release=7af6f120864e";
+} from "./rider-outfit-BI9AmbRj.js?release=955bb4277905";
+import { Mt as Mesh, T as WebGLRenderer, Tn as Vector3, Wt as PerspectiveCamera, at as HemisphereLight, gn as Texture, on as Scene, q as DirectionalLight } from "./replay-Bo7bmJ9f.js?release=955bb4277905";
+import { t as InterviewProps } from "./rider-interview-1Ksa_0po.js?release=955bb4277905";
+import { n as boardLogoTexture, t as skyTexture } from "./rider-environment-CWsYLVtD.js?release=955bb4277905";
+import { texturesLoaded as texturesLoaded } from "./rider-sticker-6ddbGv7j.js?release=955bb4277905";
 var PORTRAIT_WIDTH = 640,
   PORTRAIT_HEIGHT = 520,
   MODEL_URL = `/models/rider-v20.glb`,

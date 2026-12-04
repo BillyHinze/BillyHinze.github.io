@@ -16,6 +16,19 @@ const MODES = {
   ranked2: { name: "Ranked 2v2", art: "/lobby-cards/ranked.webp", sub: "You and a teammate", cls: "lp-ranked", size: "2v2" },
   squads: { name: "Ranked Squads", art: "/lobby-cards/squads.webp", sub: "3v3 + 4v4 · Crews of three or four", cls: "lp-squads", wide: true, size: "3v3" },
 };
+// The right-hand "Mountains" panel: every park with live rider counts, the
+// newest park featured on top. Rows open the park solo (same URL the park
+// map uses), so this is a shortcut, not a second park picker.
+const PARK_LIST = [
+  { id: "northpole", name: "North Pole", sub: "Christmas mega line · 2.7 km", color: "#ff4d5a", art: "/updates/north-pole.webp", isNew: true },
+  { id: "nordryggen", name: "The Yard", sub: "Open session · 15 jumps", color: "#8fe3b9" },
+  { id: "apex", name: "Apex", sub: "Pro grounds · 4 kickers", color: "#ff865a" },
+  { id: "ridgeline", name: "Ridgeline", sub: "Steez Town · rails on every block", color: "#e9b766" },
+  { id: "bigair", name: "Big Air", sub: "1 mega kicker", color: "#ff4562" },
+  { id: "forestline", name: "Forest Line", sub: "Woodland rail park", color: "#91bfa1" },
+  { id: "halfpipe", name: "Aspen Pipe", sub: "Forest superpipe", color: "#7fb8e8" },
+  { id: "shirakumo", name: "Shirakumo", sub: "Off-piste powder", color: "#badfe5" },
+];
 const h = (tag, cls, html) => { const e = document.createElement(tag); if (cls) e.className = cls; if (html != null) e.innerHTML = html; return e; };
 const text = (tag, cls, value) => { const e = h(tag, cls); e.textContent = value; return e; };
 
@@ -75,11 +88,52 @@ function countLine(key, m) {
 
 export function startLobbyPanel() {
   if (document.querySelector(".lp-root")) return;
-  const link = h("link"); link.rel = "stylesheet"; link.href = "/lobby-panel.css?release=7af6f120864e"; document.head.append(link);
+  const link = h("link"); link.rel = "stylesheet"; link.href = "/lobby-panel.css?release=955bb4277905"; document.head.append(link);
 
   const root = h("div", "lp-root"); root.hidden = true;
-  const top = h("div", "lp-top"), bottom = h("div", "lp-bottom");
-  root.append(top, bottom);
+  const top = h("div", "lp-top"), bottom = h("div", "lp-bottom"), parks = h("aside", "lp-parks");
+  root.append(top, bottom, parks);
+  parks.setAttribute("aria-label", "Mountains");
+  const parksHead = h("header", "lp-parks-head"), liveTotal = h("span", "lp-live");
+  parksHead.append(text("h2", "lp-display", "Mountains"), liveTotal);
+  const parkRows = new Map();
+  const featured = PARK_LIST.find((p) => p.isNew);
+  const feature = h("button", "lp-card lp-feature"); feature.type = "button";
+  feature.style.setProperty("--park", featured.color);
+  const featureCount = h("span", "lp-park-count");
+  feature.append(Object.assign(h("img"), { src: featured.art, alt: "", draggable: false, decoding: "async" }), text("span", "lp-sticker", "New park"),
+    text("b", "lp-display", featured.name), text("small", "", featured.sub), featureCount, h("span", "lp-feature-go", ICON.arrow));
+  feature.onclick = () => location.assign("/?park=" + featured.id + "&mode=solo");
+  parkRows.set(featured.id, { count: featureCount });
+  const list = h("div", "lp-park-list");
+  for (const park of PARK_LIST.filter((p) => p !== featured)) {
+    const row = h("button", "lp-park"); row.type = "button"; row.style.setProperty("--park", park.color);
+    const count = h("span", "lp-park-count");
+    const copy = h("span", "lp-park-copy"); copy.append(text("b", "lp-display", park.name), text("small", "", park.sub));
+    row.append(h("i", "lp-park-dot"), copy, count, h("span", "lp-park-go", ICON.chevron));
+    row.onclick = () => location.assign("/?park=" + park.id + "&mode=solo");
+    list.append(row); parkRows.set(park.id, { row, count });
+  }
+  parks.append(parksHead, feature, list);
+  let parksAt = -1;
+  // Counts per park from /populations; busiest parks float to the top.
+  function paintParks() {
+    if (popAt === parksAt) return;
+    parksAt = popAt;
+    const rooms = pop?.rooms || {};
+    let total = 0;
+    const live = (id) => (rooms[id]?.count || 0), solo = (id) => (rooms[id]?.solo || 0);
+    for (const park of PARK_LIST) {
+      const entry = parkRows.get(park.id), l = live(park.id), so = solo(park.id);
+      total += l + so;
+      entry.count.replaceChildren(...(pop ? [text("span", l ? "is-live" : "", fmt(l) + " live"), text("span", so ? "is-solo" : "", fmt(so) + " solo")] : []));
+    }
+    liveTotal.textContent = pop ? fmt(total) + " riding now" : "";
+    liveTotal.classList.toggle("is-on", total > 0);
+    const order = PARK_LIST.filter((p) => p !== featured).map((p, i) => ({ p, i, n: live(p.id) * 2 + solo(p.id) }))
+      .sort((a, b) => b.n - a.n || a.i - b.i);
+    order.forEach(({ p }, i) => { parkRows.get(p.id).row.style.order = String(i); });
+  }
 
   // Two tiles under the Season Pass card.
   const tiles = h("div", "lp-tiles");
@@ -214,6 +268,13 @@ function sync() {
       const room = bottomEdge - (56 + 12 + card.offsetHeight) - (t.bottom + 12);
       tiles.style.display = room >= 97 + 12 ? "" : "none";
       paintCard();
+      // Mountains panel mirrors the left column on the right, on wide screens.
+      const wide = innerWidth >= 1100 && innerHeight >= 640;
+      parks.hidden = !wide;
+      if (wide) {
+        Object.assign(parks.style, { right: t.left + "px", top: t.top + "px", bottom: innerHeight - bottomEdge + "px", width: Math.min(360, Math.max(300, t.width * .92)) + "px" });
+        paintParks();
+      }
     }
     requestAnimationFrame(sync);
   }
