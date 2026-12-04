@@ -1,4 +1,4 @@
-import { r as jsxRuntime } from "./framework-D_rUT4EX.js?release=7fcf7b400900";
+import { r as jsxRuntime } from "./framework-D_rUT4EX.js?release=c447658da815";
 const jsx = jsxRuntime();
 function DownloadHero() {
   return jsx.jsxs("section", {

@@ -3,37 +3,37 @@ const __vite__mapDeps = (
   m = __vite__mapDeps,
   d = m.f ||
     (m.f = [
-      "_next/static/chunks/layout-segment-context-Cw6iy1xX.js?release=7fcf7b400900",
-      "_next/static/chunks/rolldown-runtime-C60lm6uB.js?release=7fcf7b400900",
-      "_next/static/chunks/framework-D_rUT4EX.js?release=7fcf7b400900",
-      "_next/static/chunks/download-button-Ctt4MlQG.js?release=7fcf7b400900",
-      "_next/static/chunks/desktop-downloads-DSNPNuob.js?release=7fcf7b400900",
-      "_next/static/chunks/patch-notes-CRCSZuih.js?release=7fcf7b400900",
+      "_next/static/chunks/layout-segment-context-Cw6iy1xX.js?release=c447658da815",
+      "_next/static/chunks/rolldown-runtime-C60lm6uB.js?release=c447658da815",
+      "_next/static/chunks/framework-D_rUT4EX.js?release=c447658da815",
+      "_next/static/chunks/download-button-Ctt4MlQG.js?release=c447658da815",
+      "_next/static/chunks/desktop-downloads-DSNPNuob.js?release=c447658da815",
+      "_next/static/chunks/patch-notes-CRCSZuih.js?release=c447658da815",
       "_next/static/chunks/leaderboard-guard-D2sYZR6g.js",
-      "_next/static/chunks/supabase-BEhtaJUq.js?release=7fcf7b400900",
+      "_next/static/chunks/supabase-BEhtaJUq.js?release=c447658da815",
       "_next/static/chunks/shop-board-v6fEYrdS.js",
-      "_next/static/chunks/shop-day-DKdIHqyF.js?release=7fcf7b400900",
-      "_next/static/chunks/rider-appearance-Cs5aq3V7.js?release=7fcf7b400900",
-      "_next/static/chunks/season-BrQumfIM.js?release=7fcf7b400900",
-      "_next/static/css/shop-board.CnQljQ5d.css?release=7fcf7b400900",
-      "_next/static/chunks/streamed-icons-CH8wRzjK.js?release=7fcf7b400900",
-      "_next/static/chunks/game-client-lLy7DYzG.js?release=7fcf7b400900",
-      "_next/static/chunks/lobby-pose-Crez8-8N.js?release=7fcf7b400900",
-      "_next/static/chunks/active-course-BUb4R-L7.js?release=7fcf7b400900",
-      "_next/static/chunks/rider-outfit-BI9AmbRj.js?release=7fcf7b400900",
-      "_next/static/chunks/replay-Bo7bmJ9f.js?release=7fcf7b400900",
-      "_next/static/chunks/live-protocol-j28FoPiw.js?release=7fcf7b400900",
-      "_next/static/chunks/parks-1qsmaijL.js?release=7fcf7b400900",
-      "_next/static/chunks/input-log-BvMdAwyG.js?release=7fcf7b400900",
-      "_next/static/chunks/chat-DlnF30mF.js?release=7fcf7b400900",
-      "_next/static/chunks/clip-export-Cda1zaM8.js?release=7fcf7b400900",
-      "_next/static/chunks/replay-store-DlNSG3Tr.js?release=7fcf7b400900",
-      "_next/static/css/game-client.DXRQiZxI.css?release=7fcf7b400900",
-      "_next/static/chunks/moderation-console-DI8LkB33.js?release=7fcf7b400900",
+      "_next/static/chunks/shop-day-DKdIHqyF.js?release=c447658da815",
+      "_next/static/chunks/rider-appearance-Cs5aq3V7.js?release=c447658da815",
+      "_next/static/chunks/season-BrQumfIM.js?release=c447658da815",
+      "_next/static/css/shop-board.CnQljQ5d.css?release=c447658da815",
+      "_next/static/chunks/streamed-icons-CH8wRzjK.js?release=c447658da815",
+      "_next/static/chunks/game-client-lLy7DYzG.js?release=c447658da815",
+      "_next/static/chunks/lobby-pose-Crez8-8N.js?release=c447658da815",
+      "_next/static/chunks/active-course-BUb4R-L7.js?release=c447658da815",
+      "_next/static/chunks/rider-outfit-BI9AmbRj.js?release=c447658da815",
+      "_next/static/chunks/replay-Bo7bmJ9f.js?release=c447658da815",
+      "_next/static/chunks/live-protocol-j28FoPiw.js?release=c447658da815",
+      "_next/static/chunks/parks-1qsmaijL.js?release=c447658da815",
+      "_next/static/chunks/input-log-BvMdAwyG.js?release=c447658da815",
+      "_next/static/chunks/chat-DlnF30mF.js?release=c447658da815",
+      "_next/static/chunks/clip-export-Cda1zaM8.js?release=c447658da815",
+      "_next/static/chunks/replay-store-DlNSG3Tr.js?release=c447658da815",
+      "_next/static/css/game-client.DXRQiZxI.css?release=c447658da815",
+      "_next/static/chunks/moderation-console-DI8LkB33.js?release=c447658da815",
     ]),
 ) => i.map((i) => d[i]);
-import { n as __export, r as __toESM, t as __commonJS } from "./rolldown-runtime-C60lm6uB.js?release=7fcf7b400900";
-import { i as requireReact, n as requireReactDOM, r as requireJsxRuntime, t as requireReactDOMClient } from "./framework-D_rUT4EX.js?release=7fcf7b400900";
+import { n as __export, r as __toESM, t as __commonJS } from "./rolldown-runtime-C60lm6uB.js?release=c447658da815";
+import { i as requireReact, n as requireReactDOM, r as requireJsxRuntime, t as requireReactDOMClient } from "./framework-D_rUT4EX.js?release=c447658da815";
 var CLIENT_REACT_KEY = Symbol.for(`vinext.client.react`);
 function shareClientReact(react) {
   let get = Reflect.get(globalThis, CLIENT_REACT_KEY);
@@ -9170,7 +9170,7 @@ var CLIENT_REFERENCES = {
     };
   },
   "15c18cfaeeff": async () => {
-    let e = await preloadModules(() => import(`./layout-segment-context-Cw6iy1xX.js?release=7fcf7b400900`), __vite__mapDeps([0, 1, 2]));
+    let e = await preloadModules(() => import(`./layout-segment-context-Cw6iy1xX.js?release=c447658da815`), __vite__mapDeps([0, 1, 2]));
     return {
       get LayoutSegmentProvider() {
         return e.LayoutSegmentProvider;
@@ -9178,7 +9178,7 @@ var CLIENT_REFERENCES = {
     };
   },
   "1df6d76ff18f": async () => {
-    let e = await preloadModules(() => import(`./download-button-Ctt4MlQG.js?release=7fcf7b400900`), __vite__mapDeps([3, 1, 4, 2]));
+    let e = await preloadModules(() => import(`./download-button-Ctt4MlQG.js?release=c447658da815`), __vite__mapDeps([3, 1, 4, 2]));
     return {
       get DownloadHero() {
         return e.DownloadHero;
@@ -9186,7 +9186,7 @@ var CLIENT_REFERENCES = {
     };
   },
   "30934c8d0d08": async () => {
-    let e = await preloadModules(() => import(`./patch-notes-CRCSZuih.js?release=7fcf7b400900`).then((result) => result.n), __vite__mapDeps([5, 1, 2]));
+    let e = await preloadModules(() => import(`./patch-notes-CRCSZuih.js?release=c447658da815`).then((result) => result.n), __vite__mapDeps([5, 1, 2]));
     return {
       get PatchNotes() {
         return e.PatchNotes;
@@ -9236,7 +9236,7 @@ var CLIENT_REFERENCES = {
     };
   },
   "89c3cac48cb5": async () => {
-    let e = await preloadModules(() => import(`./streamed-icons-CH8wRzjK.js?release=7fcf7b400900`), __vite__mapDeps([13, 1, 2]));
+    let e = await preloadModules(() => import(`./streamed-icons-CH8wRzjK.js?release=c447658da815`), __vite__mapDeps([13, 1, 2]));
     return {
       get StreamedIconsInsertion() {
         return e.StreamedIconsInsertion;
@@ -9271,7 +9271,7 @@ var CLIENT_REFERENCES = {
   bad85346fc72: async () => (await preloadModules(() => Promise.resolve().then(() => prefetchFetchModule), void 0), {}),
   e988af9e0617: async () => {
     let e = await preloadModules(
-      () => import(`./game-client-lLy7DYzG.js?release=7fcf7b400900`),
+      () => import(`./game-client-lLy7DYzG.js?release=c447658da815`),
       __vite__mapDeps([14, 1, 4, 9, 10, 11, 15, 5, 2, 16, 17, 18, 19, 20, 21, 22, 23, 24, 7, 25]),
     );
     return {
@@ -9281,7 +9281,7 @@ var CLIENT_REFERENCES = {
     };
   },
   f5f0345f75cf: async () => {
-    let e = await preloadModules(() => import(`./moderation-console-DI8LkB33.js?release=7fcf7b400900`), __vite__mapDeps([26, 1, 22, 7, 2]));
+    let e = await preloadModules(() => import(`./moderation-console-DI8LkB33.js?release=c447658da815`), __vite__mapDeps([26, 1, 22, 7, 2]));
     return {
       get ModerationConsole() {
         return e.ModerationConsole;

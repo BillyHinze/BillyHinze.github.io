@@ -1,4 +1,4 @@
-import { el, button, css, api, message, dialog, tabs, heading, number, time } from "./mountain-ui.js?release=7fcf7b400900";
+import { el, button, css, api, message, dialog, tabs, heading, number, time } from "./mountain-ui.js?release=c447658da815";
 export function openSessions() { dialog("Mountain Sessions", mountSessions); }
 const score = (session) => session.mode === "air-time" ? (session.value / 1000).toFixed(2) + " s airborne" : ["time-attack", "park-tour"].includes(session.mode) ? time(session.value) : number(session.value) + " pts";
 const ride = (park) => location.assign("/?park=" + encodeURIComponent(park) + "&mode=solo");

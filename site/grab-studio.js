@@ -1,9 +1,9 @@
 import {
   GRAB_CATALOG, GRAB_SLOT_ACTIONS, GRAB_STORAGE_KEY,
   normalizeGrabLoadout, assignGrab, grabName,
-} from "./grab-presets.js?release=7fcf7b400900";
-import { api } from "./mountain-ui.js?release=7fcf7b400900";
-import { t as clientFactory } from "./_next/static/chunks/supabase-BEhtaJUq.js?release=7fcf7b400900";
+} from "./grab-presets.js?release=c447658da815";
+import { api } from "./mountain-ui.js?release=c447658da815";
+import { t as clientFactory } from "./_next/static/chunks/supabase-BEhtaJUq.js?release=c447658da815";
 
 const KEYS = ["SHIFT", "Q", "E"];
 const FALLBACK_RIDE = "skis";
@@ -36,7 +36,7 @@ export function startGrabStudio() {
   window.__steez8GrabStudioStarted = true;
   const styles = document.createElement("link");
   styles.rel = "stylesheet";
-  styles.href = "/grab-studio.css?release=7fcf7b400900";
+  styles.href = "/grab-studio.css?release=c447658da815";
   styles.id = "steez8-grab-styles";
   if (!document.getElementById(styles.id)) document.head.append(styles);
 

@@ -2,10 +2,12 @@
  * STEEZ8 signature ski grabs (IDs 4-7): Blunt, Rocket Air, True Nose, Back
  * Scratcher.
  *
- * All joint rotations are radians in the rig's YXZ overlay order, added on top
- * of the in-air grab clip every frame. They were solved on the real rider rig
+ * The joint angles are radians in the rig's YXZ overlay order, added on top
+ * of the Locker's in-air grab clip. In a run the held pose comes from
+ * SIGNATURE_GRAB_LOCKS (the same pose as absolute joint rotations, see there),
+ * because the clip underneath changes with airtime. They were solved on the real rider rig
  * (rider-v20, December 2026) so each grabbing hand ends on the ski: within a
- * few millimetres of the point `grips[side].along` metres from the binding
+ * few millimetres of the point `grips[side].along` rig metres from the binding
  * (+ toward the nose, - toward the tail). The solver also kept knees and
  * elbows bending the natural way, the skis square to the shins (ski boots),
  * the hands outside the body and the chest up. They are fixed constants, not
@@ -39,7 +41,7 @@ export const SIGNATURE_GRAB_POSES = Object.freeze({
       Elbow_R: [.325, 1.232, -.14], Hand_R: [.301, .025, .369],
     }),
     Object.freeze({ L: [.16, -.13, -.12], R: [.06, -.22, -.16] }),
-    Object.freeze({ R: Object.freeze({ ski: "same", along: -.62 }) })
+    Object.freeze({ R: Object.freeze({ ski: "same", along: -.7 }) })
   ),
   5: pose(5, "Rocket Air",
     freezeBones({
@@ -54,7 +56,7 @@ export const SIGNATURE_GRAB_POSES = Object.freeze({
       Elbow_R: [-.048, .287, -.877], Hand_R: [-.062, .297, .383],
     }),
     Object.freeze({ L: [-.465, .162, .863], R: [-.396, -.486, -.768] }),
-    Object.freeze({ L: Object.freeze({ ski: "same", along: .55 }), R: Object.freeze({ ski: "same", along: .55 }) })
+    Object.freeze({ L: Object.freeze({ ski: "same", along: .62 }), R: Object.freeze({ ski: "same", along: .62 }) })
   ),
   6: pose(6, "True Nose",
     freezeBones({
@@ -69,7 +71,7 @@ export const SIGNATURE_GRAB_POSES = Object.freeze({
       Elbow_R: [.31, .663, .04], Hand_R: [-1.274, .456, .974],
     }),
     Object.freeze({ L: [1.619, -1.463, .907], R: [-.12, .1, -.13] }),
-    Object.freeze({ L: Object.freeze({ ski: "same", along: .55 }) })
+    Object.freeze({ L: Object.freeze({ ski: "same", along: .62 }) })
   ),
   7: pose(7, "Back Scratcher",
     freezeBones({
@@ -86,6 +88,91 @@ export const SIGNATURE_GRAB_POSES = Object.freeze({
     Object.freeze({ L: [.18, -.12, -.05], R: [.522, .12, .112] }),
     Object.freeze({})
   ),
+});
+
+/**
+ * The held pose of each signature ski grab as absolute local joint rotations
+ * (quaternions [x, y, z, w]), captured from the solved pose in the Locker.
+ * In a run the in-air clip underneath changes with airtime and speed, so the
+ * angles above, added on top of it, let the hand drift 20-50 cm off the ski.
+ * These are every joint between the hips and the grabbing hand and between
+ * the hips and the ski, so with them held the hand-to-ski geometry is exactly
+ * the solved one wherever the hips and the rider are. Re-capture them
+ * (scripts/grab-solver/capture-locks.mjs) whenever the angles above change.
+ */
+export const SIGNATURE_GRAB_LOCKS = Object.freeze({
+  4: freezeBones({
+    Torso: [0.11427, 0.10365, 0.09893, 0.98306],
+    Spine: [0.54065, -0.00917, -0.09212, 0.83614],
+    Arm_L: [-0.06153, -0.72622, -0.27079, 0.62889],
+    Arm_R: [-0.08085, 0.41834, -0.14747, 0.89258],
+    Elbow_L: [-0.52146, 0.13269, 0.47262, 0.69793],
+    Elbow_R: [-0.08895, 0.39032, 0.10057, 0.91084],
+    Hand_L: [-0.30814, -0.49216, 0.59323, 0.55759],
+    Hand_R: [-0.16959, 0.68938, 0.14094, 0.69002],
+    Leg_L: [0.03839, 0.00207, -0.11468, 0.99266],
+    Leg_R: [0.36477, -0.24965, 0.17454, 0.87986],
+    Knee_L: [-0.10777, 0.07799, 0.00014, 0.99111],
+    Knee_R: [0.336, 0.17589, 0.05873, 0.92343],
+    Foot_L: [0.15482, -0.0478, -0.11497, 0.98007],
+    Foot_R: [0.21091, -0.08352, 0.4648, 0.85586],
+    Ski_L: [0, 0, 0, 1],
+    Ski_R: [0, 0, 0, 1],
+  }),
+  5: freezeBones({
+    Torso: [0.74364, 0.01125, -0.01654, 0.66828],
+    Spine: [-0.40499, 0.00549, 0.00243, 0.9143],
+    Arm_L: [-0.44018, 0.24479, -0.02553, 0.86352],
+    Arm_R: [-0.36513, -0.11555, 0.29546, 0.87524],
+    Elbow_L: [-0.29116, 0.48802, -0.28675, 0.77126],
+    Elbow_R: [-0.39566, 0.03747, -0.22075, 0.89068],
+    Hand_L: [-0.26563, -0.71419, -0.11446, 0.63739],
+    Hand_R: [-0.29345, 0.7822, 0.06247, 0.54603],
+    Leg_L: [-0.29554, 0.44749, -0.02823, 0.84357],
+    Leg_R: [-0.22538, -0.35203, 0.22241, 0.8808],
+    Knee_L: [0.17009, -0.32666, -0.09794, 0.92454],
+    Knee_R: [0.14886, 0.37447, 0.09668, 0.91009],
+    Foot_L: [-0.26856, 0.04992, 0.90984, 0.31238],
+    Foot_R: [-0.14317, -0.10369, -0.96936, 0.17058],
+    Ski_L: [0, 0, 0, 1],
+    Ski_R: [0, 0, 0, 1],
+  }),
+  6: freezeBones({
+    Torso: [-0.03934, -0.2998, 0.14041, 0.94279],
+    Spine: [-0.01941, -0.08368, 0.02717, 0.99593],
+    Arm_L: [-0.49912, 0.24552, 0.04825, 0.82962],
+    Arm_R: [0.04261, 0.61529, 0.06509, 0.78445],
+    Elbow_L: [0.08466, 0.66657, -0.39505, 0.62646],
+    Elbow_R: [-0.0778, 0.07932, 0.14441, 0.98326],
+    Hand_L: [-0.10119, -0.42033, -0.26911, 0.86062],
+    Hand_R: [-0.76448, 0.63941, 0.01403, 0.08084],
+    Leg_L: [0.33177, 0.61278, -0.39604, 0.59798],
+    Leg_R: [0.06559, -0.01168, 0.08672, 0.994],
+    Knee_L: [0.13139, 0.27961, 0.08639, 0.94715],
+    Knee_R: [0.13256, -0.13268, -0.04975, 0.98099],
+    Foot_L: [-0.89531, -0.36591, -0.24869, 0.05181],
+    Foot_R: [-0.06277, 0.05246, 0.00349, 0.99664],
+    Ski_L: [0, 0, 0, 1],
+    Ski_R: [0, 0, 0, 1],
+  }),
+  7: freezeBones({
+    Torso: [-0.22647, 0.03624, -0.03891, 0.97257],
+    Spine: [0.06552, 0.02861, -0.03195, 0.99693],
+    Arm_L: [-0.15494, -0.49884, -0.17866, 0.83381],
+    Arm_R: [-0.41451, 0.42638, -0.05029, 0.80241],
+    Elbow_L: [-0.4408, 0.31193, -0.04975, 0.84019],
+    Elbow_R: [-0.53241, -0.26851, -0.05676, 0.80076],
+    Hand_L: [-0.19597, -0.70671, -0.08026, 0.67507],
+    Hand_R: [-0.18514, 0.69223, 0.13008, 0.68529],
+    Leg_L: [0.4893, -0.08401, 0.02564, 0.86768],
+    Leg_R: [0.42103, -0.0253, 0.05026, 0.9053],
+    Knee_L: [0.33687, -0.29162, -0.1184, 0.88739],
+    Knee_R: [0.30534, -0.21817, -0.12942, 0.91783],
+    Foot_L: [0.15445, 0.17766, -0.06349, 0.96982],
+    Foot_R: [0.13818, 0.11084, -0.06092, 0.9823],
+    Ski_L: [0, 0, 0, 1],
+    Ski_R: [0, 0, 0, 1],
+  }),
 });
 
 export const SIGNATURE_GRAB_IDS = Object.freeze([4, 5, 6, 7]);
@@ -233,9 +320,11 @@ export function boardGripGeometry(controller, hand) {
 }
 
 /**
- * Debug-only measurement (allocates): metres from the grabbing palm (the pole
- * socket in the hand) to the point `along` metres from the binding on the
- * same-side ski. It reflects the previous frame's pose.
+ * Debug-only measurement (allocates): distance from the grabbing palm (the
+ * pole socket in the hand) to the point `along` from the binding on the
+ * same-side ski, both in the rider rig's own metres. The Locker draws the
+ * rider at 0.89 scale and a run at full size, so world metres would put the
+ * target point at a different place on the ski in each.
  */
 export function skiGripDistance(controller, side, along) {
   const bones = controller?.bones;
@@ -244,8 +333,9 @@ export function skiGripDistance(controller, side, along) {
   controller.root?.updateWorldMatrix?.(true, true);
   const at = bone => bone.getWorldPosition(bone.position.clone());
   const s = at(ski), e = at(end), p = at(palm);
-  const target = e.sub(s).normalize().multiplyScalar(Math.abs(along)).add(s);
-  return +p.distanceTo(target).toFixed(3);
+  const scale = ski.getWorldScale(ski.position.clone()).x || 1;
+  const target = e.sub(s).normalize().multiplyScalar(Math.abs(along) * scale).add(s);
+  return +(p.distanceTo(target) / scale).toFixed(3);
 }
 
 /**
@@ -254,6 +344,17 @@ export function skiGripDistance(controller, side, along) {
  * before adding the procedural signature poses. Otherwise those extra joint
  * rotations leak into the next frame's baseline and compound endlessly.
  */
+const lockTargets = new Map();
+function lockTarget(style, name, bone, values) {
+  const key = style + ":" + name;
+  let target = lockTargets.get(key);
+  if (!target) {
+    // The rig's own Quaternion class, so the addon needs no Three.js import.
+    target = new bone.quaternion.constructor(values[0], values[1], values[2], values[3]).normalize();
+    lockTargets.set(key, target);
+  }
+  return target;
+}
 export function applySignatureGrabPose(controller, style, strength, airTime = 0, step) {
   if (controller?.board) return applyBoardSignaturePose(controller, style, strength, airTime, step);
   const profile = SIGNATURE_GRAB_POSES[style];
@@ -261,15 +362,33 @@ export function applySignatureGrabPose(controller, style, strength, airTime = 0,
   const weight = smooth(strength);
   if (weight < .0001) return false;
   const settle = Math.sin((Number.isFinite(airTime) ? airTime : 0) * 2.15) * .010 * weight;
+  // Debug only: `__steez8GrabLocks = false` shows the plain angle overlay
+  // (how the locks are re-captured after the angles change).
+  let lock = typeof window !== "undefined" && window.__steez8GrabLocks === false ? null : SIGNATURE_GRAB_LOCKS[style];
+  if (lock && !Object.keys(lock).every(name => controller.bones?.[name]?.quaternion)) lock = null;
   for (const [bone, angle] of Object.entries(profile.skeleton)) {
+    if (lock?.[bone]) continue;
     // Motion is centred on the held silhouette; no abrupt new spin/flip input.
-    const breath = bone === "Spine" || bone === "Torso" ? settle : 0;
+    const breath = !lock && (bone === "Spine" || bone === "Torso") ? settle : 0;
     controller.overlay(bone,
       angle[0] * weight + breath, angle[1] * weight, angle[2] * weight);
   }
-  for (const [side, angles] of Object.entries(profile.skis)) {
-    controller.skiRotation(side,
-      angles[0] * weight, angles[1] * weight, angles[2] * weight);
+  if (lock) {
+    // Hold the solved pose: every frame, blend from this frame's animation
+    // toward the fixed target (never from last frame's result), so the grab
+    // fades in and out with `strength` and nothing accumulates.
+    for (const [name, values] of Object.entries(lock)) {
+      const bone = controller.bones[name];
+      controller.overlay(name, 0, 0, 0);
+      bone.quaternion.slerp(lockTarget(style, name, bone, values), weight);
+    }
+    // A slow breath through the chest keeps the held grab alive (~5 mm at the hand).
+    controller.overlay("Spine", settle, 0, 0);
+  } else {
+    for (const [side, angles] of Object.entries(profile.skis)) {
+      controller.skiRotation(side,
+        angles[0] * weight, angles[1] * weight, angles[2] * weight);
+    }
   }
   if (typeof window !== "undefined" &&
       (window.__steez8GrabDebugEnabled || new URLSearchParams(window.location.search).has("grabDebug"))) {
@@ -279,7 +398,12 @@ export function applySignatureGrabPose(controller, style, strength, airTime = 0,
       joints: Object.fromEntries(names.map(name =>
         [name, controller.bones?.[name]?.quaternion?.toArray().map(v => +v.toFixed(4)) ?? null])),
       grips: Object.fromEntries(Object.entries(profile.grips).map(([side, grip]) => [side, skiGripDistance(controller, side, grip.along)])),
+      // The held joint rotations as applied here (later steps of the frame and
+      // the next frame's restore change the bones, so read them here).
+      locals: Object.fromEntries(Object.keys(SIGNATURE_GRAB_LOCKS[4]).map(name =>
+        [name, controller.bones?.[name]?.quaternion?.toArray().map(v => +v.toFixed(5)) ?? null])),
     };
+    window.__steez8SkiAnimator = controller;
   }
   return true;
 }

@@ -1,4 +1,4 @@
-import { el, button, css, api, message, dialog, heading } from "./mountain-ui.js?release=7fcf7b400900";
+import { el, button, css, api, message, dialog, heading } from "./mountain-ui.js?release=c447658da815";
 export function openLoadouts() { dialog("Saved looks", mountLoadouts); }
 export function mountLoadouts(root) {
   css(); root.classList.add("mt-root"); let disposed = false;

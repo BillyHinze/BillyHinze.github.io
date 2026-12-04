@@ -1,13 +1,13 @@
-import { css as mountainCSS } from "./mountain-ui.js?release=7fcf7b400900";
-import { startGrabStudio } from "./grab-studio.js?release=7fcf7b400900";
-import { t as clientFactory } from "./_next/static/chunks/supabase-BEhtaJUq.js?release=7fcf7b400900";
+import { css as mountainCSS } from "./mountain-ui.js?release=c447658da815";
+import { startGrabStudio } from "./grab-studio.js?release=c447658da815";
+import { t as clientFactory } from "./_next/static/chunks/supabase-BEhtaJUq.js?release=c447658da815";
 async function startOwnerUI() {
   mountainCSS();
   startGrabStudio();
-  import('./basecamp-status.js?release=7fcf7b400900').then(m => m.startBasecampStatus());
-  import("./lobby-panel.js?release=7fcf7b400900").then((m) => m.startLobbyPanel()).catch(console.error);
-  import("./sessions.js?release=7fcf7b400900").then(m => m.startSessionHUD());
-  const panels = { "/sessions": ["./sessions.js?release=7fcf7b400900", "openSessions"], "/loadouts": ["./loadouts.js?release=7fcf7b400900", "openLoadouts"], "/journal": ["./journal.js?release=7fcf7b400900", "openJournal"] };
+  import('./basecamp-status.js?release=c447658da815').then(m => m.startBasecampStatus());
+  import("./lobby-panel.js?release=c447658da815").then((m) => m.startLobbyPanel()).catch(console.error);
+  import("./sessions.js?release=c447658da815").then(m => m.startSessionHUD());
+  const panels = { "/sessions": ["./sessions.js?release=c447658da815", "openSessions"], "/loadouts": ["./loadouts.js?release=c447658da815", "openLoadouts"], "/journal": ["./journal.js?release=c447658da815", "openJournal"] };
   document.addEventListener("click", event => { const link=event.target.closest?.("a[href]"); if(!link || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return; const url=new URL(link.href);const panel=url.origin===location.origin && panels[url.pathname]; if(panel){event.preventDefault();import(panel[0]).then(m=>m[panel[1]]()).catch(()=>location.assign(link.href));} });
   const style = document.createElement("style");
   style.textContent =
@@ -30,7 +30,7 @@ async function startOwnerUI() {
         'display:block;text-align:center;padding:13px 16px;margin-top:12px;border-radius:10px;background:#235d4d;color:white;font:700 14px "DM Sans",sans-serif;text-decoration:none';
       link.addEventListener("click", (event) => {
         event.preventDefault();
-        import("/challenges.js?release=7fcf7b400900")
+        import("/challenges.js?release=c447658da815")
           .then((module) => module.openGoals())
           .catch(() => location.assign("/challenges"));
       });
@@ -56,7 +56,7 @@ async function startOwnerUI() {
       link.addEventListener("click", (event) => {
         if (event.metaKey || event.ctrlKey || event.shiftKey) return;
         event.preventDefault();
-        import("./owner-panel.js?release=7fcf7b400900")
+        import("./owner-panel.js?release=c447658da815")
           .then((m) => m.openOwnerPanel(() => token))
           .catch(() => location.assign("/owner"));
       });
@@ -67,7 +67,7 @@ async function startOwnerUI() {
       dash.addEventListener("click", (event) => {
         if (event.metaKey || event.ctrlKey || event.shiftKey) return;
         event.preventDefault();
-        import("./owner-dashboard.js?release=7fcf7b400900").then((m) => m.openOwnerDashboard(() => token)).catch(() => {});
+        import("./owner-dashboard.js?release=c447658da815").then((m) => m.openOwnerDashboard(() => token)).catch(() => {});
       });
       bar.append(badge, link, dash);
       document.body.append(bar);
@@ -235,7 +235,7 @@ function startLobbySnow() {
   sync();
 }
 startLobbySnow();
-import("./welcome.js?release=7fcf7b400900").then((m) => m.startWelcome()).catch(() => {});
+import("./welcome.js?release=c447658da815").then((m) => m.startWelcome()).catch(() => {});
 // Whether card checkout is on (shows or hides the POW packs). backend-warmup.js
 // usually sets this first; ask again here in case that request missed.
 if (typeof window.STEEZ8_PAYMENTS !== "string")

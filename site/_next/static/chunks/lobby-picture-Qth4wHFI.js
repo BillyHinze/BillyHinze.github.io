@@ -1,15 +1,15 @@
-import { dt as setRiderPicture, ft as disposeMaterials, ut as markRiderSurfaces } from "./rider-outfit-BI9AmbRj.js?release=7fcf7b400900";
-import { T as WebGLRenderer, Tn as Vector3, Wt as PerspectiveCamera, at as HemisphereLight, on as Scene, q as DirectionalLight } from "./replay-Bo7bmJ9f.js?release=7fcf7b400900";
-import { n as POSES } from "./lobby-pose-Crez8-8N.js?release=7fcf7b400900";
-import { t as InterviewProps } from "./rider-interview-1Ksa_0po.js?release=7fcf7b400900";
-import { n as boardLogoTexture, t as skyTexture } from "./rider-environment-CWsYLVtD.js?release=7fcf7b400900";
+import { dt as setRiderPicture, ft as disposeMaterials, ut as markRiderSurfaces } from "./rider-outfit-BI9AmbRj.js?release=c447658da815";
+import { T as WebGLRenderer, Tn as Vector3, Wt as PerspectiveCamera, at as HemisphereLight, on as Scene, q as DirectionalLight } from "./replay-Bo7bmJ9f.js?release=c447658da815";
+import { n as POSES } from "./lobby-pose-Crez8-8N.js?release=c447658da815";
+import { t as InterviewProps } from "./rider-interview-1Ksa_0po.js?release=c447658da815";
+import { n as boardLogoTexture, t as skyTexture } from "./rider-environment-CWsYLVtD.js?release=c447658da815";
 import {
   MODEL as MODEL,
   PICTURE_GAIN as PICTURE_GAIN,
   disposeModel as disposeModel,
   loadDressed as loadDressed,
   texturesLoaded as texturesLoaded,
-} from "./rider-sticker-6ddbGv7j.js?release=7fcf7b400900";
+} from "./rider-sticker-6ddbGv7j.js?release=c447658da815";
 var PICTURE_WIDTH = 900,
   PICTURE_HEIGHT = 1350,
   STANCE_TIME = 1.2,
