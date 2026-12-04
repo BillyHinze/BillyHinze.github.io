@@ -1,5 +1,5 @@
-import "./live-protocol-j28FoPiw.js?release=c4631eab9d6d";
-import { a as PARK_SEASON, s as PARK_SEASON_ENDS, t as BEST_KEY } from "./season-BrQumfIM.js?release=c4631eab9d6d";
+import "./live-protocol-j28FoPiw.js?release=7af6f120864e";
+import { a as PARK_SEASON, s as PARK_SEASON_ENDS, t as BEST_KEY } from "./season-BrQumfIM.js?release=7af6f120864e";
 var CAMERA_RIG_LIMITS = {
     height: {
       min: 0.8,
@@ -475,9 +475,27 @@ var APEX_SEASON = `apex-2026-10-18`,
       topSpeedKmh: 160,
       start: 14,
     },
+    northpole: {
+      id: `northpole`,
+      name: `NORTH POLE`,
+      subtitle: `Christmas Mega Line`,
+      course: `northpole-v1`,
+      length: `2.7 KM`,
+      features: `5 MEGA KICKERS · STEP-UP · HIP`,
+      description: `Full speed. Huge sends. Lights all the way down.`,
+      multiplayer: !0,
+      leaderboard: !0,
+      room: `northpole`,
+      season: `northpole-2026-12`,
+      shortestRunMs: 45e3,
+      topSpeedKmh: 190,
+      start: 35,
+    },
   },
   parkId = (e) =>
-    e === `ridgeline`
+    e === `northpole`
+      ? `northpole`
+      : e === `ridgeline`
       ? `ridgeline`
       : e === `halfpipe`
         ? `halfpipe`
@@ -491,7 +509,9 @@ var APEX_SEASON = `apex-2026-10-18`,
                 ? `apex`
                 : `nordryggen`,
   parkForCourse = (e) =>
-    e === `ridgeline-v1`
+    e === `northpole-v1`
+      ? `northpole`
+      : e === `ridgeline-v1`
       ? `ridgeline`
       : e === `halfpipe-v9`
         ? `halfpipe`

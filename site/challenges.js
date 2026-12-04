@@ -1,4 +1,4 @@
-import { t as clientFactory } from "./_next/static/chunks/supabase-BEhtaJUq.js?release=c4631eab9d6d";
+import { t as clientFactory } from "./_next/static/chunks/supabase-BEhtaJUq.js?release=7af6f120864e";
 const client = clientFactory();
 function element(tag, text, className) {
   const e = document.createElement(tag);

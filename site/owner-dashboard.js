@@ -1,7 +1,7 @@
 // Owner-only dashboard: live player counts, accounts, visits, runs and server
 // health. Opened from the owner bar or the admin panel; the data comes from
 // /api/owner/stats, which the server only answers for the owner account.
-const PARKS = { nordryggen: "The Yard", park: "The Yard", apex: "Apex", shirakumo: "Shirakumo", bigair: "Big Air", forestline: "Forest Line", ridgeline: "Ridgeline", halfpipe: "Aspen Pipe" };
+const PARKS = { nordryggen: "The Yard", park: "The Yard", apex: "Apex", shirakumo: "Shirakumo", bigair: "Big Air", forestline: "Forest Line", ridgeline: "Ridgeline", northpole: "North Pole", halfpipe: "Aspen Pipe" };
 const parkName = (k) => PARKS[k] || PARKS[String(k).split("-")[0]] || String(k).replace(/-/g, " ");
 const fmt = (n) => Number(n || 0).toLocaleString("en-US");
 const CSS = `

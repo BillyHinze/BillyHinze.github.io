@@ -75,7 +75,7 @@ function countLine(key, m) {
 
 export function startLobbyPanel() {
   if (document.querySelector(".lp-root")) return;
-  const link = h("link"); link.rel = "stylesheet"; link.href = "/lobby-panel.css?release=c4631eab9d6d"; document.head.append(link);
+  const link = h("link"); link.rel = "stylesheet"; link.href = "/lobby-panel.css?release=7af6f120864e"; document.head.append(link);
 
   const root = h("div", "lp-root"); root.hidden = true;
   const top = h("div", "lp-top"), bottom = h("div", "lp-bottom");
@@ -84,8 +84,8 @@ export function startLobbyPanel() {
   // Two tiles under the Season Pass card.
   const tiles = h("div", "lp-tiles");
   const latest = h("button", "lp-card lp-tile is-latest"); latest.type = "button";
-  latest.append(Object.assign(h("img"), { src: "/updates/high-rails.webp", alt: "", draggable: false, decoding: "async" }), text("span", "lp-sticker", "Latest"), text("span", "lp-title lp-display", "Rails on every block"));
-  latest.onclick = () => location.assign("/?park=ridgeline&mode=solo");
+  latest.append(Object.assign(h("img"), { src: "/updates/north-pole.webp", alt: "", draggable: false, decoding: "async" }), text("span", "lp-sticker", "New park"), text("span", "lp-title lp-display", "North Pole is open"));
+  latest.onclick = () => location.assign("/?park=northpole&mode=solo");
   const event = h("button", "lp-card lp-tile is-event"); event.type = "button";
   event.append(h("span", "lp-rays"), h("span", "lp-dots"), text("small", "", "ENDS 31 DEC"), text("span", "lp-title lp-display", "Climb the Season Pass"));
   event.onclick = () => [...document.querySelectorAll(".bc-tabs button")].find((b) => b.textContent.trim().toLowerCase() === "pass")?.click();

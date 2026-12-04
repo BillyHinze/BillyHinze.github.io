@@ -35,3 +35,8 @@ body:has(.mt-squad-hud) .mt-session-hud:not(.mt-squad-hud){display:none}.pn-medi
   .mt-connection-retry{padding:7px 12px}
 }
 
+
+/* NORTH POLE (Christmas 2026) pin on the park map. */
+.mountain-pin.pin-northpole{--park:#ff4d5a;left:24%;top:27%}.pin-northpole .pin-number{background:#e8262f;color:#fff}.pin-northpole b{white-space:nowrap}
+@media(orientation:portrait){.mountain-pin.pin-northpole{left:30%;top:46%}}
+@media(max-height:520px) and (orientation:landscape){.mountain-pin.pin-northpole{left:22%;top:30%}}

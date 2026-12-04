@@ -1,5 +1,5 @@
-import { t as preloadModules } from "./index-CXkhr5iE.js?release=c4631eab9d6d";
-import { a as parseRoom, i as roomName, o as splitPoseBatch, r as isActivity, s as isPosePacket } from "./live-protocol-j28FoPiw.js?release=c4631eab9d6d";
+import { t as preloadModules } from "./index-CXkhr5iE.js?release=7af6f120864e";
+import { a as parseRoom, i as roomName, o as splitPoseBatch, r as isActivity, s as isPosePacket } from "./live-protocol-j28FoPiw.js?release=7af6f120864e";
 import {
   C as dropNumber,
   D as cleanScore,
@@ -37,7 +37,7 @@ import {
   w as duelTimes,
   x as duelWinner,
   y as scoreLabel,
-} from "./parks-1qsmaijL.js?release=c4631eab9d6d";
+} from "./parks-1qsmaijL.js?release=7af6f120864e";
 import {
   $ as teamWinner,
   Bn as currentCupMap,
@@ -119,8 +119,8 @@ import {
   yn as CUP_LIVE_MS,
   yt as parseDuelRecord,
   zn as cupDropOrder,
-} from "./input-log-BvMdAwyG.js?release=c4631eab9d6d";
-import { i as quickChat, l as foldName, t as QUICK_CHATS } from "./chat-DlnF30mF.js?release=c4631eab9d6d";
+} from "./input-log-BvMdAwyG.js?release=7af6f120864e";
+import { i as quickChat, l as foldName, t as QUICK_CHATS } from "./chat-DlnF30mF.js?release=7af6f120864e";
 import {
   $ as BIG_AIR_LIP_SHARE,
   $n as watchLink,
@@ -267,7 +267,7 @@ import {
   z as activeRailBend,
   zn as countsForLeaderboard,
   zt as forestLineCourse,
-} from "./active-course-BUb4R-L7.js?release=c4631eab9d6d";
+} from "./active-course-BUb4R-L7.js?release=7af6f120864e";
 import {
   A as outfitOrDefault,
   B as hasPoles,
@@ -278,7 +278,7 @@ import {
   v as boardColor,
   x as withBoardBoots,
   z as wearsHelmet,
-} from "./rider-appearance-Cs5aq3V7.js?release=c4631eab9d6d";
+} from "./rider-appearance-Cs5aq3V7.js?release=7af6f120864e";
 import {
   $ as removeBalaclava,
   At as GRAPHICS_INTERRUPTED,
@@ -341,7 +341,7 @@ import {
   y as pieceVisible,
   yt as skinnedMeshes,
   z as poleParts,
-} from "./rider-outfit-BI9AmbRj.js?release=c4631eab9d6d";
+} from "./rider-outfit-BI9AmbRj.js?release=7af6f120864e";
 import {
   $ as FloatType,
   $t as RGBADepthPacking,
@@ -446,8 +446,8 @@ import {
   y as packPose,
   yn as TubeGeometry,
   z as Color,
-} from "./replay-Bo7bmJ9f.js?release=c4631eab9d6d";
-import { ReplayStore as ReplayStore, replayId as replayId } from "./replay-store-DlNSG3Tr.js?release=c4631eab9d6d";
+} from "./replay-Bo7bmJ9f.js?release=7af6f120864e";
+import { ReplayStore as ReplayStore, replayId as replayId } from "./replay-store-DlNSG3Tr.js?release=7af6f120864e";
 import {
   a as highlightRanges,
   c as bitsPerSecond,
@@ -460,7 +460,7 @@ import {
   p as clipSize,
   s as videoBitrate,
   u as clipFileName,
-} from "./clip-export-Cda1zaM8.js?release=c4631eab9d6d";
+} from "./clip-export-Cda1zaM8.js?release=7af6f120864e";
 import {
   _ as interviewMeshes,
   a as liftStations_rider_interview,
@@ -479,7 +479,7 @@ import {
   s as startArch,
   t as InterviewProps,
   u as safetyNet,
-} from "./rider-interview-1Ksa_0po.js?release=c4631eab9d6d";
+} from "./rider-interview-1Ksa_0po.js?release=7af6f120864e";
 import {
   a as BoardSoles,
   c as buildBoard,
@@ -491,11 +491,11 @@ import {
   o as BoardGear,
   t as skyTexture,
   u as paintBoard,
-} from "./rider-environment-CWsYLVtD.js?release=c4631eab9d6d";
-import { i as scaleLook, n as CarveCommitment, r as carveLookAmount, t as RiderAnimator } from "./rider-animation-1mQglCn7.js?release=c4631eab9d6d";
-import { t as ParkCollisions } from "./park-collisions-BVQXeNDo.js?release=c4631eab9d6d";
-import { t as forestLineCollisions } from "./forest-line-solids-D71Lgqaf.js?release=c4631eab9d6d";
-import { t as halfpipeCollisions } from "./halfpipe-solids-BQjbOIHB.js?release=c4631eab9d6d";
+} from "./rider-environment-CWsYLVtD.js?release=7af6f120864e";
+import { i as scaleLook, n as CarveCommitment, r as carveLookAmount, t as RiderAnimator } from "./rider-animation-1mQglCn7.js?release=7af6f120864e";
+import { t as ParkCollisions } from "./park-collisions-BVQXeNDo.js?release=7af6f120864e";
+import { t as forestLineCollisions } from "./forest-line-solids-D71Lgqaf.js?release=7af6f120864e";
+import { t as halfpipeCollisions } from "./halfpipe-solids-BQjbOIHB.js?release=7af6f120864e";
 function snowPoseTilt(slope, t, edge, groundRotation, i, a, isHalfpipe = !1) {
   return isHalfpipe ? leanPose(slope, t, edge, groundRotation, i, 32) : leanPoseB(slope, t, edge, groundRotation, i * (1 - a * 0.8));
 }
@@ -6937,6 +6937,226 @@ function dayCycle(e, t = !1) {
     environment: 0.035 + a * 0.365,
   };
 }
+// NORTH POLE Christmas dressing: string lights down both sides of the line,
+// candy-cane gates over the start, every main kicker and the finish, decorated
+// trees, presents and a gingerbread village at the bottom.
+//
+// Visual only. Nothing here is added to collisions, so it cannot change
+// physics or verified scores (the park's colliders are the shared
+// NORTH_POLE_COLLIDERS list). Everything is instanced to keep draw calls low,
+// and placement is seeded, so every rider sees the same mountain.
+var NORTH_POLE_BULB_COLORS = [`#ff3b3b`, `#3bff7a`, `#ffd24a`, `#4aa8ff`, `#fff6e0`, `#ff7ad9`],
+  NORTH_POLE_LIGHT_SIDE = 27,
+  NORTH_POLE_POST_SPACING = 12;
+function northPoleRandom(seed) {
+  let state = seed >>> 0 || 1;
+  return () => ((state = (Math.imul(state, 1664525) + 1013904223) >>> 0), state / 4294967296);
+}
+function northPoleStripes(a = `#e8262f`, b = `#ffffff`, bands = 10) {
+  let canvas = document.createElement(`canvas`);
+  ((canvas.width = 64), (canvas.height = 256));
+  let context = canvas.getContext(`2d`);
+  ((context.fillStyle = b), context.fillRect(0, 0, 64, 256), (context.fillStyle = a));
+  for (let i = -2; i < bands * 2; i++) {
+    let y = i * (256 / bands);
+    (context.beginPath(), context.moveTo(0, y), context.lineTo(64, y + 24), context.lineTo(64, y + 24 + 256 / bands / 2), context.lineTo(0, y + 256 / bands / 2), context.fill());
+  }
+  let texture = new CanvasTexture(canvas);
+  return ((texture.colorSpace = SRGBColorSpace), (texture.wrapS = texture.wrapT = RepeatWrapping), texture);
+}
+function northPoleBanner(text, sub) {
+  let canvas = document.createElement(`canvas`);
+  ((canvas.width = 1024), (canvas.height = 192));
+  let context = canvas.getContext(`2d`);
+  ((context.fillStyle = `#b3141c`), context.fillRect(0, 0, 1024, 192), (context.fillStyle = `#1b6b3a`), context.fillRect(0, 0, 1024, 18), context.fillRect(0, 174, 1024, 18));
+  context.fillStyle = `#ffe7a3`;
+  for (let x = 24; x < 1024; x += 48) (context.beginPath(), context.arc(x, 9, 5, 0, Math.PI * 2), context.arc(x, 183, 5, 0, Math.PI * 2), context.fill());
+  ((context.fillStyle = `#ffffff`), (context.textAlign = `center`), (context.textBaseline = `middle`), (context.font = `900 ${sub ? 74 : 92}px Impact, "Arial Black", sans-serif`), context.fillText(text, 512, sub ? 82 : 98));
+  sub && ((context.font = `700 34px "Arial Black", sans-serif`), (context.fillStyle = `#ffe7a3`), context.fillText(sub, 512, 142));
+  let texture = new CanvasTexture(canvas);
+  return ((texture.colorSpace = SRGBColorSpace), texture);
+}
+function northPoleInstances(geometry, material, transforms, colors) {
+  let mesh = new InstancedMesh(geometry, material, transforms.length),
+    matrix = new Matrix4(),
+    color = new Color();
+  transforms.forEach((m, i) => {
+    (mesh.setMatrixAt(i, m), colors && mesh.setColorAt(i, color.set(colors[i])));
+  });
+  return ((mesh.instanceMatrix.needsUpdate = !0), mesh.instanceColor && (mesh.instanceColor.needsUpdate = !0), (mesh.frustumCulled = !1), mesh);
+}
+var northPoleMatrix = (x, y, z, sx = 1, sy = sx, sz = sx, rotY = 0, rotZ = 0) =>
+  new Matrix4().compose(new Vector3(x, y, z), new Quaternion().setFromEuler(new Euler(0, rotY, rotZ)), new Vector3(sx, sy, sz));
+function northPoleDecor() {
+  let group = new Group(),
+    random = northPoleRandom(1225);
+  ((group.name = `north-pole-christmas`), (group.userData.noCollision = !0));
+  // String lights: posts down both sides with sagging strands of bulbs.
+  let posts = [],
+    bulbs = [],
+    bulbColors = [],
+    start = 70,
+    end = COURSE_LENGTH + 30;
+  for (let side of [-1, 1])
+    for (let z = start; z < end; z += NORTH_POLE_POST_SPACING) {
+      let x = center(z) + side * NORTH_POLE_LIGHT_SIDE,
+        y = terrainHeight(x, z);
+      posts.push(northPoleMatrix(x, y + 1.25, z, 1, 1, 1));
+      let z2 = Math.min(end, z + NORTH_POLE_POST_SPACING),
+        x2 = center(z2) + side * NORTH_POLE_LIGHT_SIDE,
+        y2 = terrainHeight(x2, z2);
+      for (let k = 1; k < 8; k++) {
+        let t = k / 8,
+          sag = Math.sin(t * Math.PI) * 0.55;
+        (bulbs.push(northPoleMatrix(x + (x2 - x) * t, y + (y2 - y) * t + 2.45 - sag, z + (z2 - z) * t, 1)),
+          bulbColors.push(NORTH_POLE_BULB_COLORS[(bulbs.length + (side > 0 ? 3 : 0)) % NORTH_POLE_BULB_COLORS.length]));
+      }
+    }
+  (group.add(northPoleInstances(new CylinderGeometry(0.07, 0.09, 2.5, 6), new MeshStandardMaterial({ color: `#2a2f36`, roughness: 0.6 }), posts)),
+    group.add(northPoleInstances(new SphereGeometry(0.16, 8, 6), new MeshBasicMaterial({ color: `#ffffff`, toneMapped: !1 }), bulbs, bulbColors)));
+  // Candy-cane gates: start, before every main kicker, finish.
+  let stripes = northPoleStripes(),
+    caneMaterial = new MeshStandardMaterial({ map: stripes, roughness: 0.35 }),
+    gates = [[74, `NORTH POLE`, `CHRISTMAS MEGA LINE`]];
+  for (let jump of JUMPS) jump.main && gates.push([jump.z - jump.run - 28, jump.name, `SEND IT`]);
+  gates.push([FINISH_Z, `FINISH`, `MERRY CHRISTMAS`]);
+  for (let [z, title, sub] of gates) {
+    let gate = new Group(),
+      x = center(z),
+      heading = Math.atan(center(z + 0.5) - center(z - 0.5)),
+      y = terrainHeight(x, z);
+    for (let side of [-1, 1]) {
+      let pole = new Mesh(new CylinderGeometry(0.42, 0.42, 11, 16), caneMaterial);
+      (pole.position.set(side * 23, 5.5, 0), gate.add(pole));
+      let hook = new Mesh(new TorusGeometry(1.4, 0.42, 10, 24, Math.PI), caneMaterial);
+      (hook.position.set(side * 23 - side * 1.4, 11, 0), side > 0 && (hook.rotation.y = Math.PI), gate.add(hook));
+    }
+    let bar = new Mesh(new CylinderGeometry(0.32, 0.32, 46, 12), caneMaterial);
+    ((bar.rotation.z = Math.PI / 2), bar.position.set(0, 10.2, 0), gate.add(bar));
+    let banner = new Mesh(new PlaneGeometry(16, 3), new MeshBasicMaterial({ map: northPoleBanner(title, sub), side: 2, toneMapped: !1 }));
+    (banner.position.set(0, 8.3, 0), (banner.rotation.y = Math.PI), gate.add(banner));
+    for (let k = 0; k < 30; k++) {
+      let bulb = new Mesh(new SphereGeometry(0.2, 8, 6), new MeshBasicMaterial({ color: NORTH_POLE_BULB_COLORS[k % NORTH_POLE_BULB_COLORS.length], toneMapped: !1 }));
+      (bulb.position.set(-22 + (44 * k) / 29, 10.75, 0.3), gate.add(bulb));
+    }
+    (gate.position.set(x, y, z), (gate.rotation.y = heading), group.add(gate));
+  }
+  // Decorated trees beside the line: three tiers, ornaments and a gold star.
+  let tiers = [],
+    ornaments = [],
+    ornamentColors = [],
+    stars = [],
+    trunks = [];
+  for (let z = 90; z < COURSE_LENGTH + 60; z += 9)
+    for (let side of [-1, 1]) {
+      if (random() < 0.35) continue;
+      let distance = 36 + random() * 55,
+        x = center(z) + side * distance,
+        y = terrainHeight(x, z),
+        size = 0.7 + random() * 0.8;
+      trunks.push(northPoleMatrix(x, y + 0.6 * size, z, size));
+      for (let tier = 0; tier < 3; tier++) tiers.push(northPoleMatrix(x, y + (1.6 + tier * 1.55) * size, z, (1.25 - tier * 0.28) * size, size, (1.25 - tier * 0.28) * size, random() * 6));
+      stars.push(northPoleMatrix(x, y + 6.35 * size, z, size, size, size, random() * 6));
+      for (let k = 0; k < 7; k++) {
+        let angle = random() * Math.PI * 2,
+          height = 1 + random() * 3.6,
+          radius = (2.3 - height * 0.45) * size;
+        (ornaments.push(northPoleMatrix(x + Math.cos(angle) * radius, y + height * size + 0.5 * size, z + Math.sin(angle) * radius, size)),
+          ornamentColors.push(NORTH_POLE_BULB_COLORS[Math.floor(random() * NORTH_POLE_BULB_COLORS.length)]));
+      }
+    }
+  (group.add(northPoleInstances(new CylinderGeometry(0.22, 0.3, 1.2, 6), new MeshStandardMaterial({ color: `#5b3a22`, roughness: 0.9 }), trunks)),
+    group.add(northPoleInstances(new ConeGeometry(1.9, 2.4, 9), new MeshStandardMaterial({ color: `#1f5a33`, roughness: 0.85 }), tiers)),
+    group.add(northPoleInstances(new SphereGeometry(0.2, 8, 6), new MeshBasicMaterial({ color: `#ffffff`, toneMapped: !1 }), ornaments, ornamentColors)),
+    group.add(northPoleInstances(new SphereGeometry(0.42, 4, 2), new MeshBasicMaterial({ color: `#ffd84a`, toneMapped: !1 }), stars)));
+  // The village: a giant tree at the finish, presents and gingerbread houses.
+  let villageZ = COURSE_LENGTH,
+    giant = new Group(),
+    gx = center(villageZ) + 34,
+    gy = terrainHeight(gx, villageZ + 6);
+  for (let tier = 0; tier < 5; tier++) {
+    let cone = new Mesh(new ConeGeometry(7 - tier * 1.25, 6, 12), new MeshStandardMaterial({ color: `#1d5631`, roughness: 0.85 }));
+    (cone.position.set(0, 4 + tier * 3.4, 0), giant.add(cone));
+  }
+  let topper = new Mesh(new SphereGeometry(1.3, 4, 2), new MeshBasicMaterial({ color: `#ffd84a`, toneMapped: !1 }));
+  (topper.position.set(0, 22, 0), giant.add(topper));
+  let giantBulbs = [],
+    giantColors = [];
+  for (let k = 0; k < 160; k++) {
+    let t = k / 160,
+      h = 2 + t * 18,
+      radius = 6.6 * (1 - t) + 0.6,
+      angle = t * Math.PI * 14;
+    (giantBulbs.push(northPoleMatrix(Math.cos(angle) * radius, h, Math.sin(angle) * radius, 1.3)), giantColors.push(NORTH_POLE_BULB_COLORS[k % NORTH_POLE_BULB_COLORS.length]));
+  }
+  (giant.add(northPoleInstances(new SphereGeometry(0.2, 8, 6), new MeshBasicMaterial({ color: `#ffffff`, toneMapped: !1 }), giantBulbs, giantColors)),
+    giant.position.set(gx, gy, villageZ + 6),
+    group.add(giant));
+  let presents = [],
+    presentColors = [],
+    ribbons = [],
+    wraps = [`#d62839`, `#2b9348`, `#3a86ff`, `#ffbe0b`, `#8338ec`, `#f5f5f5`];
+  for (let k = 0; k < 46; k++) {
+    let side = k % 2 ? 1 : -1,
+      z = FINISH_Z + 6 + random() * 40,
+      x = center(z) + side * (30 + random() * 16),
+      s = 0.6 + random() * 0.9,
+      y = terrainHeight(x, z),
+      turn = random() * 3;
+    (presents.push(northPoleMatrix(x, y + s / 2, z, s, s * (0.7 + random() * 0.5), s, turn)),
+      presentColors.push(wraps[k % wraps.length]),
+      ribbons.push(northPoleMatrix(x, y + s / 2, z, s * 1.02, s * 1.25, s * 0.16, turn)),
+      ribbons.push(northPoleMatrix(x, y + s / 2, z, s * 0.16, s * 1.25, s * 1.02, turn)));
+  }
+  (group.add(northPoleInstances(new BoxGeometry(1, 1, 1), new MeshStandardMaterial({ color: `#ffffff`, roughness: 0.5 }), presents, presentColors)),
+    group.add(northPoleInstances(new BoxGeometry(1, 1, 1), new MeshStandardMaterial({ color: `#ffd84a`, roughness: 0.3, metalness: 0.4 }), ribbons)));
+  let walls = new MeshStandardMaterial({ color: `#a8693a`, roughness: 0.9 }),
+    roofs = new MeshStandardMaterial({ color: `#f4f7fb`, roughness: 0.7 }),
+    windowLight = new MeshBasicMaterial({ color: `#ffcf6e`, toneMapped: !1 }),
+    trim = new MeshBasicMaterial({ color: `#ff4d5a`, toneMapped: !1 });
+  for (let k = 0; k < 8; k++) {
+    let side = k % 2 ? 1 : -1,
+      z = COURSE_LENGTH - 30 + Math.floor(k / 2) * 22,
+      x = center(z) + side * (58 + (k % 3) * 9),
+      y = terrainHeight(x, z),
+      house = new Group(),
+      w = 6 + random() * 3,
+      d = 5 + random() * 2,
+      h = 3.4 + random() * 1.4,
+      body = new Mesh(new BoxGeometry(w, h, d), walls);
+    (body.position.y = h / 2, house.add(body));
+    let roof = new Mesh(new ConeGeometry(Math.hypot(w, d) / 1.6, 3, 4), roofs);
+    ((roof.rotation.y = Math.PI / 4), (roof.position.y = h + 1.4), house.add(roof));
+    for (let wx of [-w / 4, w / 4]) {
+      let pane = new Mesh(new PlaneGeometry(1.1, 1.1), windowLight);
+      (pane.position.set(wx, h * 0.55, side * (d / 2 + 0.02)), side < 0 && (pane.rotation.y = Math.PI), house.add(pane));
+    }
+    let eave = new Mesh(new BoxGeometry(w + 0.4, 0.18, 0.18), trim);
+    (eave.position.set(0, h + 0.05, side * (d / 2 + 0.1)), house.add(eave));
+    (house.position.set(x, y, z), (house.rotation.y = side > 0 ? Math.PI : 0), group.add(house));
+  }
+  return group;
+}
+// Christmas night: deep blue sky with stars, cool moonlight and warm resort
+// lamps, so the string lights glow.
+var NORTH_POLE_LOOK = {
+  sun: [-0.42, 0.26, -0.6],
+  color: `#a9c1ff`,
+  intensity: 1.55,
+  sky: { day: 0.04, twilight: 0.3 },
+  stars: 0.9,
+  lamps: 1,
+  glowTowardSun: !0,
+  skyLight: `#36528f`,
+  bounce: `#a7bbdc`,
+  ambient: 0.7,
+  environment: 0.2,
+  fog: `#1e2b4a`,
+  matte: 0.15,
+  clouds: 0.25,
+  // Snow-fog weather is held to 40% here so the night sky and lights stay clear.
+  weather: 0.4,
+};
 function flakeTexture(e, t, flakes, { texel = 0.0075, seed = 7 } = {}) {
   let a = new Float32Array(e * t),
     o = new Float32Array(e * t).fill(1),
@@ -8528,7 +8748,7 @@ var TerrainChunks = class {
       (this.reset(), (this.chunks = []));
     }
   },
-  CORDUROY_WORKER_PATH = `/_next/static/groomed-corduroy-worker-BMqafaAk.js?release=c4631eab9d6d`;
+  CORDUROY_WORKER_PATH = `/_next/static/groomed-corduroy-worker-BMqafaAk.js?release=7af6f120864e`;
 function geometryToMessage(geometry) {
   return {
     attributes: Object.entries(geometry.attributes).map(([e, t]) => ({ name: e, size: t.itemSize, values: t.array })),
@@ -10901,11 +11121,12 @@ var _worldDataB = { ...dayCycle(0, !0), day: 0.6, twilight: 1, stars: 0 },
             `vFogDepth = - mvPosition.z;`,
             `vFogDepth = length( mvPosition.xyz );`,
           )),
-        (scene.background = new Color(`#b8ccdf`)),
+        (scene.background = new Color(PARK.id === `northpole` ? `#1a2640` : `#b8ccdf`)),
         (scene.fog = MAP_VISUALS.powder ? new Fog(`#bbcee0`, ..._worldList) : new FogExp2(`#bbcee0`, 75e-6)),
         scene.add(this.sky, this.hemisphere, this.moon, this.moon.target),
         this.horizon && scene.add(this.horizon),
         (this.resort = new ResortLights(scene)),
+        PARK.id === `northpole` && scene.add((this.christmas = northPoleDecor())),
         (this.snowfall = new Snowfall(!MAP_VISUALS.openAlpine)),
         scene.add(this.snowfall.group),
         (this.shadows = new DirectionalLight(`#fff0dc`, 3.45)),
@@ -12554,13 +12775,13 @@ roughnessFactor=mix(roughnessFactor,1.,snowMatte);`,
         MAP_VISUALS.surfaceLift && r >= 0 && aimHandle(this.liftCabin, liftCablePoint(n, r, !0), !0, i));
       let openAlpine = MAP_VISUALS.openAlpine,
         s = dayCycle(e, MAP_VISUALS.openAlpine),
-        c = openAlpine ? LIGHT_LOOKS[this.lightLook] : null;
+        c = openAlpine ? (PARK.id === `northpole` ? NORTH_POLE_LOOK : LIGHT_LOOKS[this.lightLook]) : null;
       ((this.snowMatte.value = c?.matte ?? 0),
         (this.sky.material.uniforms.cloudCover.value = c?.clouds ?? 1),
         this.sunDirection.set(...s.sun).normalize(),
         MAP_VISUALS.powder && (this.sunDirection.z *= -1),
         c && this.sunDirection.set(...c.sun).normalize());
-      let l = c ? { ...s, ...c.sky, stars: 0 } : openAlpine ? _worldDataB : s;
+      let l = c ? { ...s, ...c.sky, stars: c.stars ?? 0 } : openAlpine ? _worldDataB : s;
       (openAlpine && !c?.glowTowardSun
         ? this.glowDirection.set(-this.sunDirection.x, 0, -this.sunDirection.z)
         : this.glowDirection.copy(this.sunDirection),
@@ -12588,6 +12809,7 @@ roughnessFactor=mix(roughnessFactor,1.,snowMatte);`,
             ? bigAirWeatherAt(e)
             : weatherAt(e, MAP_ID)),
         fog = this.scene.fog;
+      c?.weather !== void 0 && (d = this.snow = { ...d, fog: d.fog * c.weather });
       if (d.fog > 0) {
         (color.lerp(this.snowAir.copy(_worldColorE).lerp(_worldColorF, s.lamps).lerp(_worldColorD, s.day), 0.6 * d.fog),
           (this.shadows.intensity *= 1 - FOG_SHADOW_DIM * d.fog),
@@ -12615,7 +12837,7 @@ roughnessFactor=mix(roughnessFactor,1.,snowMatte);`,
         (this.moon.intensity = s.moonIntensity * (1 - 0.85 * d.fog)),
         this.moon.position.set(vector.x - this.sunDirection.x * 200, vector.y + 230, vector.z + 180),
         this.moon.target.position.copy(vector),
-        this.resort.update(e, s.lamps, r >= 0 ? this.liftCabin.position : vector),
+        this.resort.update(e, c?.lamps ?? s.lamps, r >= 0 ? this.liftCabin.position : vector),
         this.fallSnow(a?.time ?? e, s.day, s.lamps, a?.rate ?? 1),
         this.lightFocus.copy(r >= 0 ? this.liftCabin.position : vector),
         this.sunRight.set(this.sunDirection.z, 0, -this.sunDirection.x).normalize(),
@@ -14866,6 +15088,258 @@ finish-fence-0 -20.2108 585.221 1597 0.12 1.2 50 0 0 0 1
 finish-fence-1 35.7892 583.6571 1597 0.12 1.2 50 0 0 0 1
 `,
   apexRailColliders = null;
+// NORTH POLE collision solids: lift stations, gondola towers and finish line
+// generated from its world (?park=northpole&debugGame, world.collisions) and
+// shared byte-for-byte with server/recovered/course-colliders.json so the
+// score verifier collides with exactly what riders hit.
+var NORTH_POLE_COLLIDERS = `
+terminal-0-house -19 970.33 0 7.7 4.15 16.7 0 0 0 1
+terminal-0-plinth -19 968.24 0 7.9 0.6 17 0 0 0 1
+terminal-0-canopy -12 974.31 0 20 1.18 22 0 0 0 1
+terminal-0-column--5.9--7.7 -14.9 971.04 -7.7 0.36 5.8 0.4 0 0 0 1
+terminal-0-footing--5.9--7.7 -14.9 968.17 -7.7 1.25 0.45 1.25 0 0 0 1
+terminal-0-column--5.9-7.7 -14.9 971.04 7.7 0.36 5.8 0.4 0 0 0 1
+terminal-0-footing--5.9-7.7 -14.9 968.17 7.7 1.25 0.45 1.25 0 0 0 1
+terminal-0-column-5.8--7.7 -3.2 971.04 -7.7 0.36 5.8 0.4 0 0 0 1
+terminal-0-footing-5.8--7.7 -3.2 968.17 -7.7 1.25 0.45 1.25 0 0 0 1
+terminal-0-column-5.8-7.7 -3.2 971.04 7.7 0.36 5.8 0.4 0 0 0 1
+terminal-0-footing-5.8-7.7 -3.2 968.17 7.7 1.25 0.45 1.25 0 0 0 1
+terminal-2700-house -36.3208 83.305 2700 7.7 4.15 16.7 0 0 0 1
+terminal-2700-plinth -36.3208 81.215 2700 7.9 0.6 17 0 0 0 1
+terminal-2700-canopy -29.3208 87.285 2700 20 1.18 22 0 0 0 1
+terminal-2700-column--5.9--7.7 -32.2208 84.015 2692.3 0.36 5.8 0.4 0 0 0 1
+terminal-2700-footing--5.9--7.7 -32.2208 81.145 2692.3 1.25 0.45 1.25 0 0 0 1
+terminal-2700-column--5.9-7.7 -32.2208 84.015 2707.7 0.36 5.8 0.4 0 0 0 1
+terminal-2700-footing--5.9-7.7 -32.2208 81.145 2707.7 1.25 0.45 1.25 0 0 0 1
+terminal-2700-column-5.8--7.7 -20.5208 84.015 2692.3 0.36 5.8 0.4 0 0 0 1
+terminal-2700-footing-5.8--7.7 -20.5208 81.145 2692.3 1.25 0.45 1.25 0 0 0 1
+terminal-2700-column-5.8-7.7 -20.5208 84.015 2707.7 0.36 5.8 0.4 0 0 0 1
+terminal-2700-footing-5.8-7.7 -20.5208 81.145 2707.7 1.25 0.45 1.25 0 0 0 1
+finish-marker--1 -38.3174 84.0295 2668 1.6 4.4 1.2 0 0 0 1
+finish-marker-1 5.6826 84.3041 2668 1.6 4.4 1.2 0 0 0 1
+box -70.5559 936.8382 190 0.9 24.4132 1.2 0 0 0 1
+box -70.5559 949.0448 190 9 0.55 1.7 0 0 0 1
+box -73.5559 949.1948 189.4 0.913 0.25 0.96 0 0 0.7071 0.7071
+box -73.5559 949.1948 190.6 0.913 0.25 0.96 0 0 0.7071 0.7071
+box -67.5559 949.1948 189.4 0.913 0.25 0.96 0 0 0.7071 0.7071
+box -67.5559 949.1948 190.6 0.913 0.25 0.96 0 0 0.7071 0.7071
+box -73.7569 850.9276 380 0.9 25.3259 1.2 0 0 0 1
+box -73.7569 863.5906 380 9 0.55 1.7 0 0 0 1
+box -76.7569 863.7406 379.4 0.913 0.25 0.96 0 0 0.7071 0.7071
+box -76.7569 863.7406 380.6 0.913 0.25 0.96 0 0 0.7071 0.7071
+box -70.7569 863.7406 379.4 0.913 0.25 0.96 0 0 0.7071 0.7071
+box -70.7569 863.7406 380.6 0.913 0.25 0.96 0 0 0.7071 0.7071
+box -77.2312 794.5514 570 0.9 25.7489 1.2 0 0 0 1
+box -77.2312 807.4259 570 9 0.55 1.7 0 0 0 1
+box -80.2312 807.5759 569.4 0.913 0.25 0.96 0 0 0.7071 0.7071
+box -80.2312 807.5759 570.6 0.913 0.25 0.96 0 0 0.7071 0.7071
+box -74.2312 807.5759 569.4 0.913 0.25 0.96 0 0 0.7071 0.7071
+box -74.2312 807.5759 570.6 0.913 0.25 0.96 0 0 0.7071 0.7071
+box -83.9466 739.0983 760 0.9 25.2466 1.2 0 0 0 1
+box -83.9466 751.7216 760 9 0.55 1.7 0 0 0 1
+box -86.9466 751.8716 759.4 0.913 0.25 0.96 0 0 0.7071 0.7071
+box -86.9466 751.8716 760.6 0.913 0.25 0.96 0 0 0.7071 0.7071
+box -80.9466 751.8716 759.4 0.913 0.25 0.96 0 0 0.7071 0.7071
+box -80.9466 751.8716 760.6 0.913 0.25 0.96 0 0 0.7071 0.7071
+box -104.1185 661.1127 950 0.9 24.3362 1.2 0 0 0 1
+box -104.1185 673.2808 950 9 0.55 1.7 0 0 0 1
+box -107.1185 673.4308 949.4 0.913 0.25 0.96 0 0 0.7071 0.7071
+box -107.1185 673.4308 950.6 0.913 0.25 0.96 0 0 0.7071 0.7071
+box -101.1185 673.4308 949.4 0.913 0.25 0.96 0 0 0.7071 0.7071
+box -101.1185 673.4308 950.6 0.913 0.25 0.96 0 0 0.7071 0.7071
+box -108.7568 602.7766 1140 0.9 23.9546 1.2 0 0 0 1
+box -108.7568 614.7538 1140 9 0.55 1.7 0 0 0 1
+box -111.7568 614.9038 1139.4 0.913 0.25 0.96 0 0 0.7071 0.7071
+box -111.7568 614.9038 1140.6 0.913 0.25 0.96 0 0 0.7071 0.7071
+box -105.7568 614.9038 1139.4 0.913 0.25 0.96 0 0 0.7071 0.7071
+box -105.7568 614.9038 1140.6 0.913 0.25 0.96 0 0 0.7071 0.7071
+box -94.631 522.5583 1330 0.9 24.4946 1.2 0 0 0 1
+box -94.631 534.8056 1330 9 0.55 1.7 0 0 0 1
+box -97.631 534.9556 1329.4 0.913 0.25 0.96 0 0 0.7071 0.7071
+box -97.631 534.9556 1330.6 0.913 0.25 0.96 0 0 0.7071 0.7071
+box -91.631 534.9556 1329.4 0.913 0.25 0.96 0 0 0.7071 0.7071
+box -91.631 534.9556 1330.6 0.913 0.25 0.96 0 0 0.7071 0.7071
+box -87.4353 463.7835 1520 0.9 25.4004 1.2 0 0 0 1
+box -87.4353 476.4837 1520 9 0.55 1.7 0 0 0 1
+box -90.4353 476.6337 1519.4 0.913 0.25 0.96 0 0 0.7071 0.7071
+box -90.4353 476.6337 1520.6 0.913 0.25 0.96 0 0 0.7071 0.7071
+box -84.4353 476.6337 1519.4 0.913 0.25 0.96 0 0 0.7071 0.7071
+box -84.4353 476.6337 1520.6 0.913 0.25 0.96 0 0 0.7071 0.7071
+box -77.813 405.9836 1710 0.9 25.7397 1.2 0 0 0 1
+box -77.813 418.8535 1710 9 0.55 1.7 0 0 0 1
+box -80.813 419.0035 1709.4 0.913 0.25 0.96 0 0 0.7071 0.7071
+box -80.813 419.0035 1710.6 0.913 0.25 0.96 0 0 0.7071 0.7071
+box -74.813 419.0035 1709.4 0.913 0.25 0.96 0 0 0.7071 0.7071
+box -74.813 419.0035 1710.6 0.913 0.25 0.96 0 0 0.7071 0.7071
+box -65.6857 317.7205 1900 0.9 25.1633 1.2 0 0 0 1
+box -65.6857 330.3021 1900 9 0.55 1.7 0 0 0 1
+box -68.6857 330.4521 1899.4 0.913 0.25 0.96 0 0 0.7071 0.7071
+box -68.6857 330.4521 1900.6 0.913 0.25 0.96 0 0 0.7071 0.7071
+box -62.6857 330.4521 1899.4 0.913 0.25 0.96 0 0 0.7071 0.7071
+box -62.6857 330.4521 1900.6 0.913 0.25 0.96 0 0 0.7071 0.7071
+box -76.9222 262.1292 2090 0.9 24.2644 1.2 0 0 0 1
+box -76.9222 274.2614 2090 9 0.55 1.7 0 0 0 1
+box -79.9222 274.4114 2089.4 0.913 0.25 0.96 0 0 0.7071 0.7071
+box -79.9222 274.4114 2090.6 0.913 0.25 0.96 0 0 0.7071 0.7071
+box -73.9222 274.4114 2089.4 0.913 0.25 0.96 0 0 0.7071 0.7071
+box -73.9222 274.4114 2090.6 0.913 0.25 0.96 0 0 0.7071 0.7071
+box -95.3586 185.2149 2280 0.9 23.9682 1.2 0 0 0 1
+box -95.3586 197.199 2280 9 0.55 1.7 0 0 0 1
+box -98.3586 197.349 2279.4 0.913 0.25 0.96 0 0 0.7071 0.7071
+box -98.3586 197.349 2280.6 0.913 0.25 0.96 0 0 0.7071 0.7071
+box -92.3586 197.349 2279.4 0.913 0.25 0.96 0 0 0.7071 0.7071
+box -92.3586 197.349 2280.6 0.913 0.25 0.96 0 0 0.7071 0.7071
+box -99.0387 130.3665 2470 0.9 24.5796 1.2 0 0 0 1
+box -99.0387 142.6563 2470 9 0.55 1.7 0 0 0 1
+box -102.0387 142.8063 2469.4 0.913 0.25 0.96 0 0 0.7071 0.7071
+box -102.0387 142.8063 2470.6 0.913 0.25 0.96 0 0 0.7071 0.7071
+box -96.0387 142.8063 2469.4 0.913 0.25 0.96 0 0 0.7071 0.7071
+box -96.0387 142.8063 2470.6 0.913 0.25 0.96 0 0 0.7071 0.7071
+box -38.8899 86.1428 2660 0.9 8.1369 1.2 0 0 0 1
+box -38.8899 90.2112 2660 9 0.55 1.7 0 0 0 1
+box -41.8899 90.3612 2659.4 0.913 0.25 0.96 0 0 0.7071 0.7071
+box -41.8899 90.3612 2660.6 0.913 0.25 0.96 0 0 0.7071 0.7071
+box -35.8899 90.3612 2659.4 0.913 0.25 0.96 0 0 0.7071 0.7071
+box -35.8899 90.3612 2660.6 0.913 0.25 0.96 0 0 0.7071 0.7071
+box -1.3781 807.8047 559.5 0.035 1.4 0.035 0 0 0 1
+box -1.5181 808.2047 559.5 0.28 0.48 0.02 0 0 0 1
+box 23.0219 807.8047 559.5 0.035 1.4 0.035 0 0 0 1
+box 23.1619 808.2047 559.5 0.28 0.48 0.02 0 0 0 1
+box -32.2557 658.6841 999.5 0.035 1.4 0.035 0 0 0 1
+box -32.3957 659.0841 999.5 0.28 0.48 0.02 0 0 0 1
+box -7.8557 658.6841 999.5 0.035 1.4 0.035 0 0 0 1
+box -7.7157 659.0841 999.5 0.28 0.48 0.02 0 0 0 1
+box -65.2557 646.3366 999.5 0.035 1.4 0.035 0 0 0 1
+box -65.3957 646.7366 999.5 0.28 0.48 0.02 0 0 0 1
+box -50.8557 646.3801 999.5 0.035 1.4 0.035 0 0 0 1
+box -50.7157 646.7801 999.5 0.28 0.48 0.02 0 0 0 1
+box -14.636 504.1607 1439.5 0.035 1.4 0.035 0 0 0 1
+box -14.776 504.5607 1439.5 0.28 0.48 0.02 0 0 0 1
+box 11.764 504.1608 1439.5 0.035 1.4 0.035 0 0 0 1
+box 11.904 504.5608 1439.5 0.28 0.48 0.02 0 0 0 1
+box 30.364 488.8154 1439.5 0.035 1.4 0.035 0 0 0 1
+box 30.224 489.2154 1439.5 0.28 0.48 0.02 0 0 0 1
+box 42.764 488.8387 1439.5 0.035 1.4 0.035 0 0 0 1
+box 42.904 489.2387 1439.5 0.28 0.48 0.02 0 0 0 1
+box 8.1071 330.0153 1899.5 0.035 1.4 0.035 0 0 0 1
+box 7.9671 330.4153 1899.5 0.28 0.48 0.02 0 0 0 1
+box 36.5071 330.0149 1899.5 0.035 1.4 0.035 0 0 0 1
+box 36.6471 330.4149 1899.5 0.28 0.48 0.02 0 0 0 1
+box -22.6428 183.5946 2329.5 0.035 1.4 0.035 0 0 0 1
+box -22.7828 183.9946 2329.5 0.28 0.48 0.02 0 0 0 1
+box 3.7572 183.5947 2329.5 0.035 1.4 0.035 0 0 0 1
+box 3.8972 183.9947 2329.5 0.28 0.48 0.02 0 0 0 1
+box 80.4329 962.0269 35 0.09 1.8 0.09 0 0 0 1
+box 80.4329 962.4269 35 4.57 0.77 0.065 0 -0.7071 0 0.7071
+box 86.5943 954.8241 89 0.09 1.8 0.09 0 0 0 1
+box 91.1605 940.1739 143 0.09 1.8 0.09 0 0 0 1
+box 93.6445 926.2697 197 0.09 1.8 0.09 0 0 0 1
+box 94.0749 899.0267 251 0.09 1.8 0.09 0 0 0 1
+box 94.0749 899.4267 251 4.57 0.77 0.065 0 -0.7071 0 0.7071
+box 92.9451 872.4458 305 0.09 1.8 0.09 0 0 0 1
+box 91.027 847.025 359 0.09 1.8 0.09 0 0 0 1
+box 89.1081 831.3556 413 0.09 1.8 0.09 0 0 0 1
+box 87.7353 816.3482 467 0.09 1.8 0.09 0 0 0 1
+box 87.7353 816.7482 467 4.57 0.77 0.065 0 -0.7071 0 0.7071
+box 87.0462 796.8012 521 0.09 1.8 0.09 0 0 0 1
+box 86.7418 777.6269 575 0.09 1.8 0.09 0 0 0 1
+box 86.2055 762.3793 629 0.09 1.8 0.09 0 0 0 1
+box 84.7331 746.5542 683 0.09 1.8 0.09 0 0 0 1
+box 84.7331 746.9542 683 4.57 0.77 0.065 0 -0.7071 0 0.7071
+box 81.7979 731.3149 737 0.09 1.8 0.09 0 0 0 1
+box 77.2656 713.2996 791 0.09 1.8 0.09 0 0 0 1
+box 71.491 685.6054 845 0.09 1.8 0.09 0 0 0 1
+box 65.2607 662.8369 899 0.09 1.8 0.09 0 0 0 1
+box 65.2607 663.2369 899 4.57 0.77 0.065 0 -0.7071 0 0.7071
+box 59.5997 645.3154 953 0.09 1.8 0.09 0 0 0 1
+box 55.4978 628.4006 1007 0.09 1.8 0.09 0 0 0 1
+box 53.6399 615.3576 1061 0.09 1.8 0.09 0 0 0 1
+box 54.2222 600.635 1115 0.09 1.8 0.09 0 0 0 1
+box 54.2222 601.035 1115 4.57 0.77 0.065 0 -0.7071 0 0.7071
+box 56.9109 583.4026 1169 0.09 1.8 0.09 0 0 0 1
+box 60.9538 567.9927 1223 0.09 1.8 0.09 0 0 0 1
+box 65.4118 545.0927 1277 0.09 1.8 0.09 0 0 0 1
+box 69.4357 515.7465 1331 0.09 1.8 0.09 0 0 0 1
+box 69.4357 516.1465 1331 4.57 0.77 0.065 0 -0.7071 0 0.7071
+box 72.5042 496.6559 1385 0.09 1.8 0.09 0 0 0 1
+box 74.549 476.8661 1439 0.09 1.8 0.09 0 0 0 1
+box 75.9308 457.9931 1493 0.09 1.8 0.09 0 0 0 1
+box 77.2749 443.6117 1547 0.09 1.8 0.09 0 0 0 1
+box 77.2749 444.0117 1547 4.57 0.77 0.065 0 -0.7071 0 0.7071
+box 79.2217 428.0818 1601 0.09 1.8 0.09 0 0 0 1
+box 82.1712 411.9341 1655 0.09 1.8 0.09 0 0 0 1
+box 86.1071 392.6834 1709 0.09 1.8 0.09 0 0 0 1
+box 90.5546 359.1717 1763 0.09 1.8 0.09 0 0 0 1
+box 90.5546 359.5717 1763 4.57 0.77 0.065 0 -0.7071 0 0.7071
+box 94.6907 328.5527 1817 0.09 1.8 0.09 0 0 0 1
+box 97.5725 311.1269 1871 0.09 1.8 0.09 0 0 0 1
+box 98.4142 295.7626 1925 0.09 1.8 0.09 0 0 0 1
+box 96.8273 282.3083 1979 0.09 1.8 0.09 0 0 0 1
+box 96.8273 282.7083 1979 4.57 0.77 0.065 0 -0.7071 0 0.7071
+box 92.9485 266.4265 2033 0.09 1.8 0.09 0 0 0 1
+box 87.4151 248.9506 2087 0.09 1.8 0.09 0 0 0 1
+box 81.1956 234.0738 2141 0.09 1.8 0.09 0 0 0 1
+box 75.3251 209.6312 2195 0.09 1.8 0.09 0 0 0 1
+box 75.3251 210.0312 2195 4.57 0.77 0.065 0 -0.7071 0 0.7071
+box 70.6285 188.2629 2249 0.09 1.8 0.09 0 0 0 1
+box 67.514 172.3396 2303 0.09 1.8 0.09 0 0 0 1
+box 65.8997 152.9405 2357 0.09 1.8 0.09 0 0 0 1
+box 65.2932 135.083 2411 0.09 1.8 0.09 0 0 0 1
+box 65.2932 135.483 2411 4.57 0.77 0.065 0 -0.7071 0 0.7071
+box 64.9973 121.4332 2465 0.09 1.8 0.09 0 0 0 1
+box 64.3731 106.5296 2519 0.09 1.8 0.09 0 0 0 1
+box 63.0776 92.8087 2573 0.09 1.8 0.09 0 0 0 1
+box 61.1988 86.7391 2627 0.09 1.8 0.09 0 0 0 1
+box 61.1988 87.1391 2627 4.57 0.77 0.065 0 -0.7071 0 0.7071
+box 59.2442 81.9498 2681 0.09 1.8 0.09 0 0 0 1
+box -4.4222 964.05 61.9365 0.16 6.9 0.16 0 0.0573 0 0.9984
+box -4.3215 964.05 62.8107 0.16 6.9 0.16 0 0.0573 0 0.9984
+box -4.3718 961.425 62.3736 0.85 1.65 1.12 0 0.0573 0 0.9984
+box -4.3718 960.62 62.3736 0.85 0.12 1.2 0 0.0573 0 0.9984
+box -4.3718 962.5 62.3736 0.2 0.1 1.04 0 0.0573 0 0.9984
+box -4.3718 963.3 62.3736 0.2 0.1 1.04 0 0.0573 0 0.9984
+box -4.3718 964.1 62.3736 0.2 0.1 1.04 0 0.0573 0 0.9984
+box -4.3718 964.9 62.3736 0.2 0.1 1.04 0 0.0573 0 0.9984
+box -4.3718 965.7 62.3736 0.2 0.1 1.04 0 0.0573 0 0.9984
+box -4.3718 966.5 62.3736 0.2 0.1 1.04 0 0.0573 0 0.9984
+box -4.3718 967.3 62.3736 0.2 0.1 1.04 0 0.0573 0 0.9984
+box 19.4201 964.05 59.1893 0.16 6.9 0.16 0 0.0573 0 0.9984
+box 19.5208 964.05 60.0635 0.16 6.9 0.16 0 0.0573 0 0.9984
+box 19.4704 961.425 59.6264 0.85 1.65 1.12 0 0.0573 0 0.9984
+box 19.4704 960.62 59.6264 0.85 0.12 1.2 0 0.0573 0 0.9984
+box 19.4704 962.5 59.6264 0.2 0.1 1.04 0 0.0573 0 0.9984
+box 19.4704 963.3 59.6264 0.2 0.1 1.04 0 0.0573 0 0.9984
+box 19.4704 964.1 59.6264 0.2 0.1 1.04 0 0.0573 0 0.9984
+box 19.4704 964.9 59.6264 0.2 0.1 1.04 0 0.0573 0 0.9984
+box 19.4704 965.7 59.6264 0.2 0.1 1.04 0 0.0573 0 0.9984
+box 19.4704 966.5 59.6264 0.2 0.1 1.04 0 0.0573 0 0.9984
+box 19.4704 967.3 59.6264 0.2 0.1 1.04 0 0.0573 0 0.9984
+box 7.5493 966.875 61 24.9 1.37 1 0 0.0573 0 0.9984
+box 32.6792 84.9895 2740 12 7 12 0 0 0 1
+box 32.6792 88.9895 2740 14 1.6 14 0 0 0 1
+box 54.6792 82.2457 2763 12 7 12 0 0 0 1
+box 54.6792 86.2457 2763 14 1.6 14 0 0 0 1
+box 76.6792 82.1319 2740 12 7 12 0 0 0 1
+box 76.6792 86.1319 2740 14 1.6 14 0 0 0 1
+box 98.6792 85.4709 2763 12 7 12 0 0 0 1
+box 98.6792 89.4709 2763 14 1.6 14 0 0 0 1
+box 120.6792 90.3162 2740 12 7 12 0 0 0 1
+box 120.6792 94.3162 2740 14 1.6 14 0 0 0 1
+finish-fence-0 -45.3208 80.579 2697 0.12 1.2 50 0 0 0 1
+finish-fence-1 10.6792 82.455 2697 0.12 1.2 50 0 0 0 1
+`,
+  northPoleColliders = null;
+function northPoleCollisions() {
+  if (northPoleColliders) return northPoleColliders;
+  let parkCollisions = new ParkCollisions();
+  for (let item of NORTH_POLE_COLLIDERS.trim().split(`
+`)) {
+    let [n, ...r] = item.split(` `),
+      i = r.map(Number);
+    parkCollisions.addBox(n, new Vector3(i[0], i[1], i[2]), new Vector3(i[3], i[4], i[5]), new Quaternion(i[6], i[7], i[8], i[9]).normalize());
+  }
+  return (northPoleColliders = parkCollisions);
+}
 function apexRailCollisions() {
   if (apexRailColliders) return apexRailColliders;
   let parkCollisions = new ParkCollisions();
@@ -17105,6 +17579,11 @@ var ApexInputLog = class extends InputLog {
       return super.encode(e);
     }
   },
+  NorthPoleInputLog = class extends InputLog {
+    encode(e = 1) {
+      return super.encode(e);
+    }
+  },
   RunEvents = class {
     constructor() {
       ((this.pending = []), (this.was = null));
@@ -17221,7 +17700,7 @@ var meshoptDecoder = null,
   meshoptSimplifierLoad = null;
 function loadMeshoptDecoder() {
   return (meshoptDecoderLoad ??= preloadModules(async () => {
-    let { MeshoptDecoder } = await import(`./meshopt_decoder.module-BZIm-ZeI.js?release=c4631eab9d6d`);
+    let { MeshoptDecoder } = await import(`./meshopt_decoder.module-BZIm-ZeI.js?release=7af6f120864e`);
     return { MeshoptDecoder };
   }, [])
     .then(async ({ MeshoptDecoder }) => (await MeshoptDecoder.ready, (meshoptDecoder = MeshoptDecoder), !0))
@@ -17230,7 +17709,7 @@ function loadMeshoptDecoder() {
 var hasMeshoptDecoder = () => meshoptDecoder !== null;
 function loadMeshoptSimplifier() {
   return (meshoptSimplifierLoad ??= preloadModules(async () => {
-    let { MeshoptSimplifier } = await import(`./meshopt_simplifier-CBAELZFd.js?release=c4631eab9d6d`);
+    let { MeshoptSimplifier } = await import(`./meshopt_simplifier-CBAELZFd.js?release=7af6f120864e`);
     return { MeshoptSimplifier };
   }, [])
     .then(async ({ MeshoptSimplifier }) => (await MeshoptSimplifier.ready, (meshoptSimplifier = MeshoptSimplifier), !0))
@@ -23764,6 +24243,9 @@ var GameRuntime = class e {
       ((this.host = host),
       (this.onStartAudio = i),
       (this.scene = new Scene()),
+      // ?debugGame exposes the running game for browser tests and park previews
+      // (scores are always re-verified on the server, so this grants nothing).
+      new URLSearchParams(location.search).has(`debugGame`) && (window.__steez8Game = this),
       (this.simulation = new SkiSimulation()),
       (this.rider = new Group()),
       (this.body = new Group()),
@@ -24268,7 +24750,7 @@ var GameRuntime = class e {
       (this.world.viewCamera = this.camera),
       (this.particles = new SnowParticles(this.scene, isShirakumo, this.world.air)),
       (this.crowd = new Crowd(this.particles, isShirakumo)),
-      (this.simulation.collisions = a?.() ?? (isApexFamily ? apexRailCollisions() : isBigAir ? bigAirCollisions() : isShirakumo ? this.world.collisions : apexCollisions())),
+      (this.simulation.collisions = a?.() ?? (isApexFamily ? (PARK.id === `northpole` ? northPoleCollisions() : apexRailCollisions()) : isBigAir ? bigAirCollisions() : isShirakumo ? this.world.collisions : apexCollisions())),
       this.rider.add(this.body),
       this.scene.add(this.rider),
       this.rider.position.set(this.simulation.x, this.simulation.y, this.simulation.z),
@@ -24844,7 +25326,9 @@ var GameRuntime = class e {
     ) {
       simulation.phase === `skiing` && !simulation.paused
         ? ((this.inputLog ??= isApexFamily
-            ? new URLSearchParams(location.search).get(`park`) === `ridgeline`
+            ? new URLSearchParams(location.search).get(`park`) === `northpole`
+              ? new NorthPoleInputLog()
+              : new URLSearchParams(location.search).get(`park`) === `ridgeline`
               ? new RidgelineInputLog()
               : new ApexInputLog()
             : isBigAir

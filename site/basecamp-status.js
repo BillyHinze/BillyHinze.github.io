@@ -1,4 +1,4 @@
-import { el, button } from './mountain-ui.js?release=c4631eab9d6d';
+import { el, button } from './mountain-ui.js?release=7af6f120864e';
 export function startBasecampStatus() {
   let status = 'checking', busy = false, attempts = 0, retryTimer, lastCheckedAt = 0;
   const bar = el('aside', undefined, 'mt-connection');
@@ -12,14 +12,14 @@ export function startBasecampStatus() {
     const lobby = document.querySelector('[aria-label="Basecamp lobby"]');
     bar.hidden = !lobby || status === 'online' || (status === 'checking' && attempts === 0);
     bar.dataset.state = status;
-    const text = status === 'checking' ? 'Connecting to multiplayer. Solo riding is ready.' : status === 'starting' ? 'The multiplayer simulation is starting. Solo riding is ready.' : 'Multiplayer unavailable. Reconnecting automatically; solo riding still works.';
+    const text = status === 'checking' ? 'Connecting to multiplayer. Solo riding is ready.' : status === 'starting' ? 'The multiplayer simulation is starting. Solo riding is ready.' : status === 'busy' ? 'The multiplayer server is very busy. Reconnecting automatically; solo riding still works.' : 'Multiplayer unavailable. Reconnecting automatically; solo riding still works.';
     if (label.textContent !== text) label.textContent = text;
     retry.disabled = busy;
     if (!bar.isConnected) document.body.append(bar);
     if (lobby && !lobby.querySelector('.mt-new-park')) {
-      const ride = el('a', undefined, 'mt-new-park'); ride.href = '/?park=ridgeline&mode=solo';
+      const ride = el('a', undefined, 'mt-new-park'); ride.href = '/?park=northpole&mode=solo';
       ride.addEventListener('click', event => { if (event.button || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return; event.preventDefault(); event.stopPropagation(); location.assign(ride.href); });
-      ride.append(el('small', 'NEW PARK · 0.5'), el('strong', 'RIDGELINE'), el('span', 'Rails on every block. Four kickers, two step-ups, a hip.  ↗'));
+      ride.append(el('small', 'NEW PARK · CHRISTMAS'), el('strong', 'NORTH POLE'), el('span', 'Christmas mega line. Five huge kickers at full speed.  ↗'));
       const parent = lobby.querySelector('.rd-play');
       if (parent) parent.append(ride);
     }
@@ -41,7 +41,7 @@ export function startBasecampStatus() {
       const health = await response.json();
       if (!response.ok || !health.ok) throw Error('Unavailable');
       if (health.ready === false) {
-        status = 'starting';
+        status = health.status === 'busy' ? 'busy' : 'starting';
         attempts++;
         schedule();
       } else {

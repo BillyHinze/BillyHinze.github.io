@@ -1,5 +1,5 @@
-import { n as __export, r as __toESM } from "./rolldown-runtime-C60lm6uB.js?release=c4631eab9d6d";
-import { i as requireReact, r as requireJsxRuntime } from "./framework-D_rUT4EX.js?release=c4631eab9d6d";
+import { n as __export, r as __toESM } from "./rolldown-runtime-C60lm6uB.js?release=7af6f120864e";
+import { i as requireReact, r as requireJsxRuntime } from "./framework-D_rUT4EX.js?release=7af6f120864e";
 var React = __toESM(requireReact(), 1),
   mergeClasses = (...e) =>
     e
@@ -293,6 +293,26 @@ var React = __toESM(requireReact(), 1),
     ],
   ]),
   PATCH_NOTES = [
+    {
+      "id": "2026-12-05-north-pole",
+      "label": "5 DEC · 0.8.0",
+      "tag": "NEW PARK",
+      "title": "North Pole is open.",
+      "body": "A brand-new Christmas mountain built for speed and huge air: 2.7 km of steep pitches between five mega kickers, the Chimney step-up and the Present Drop hip. String lights run all the way down, candy-cane gates mark every kicker, and a gingerbread village waits at the finish. Scores, the leaderboard and multiplayer rooms work from day one.",
+      "icon": "mountain",
+      "image": "/updates/north-pole.webp",
+      "alt": "North Pole at night: a giant lit Christmas tree and the candy-cane finish gate.",
+      "highlights": [
+        "5 MEGA KICKERS",
+        "TOP-SPEED PITCHES",
+        "CHRISTMAS NIGHT",
+        "OWN LEADERBOARD"
+      ],
+      "link": {
+        "href": "/?park=northpole&mode=solo",
+        "label": "Ride North Pole"
+      }
+    },
     {
       "id": "2026-11-27-source",
       "label": "27 NOV · 0.7.2",

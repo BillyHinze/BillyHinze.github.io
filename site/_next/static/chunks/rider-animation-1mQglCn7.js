@@ -2,8 +2,8 @@ import {
   applySignatureGrabPose as sigGrab,
   stabilizeSignaturePoles as sigPoles,
   boardGrabBase,
-} from "../../../signature-grab-poses.js?release=c4631eab9d6d";
-import { Dt as bounceShift, Ot as bounceLean, it as TrouserFit, mt as RiderPresence, q as fitClothing, wt as SettleSpring } from "./rider-outfit-BI9AmbRj.js?release=c4631eab9d6d";
+} from "../../../signature-grab-poses.js?release=7af6f120864e";
+import { Dt as bounceShift, Ot as bounceLean, it as TrouserFit, mt as RiderPresence, q as fitClothing, wt as SettleSpring } from "./rider-outfit-BI9AmbRj.js?release=7af6f120864e";
 import {
   A as Bone,
   D as AnimationMixer,
@@ -15,8 +15,8 @@ import {
   Y as Euler,
   jt as Matrix4,
   kt as MathUtils,
-} from "./replay-Bo7bmJ9f.js?release=c4631eab9d6d";
-import { r as BINDING_BACK, s as kickHeight } from "./rider-environment-CWsYLVtD.js?release=c4631eab9d6d";
+} from "./replay-Bo7bmJ9f.js?release=7af6f120864e";
+import { r as BINDING_BACK, s as kickHeight } from "./rider-environment-CWsYLVtD.js?release=7af6f120864e";
 var clampFoot = (e, t, n) => Math.max(t, Math.min(n, e)),
   LEG_LENGTH = 0.72,
   BOOT_HEIGHT = 0.24;

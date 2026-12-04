@@ -1,5 +1,5 @@
-import { n as __export } from "./rolldown-runtime-C60lm6uB.js?release=c4631eab9d6d";
-import { PARKS as PARKS, readParkRoute as readParkRoute } from "./parks-1qsmaijL.js?release=c4631eab9d6d";
+import { n as __export } from "./rolldown-runtime-C60lm6uB.js?release=7af6f120864e";
+import { PARKS as PARKS, readParkRoute as readParkRoute } from "./parks-1qsmaijL.js?release=7af6f120864e";
 import {
   Bt as quaternionSlerp,
   Et as PressBounce,
@@ -11,12 +11,34 @@ import {
   kt as bounceCompression,
   wt as SettleSpring,
   zt as quaternionAngle,
-} from "./rider-outfit-BI9AmbRj.js?release=c4631eab9d6d";
-import { An as powderLanding, Ht as Object3D, Tn as Vector3, Xt as Quaternion, jt as Matrix4 } from "./replay-Bo7bmJ9f.js?release=c4631eab9d6d";
+} from "./rider-outfit-BI9AmbRj.js?release=7af6f120864e";
+import { An as powderLanding, Ht as Object3D, Tn as Vector3, Xt as Quaternion, jt as Matrix4 } from "./replay-Bo7bmJ9f.js?release=7af6f120864e";
 const isRidgeline = new URLSearchParams(window.location?.search ?? ``).get("park") === "ridgeline";
+// NORTH POLE (Christmas mega line): an Apex-family course with its own
+// mountain profile, line and jumps. Existing parks are unchanged.
+const isNorthPole = new URLSearchParams(window.location?.search ?? ``).get("park") === "northpole";
+// [distance down the course (m), slope (drop per metre)]. The first seven
+// rows (start hut, entry, anchor at 155 m) match Apex exactly.
+const NORTH_POLE_GRADES = [
+  [0, 0.1], [35, 0.24], [47, 0], [65, 0], [85, 0.34], [130, 0.34], [155, 0.07],
+  // Candy Cane Chute: the steepest pitch on the mountain
+  [185, 0.48], [330, 0.5], [370, 0.3],
+  // Reindeer Run kicker (560) sits on a steady 0.3 grade
+  [760, 0.3], [790, 0.5], [860, 0.5], [890, 0.3],
+  // Sleigh Bells (1000) + Chimney step-up
+  [1235, 0.3], [1265, 0.56], [1340, 0.56], [1352, 0.3],
+  // Northern Lights (1440) + Present Drop hip
+  [1680, 0.3], [1710, 0.6], [1795, 0.6], [1810, 0.3],
+  // Mistletoe (1900)
+  [2130, 0.3], [2160, 0.5], [2210, 0.5], [2240, 0.3],
+  // Santa's Send (2330): the longest flight on the mountain, then the village
+  [2540, 0.3], [2580, 0.12], [2640, 0.06], [2680, 0.035], [2700, 0.025],
+];
+// Wide sweeping S-turns, straight enough through every kicker approach.
+const northPoleCenter = (e) => 18 * DeterministicMath.sin(e * 0.0042) + 5 * DeterministicMath.sin(e * 0.0105);
 var launch = readParkRoute(window.location?.search ?? ``),
   PARK = PARKS[launch.id],
-  isApexFamily = PARK.id === `apex` || isRidgeline,
+  isApexFamily = PARK.id === `apex` || isRidgeline || isNorthPole,
   isForestLine = PARK.id === `forestline`,
   isHalfpipe = PARK.id === `halfpipe`,
   hasSurfaceLift = PARK.id === `bigair` || isForestLine || isHalfpipe,
@@ -13219,8 +13241,8 @@ var SHIRAKUMO_FLAT_SLAM = 1 / 0,
       }
     }
   },
-  APEX_PROFILE_LENGTH = 1600,
-  APEX_GRADES = [
+  APEX_PROFILE_LENGTH = isNorthPole ? 2700 : 1600,
+  APEX_GRADES = isNorthPole ? NORTH_POLE_GRADES : [
     [0, 0.1],
     [35, 0.24],
     [47, 0],
@@ -13291,7 +13313,7 @@ var _apexSimulationData = {
   APEX_FINISH_Z = APEX_COURSE_LENGTH - 32,
   APEX_LIFT_DURATION = APEX_COURSE_LENGTH / 6,
   apexBaseHeight = apexBaseHeightAt,
-  apexCenter = (e) => 7 * DeterministicMath.sin(e * 0.005) - 3 * DeterministicMath.sin(e * 0.01),
+  apexCenter = isNorthPole ? northPoleCenter : (e) => 7 * DeterministicMath.sin(e * 0.005) - 3 * DeterministicMath.sin(e * 0.01),
   apexCourseTangent = (e) => apexCenter(e + 0.5) - apexCenter(e - 0.5),
   APEX_BRANCHES = [],
   apexBranchOffset = (e, t) => 0,
@@ -13431,6 +13453,40 @@ if (isRidgeline)
       approach: 40,
       mound: { height: 8 },
     }),
+  ];
+if (isNorthPole)
+  APEX_JUMPS = [
+    apexJump(560, 22, "REINDEER RUN", { width: 24, lipAngle: 33, run: 54, table: 14, landing: 175, approach: 60, mound: { height: 14 } }),
+    apexJump(1000, 24, "SLEIGH BELLS", { width: 24, lipAngle: 35, run: 58, table: 16, landing: 185, approach: 60, mound: { height: 16 } }),
+    apexJump(1000, 8, "THE CHIMNEY", {
+      offset: -38,
+      kind: "step-up",
+      width: 14,
+      lipAngle: 30,
+      landingRise: 2.5,
+      run: 32,
+      table: 26,
+      landing: 80,
+      main: false,
+      approach: 40,
+      mound: { height: 6 },
+    }),
+    apexJump(1440, 26, "NORTHERN LIGHTS", { width: 26, lipAngle: 36, run: 62, table: 16, landing: 195, approach: 64, mound: { height: 18 } }),
+    apexJump(1440, 9, "PRESENT DROP", {
+      offset: 38,
+      width: 12,
+      lipAngle: 28,
+      run: 32,
+      table: 16,
+      landing: 110,
+      kind: "hip",
+      transfer: 2,
+      main: false,
+      approach: 40,
+      mound: { height: 5 },
+    }),
+    apexJump(1900, 30, "MISTLETOE", { width: 28, lipAngle: 34, run: 56, table: 20, landing: 220, approach: 70, mound: { height: 20 } }),
+    apexJump(2330, 22, "SANTA'S SEND", { width: 26, lipAngle: 33, run: 54, table: 14, landing: 180, approach: 60, mound: { height: 14 } }),
   ];
 for (let apexJump of APEX_JUMPS) {
   let t = apexJump.z - apexJump.run,
@@ -13653,6 +13709,11 @@ if (isRidgeline) {
     ],
   ];
 }
+if (isNorthPole) {
+  // A pure speed-and-air line: no street rail sections.
+  APEX_JIB_SECTIONS = [];
+  APEX_RAIL_PAIRS = [];
+}
 for (let [apexRailPair, t] of APEX_RAIL_PAIRS) {
   apexRailPair.z < 300 && (apexRailPair.height = apexRailPair.offset > 1 ? 2.4 : 3);
   let atan = DeterministicMath.atan(apexCourseTangent(apexRailPair.z));
@@ -13684,7 +13745,7 @@ var APEX_RAILS = APEX_RAIL_PAIRS.flat(),
     downhillApproach: !0,
     exit: 20,
   })),
-  APEX_DECK_PLATFORMS = [244, 444].map((item) => ({
+  APEX_DECK_PLATFORMS = (isNorthPole ? [] : [244, 444]).map((item) => ({
     start: item,
     end: item,
     offset: 0,
@@ -13728,6 +13789,23 @@ var APEX_ROLLERS = [],
       [1250, "LAST CALL / LAST STOP"],
       [1515, "RUNOUT"],
       [1540, "FINISH"],
+    ]),
+  northPoleZones =
+    isNorthPole &&
+    (APEX_ZONES = [
+      [0, "NORTH POLE / DROP IN"],
+      [170, "CANDY CANE CHUTE"],
+      [380, "REINDEER RUN"],
+      [770, "DROP / TINSEL TRAIL"],
+      [890, "SLEIGH BELLS / THE CHIMNEY"],
+      [1220, "DROP / FROST FALLS"],
+      [1330, "NORTHERN LIGHTS / PRESENT DROP"],
+      [1670, "DROP / ICICLE WALL"],
+      [1790, "MISTLETOE"],
+      [2140, "DROP / GINGERBREAD GULLY"],
+      [2240, "SANTA'S SEND"],
+      [2560, "GINGERBREAD VILLAGE"],
+      [2668, "FINISH"],
     ]),
   apexCourse = __export({
     AIR_ANGLE: () => APEX_AIR_ANGLE,
@@ -18059,7 +18137,9 @@ var BIG_AIR_SPIN_RATE = 6.3,
     powder: isShirakumo,
     bigAir: isBigAir,
   },
-  MAP_NAME = isRidgeline
+  MAP_NAME = isNorthPole
+    ? `NORTH POLE`
+    : isRidgeline
     ? `RIDGELINE`
     : isHalfpipe
       ? `ASPEN PIPE`

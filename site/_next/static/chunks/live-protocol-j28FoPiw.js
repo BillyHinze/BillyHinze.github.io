@@ -3,6 +3,7 @@ var ROOM_CAPACITY = Object.freeze(
       nordryggen: 30,
       apex: 30,
       ridgeline: 30,
+      northpole: 30,
       shirakumo: 20,
       bigair: 20,
       forestline: 30,
